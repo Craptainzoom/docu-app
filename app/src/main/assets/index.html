@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docu's</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <h1>Docu's</h1>
+  <input id="q" class="nav" type="search" placeholder="Zoek titel, artiest of onderwerp" autocomplete="off">
+  <div class="row" id="lijsten"></div>
+  <div class="row">
+    <select id="genre" class="nav"></select>
+    <select id="minimdb" class="nav">
+      <option value="0">Alle IMDb-scores</option><option value="7">IMDb 7+</option>
+      <option value="7.5">IMDb 7,5+</option><option value="8">IMDb 8+</option></select>
+    <select id="sort" class="nav">
+      <option value="imdb">Beste IMDb eerst</option><option value="nieuw">Nieuwste eerst</option>
+      <option value="oud">Oudste eerst</option><option value="titel">Titel A-Z</option><option value="kort">Kortste eerst</option></select>
+    <span id="telling"></span>
+  </div>
+</header>
+<main id="grid"></main>
+<div id="detail" hidden>
+  <div class="paneel">
+    <img id="d-img" alt="">
+    <div class="info">
+      <h2 id="d-titel"></h2>
+      <p id="d-meta" class="meta"></p>
+      <p id="d-tekst"></p>
+      <p id="d-extra" class="klein"></p>
+      <div class="row">
+        <button id="d-play" class="nav knop">▶ Afspelen</button>
+        <button id="d-sluit" class="nav knop grijs">Terug</button>
+      </div>
+      <p class="klein">Dit is een upload op YouTube. Die kan zonder waarschuwing verdwijnen.</p>
+    </div>
+  </div>
+</div>
+<footer id="voet"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>
