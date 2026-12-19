@@ -14,5 +14,7 @@ Afspelen gaat via SmartTube als dat is geïnstalleerd, en anders via de YouTube-
 ## De lijst bijwerken
 De app haalt bij het starten `data/data.json` uit deze repository op. Pas je dat bestand aan en verhoog je `versie`, dan krijgt iedereen de nieuwe lijst. Een nieuwe APK is daarvoor niet nodig.
 
+Nieuwe titels uit de uitgebreide docu-lijst staan in `data/nieuw.json` (met een lijst `afgekeurd` voor video's die niet de juiste of niet de volledige film zijn). Draai daarna `python3 tools/bouw_data.py`: dat voegt ze samen in `data/data.json`, werkt de ingebouwde kopie in de app bij en zet `versie` op het huidige tijdstip. Zodra dat op `main` staat, laadt de app de nieuwe lijst bij de volgende start.
+
 ## Bron
 De lijst komt van FMT Documentaires en FMT Muziekdocs van Erwin Blom, met zijn toestemming. Veel video's zijn uploads zonder officiële toestemming. Ze kunnen zonder waarschuwing verdwijnen.
