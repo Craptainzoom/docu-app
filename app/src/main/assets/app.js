@@ -20,7 +20,7 @@ function laad(){
 }
 function zet(d){st.docs=d.docs;st.versie=d.versie;vulGenres();toon();
   var v=(window.Android&&Android.version)?Android.version():'';
-  $('voet').textContent='Lijst van '+d.versie+' · '+d.docs.length+' titels · bron: FMT Documentaires en FMT Muziekdocs (Erwin Blom)'+(v?' · app '+v:'');}
+  $('voet').textContent='Lijst van '+d.versie+' · '+d.docs.length+' titels · bron: '+(d.bron||'FMT Documentaires en FMT Muziekdocs (Erwin Blom)')+(v?' · app '+v:'');}
 
 function genreVan(x){return (x.genre||'').split('/')[0].trim().toLowerCase()}
 function vulGenres(){
