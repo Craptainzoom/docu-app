@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141417">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Docu toevoegen · Watch Doc</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css"></head>
+<body class="formpagina">
+<header>
+  <div class="kop"><h1><a href="./" class="thuis">Watch Doc</a></h1><a class="toevoegen grijs" href="./">Terug</a></div>
+</header>
+<main class="smal">
+  <p class="intro">Heb jij een gouden docu tip en staat de docu op YouTube? Vul dan het formulier in om deze toe te voegen.</p>
+  <form id="tip" novalidate>
+    <label>Jouw naam<input id="f-naam" name="naam" autocomplete="name" required maxlength="80"></label>
+    <label>Titel documentaire<input id="f-titel" name="titel" required maxlength="200"></label>
+    <label>YouTube-link<input id="f-link" name="link" type="url" inputmode="url" placeholder="https://www.youtube.com/watch?v=…" required></label>
+    <div class="veld">
+      <span class="label">Genre <span class="klein">(meerdere mogelijk)</span></span>
+      <details id="f-genres" class="keuze">
+        <summary id="f-genres-tekst">Kies een of meer genres</summary>
+        <div id="f-genres-lijst" class="opties"></div>
+      </details>
+    </div>
+    <p id="f-fout" class="fout" role="alert" hidden></p>
+    <button id="f-verstuur" type="submit" class="verstuur">Versturen</button>
+  </form>
+  <div id="bedankt" hidden>
+    <h2>Bedankt voor je tip!</h2>
+    <p>We kijken of de video de juiste en volledige docu is. Daarna verschijnt hij op Watch Doc met het label <b>Tip van gebruiker</b>.</p>
+    <p><a class="knop" href="toevoegen.html">Nog een tip</a> <a class="knop" href="./">Naar de lijst</a></p>
+  </div>
+</main>
+<script src="tips-config.js"></script>
+<script src="toevoegen.js"></script>
+</body></html>
