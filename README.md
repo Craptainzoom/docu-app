@@ -13,6 +13,11 @@ De oude link [docu-app.apk](https://github.com/Craptainzoom/docu-app/releases/la
 
 Afspelen gaat via SmartTube als dat is geïnstalleerd, en anders via de YouTube-app.
 
+## Website
+Dezelfde lijst staat ook als website op **https://craptainzoom.github.io/docu-app/**, met de video's ingebouwd. Werkt op iPhone, iPad en computer. De site staat in de map `docs/` en leest dezelfde `data/data.json` als de app, dus hij groeit vanzelf mee.
+
+Eenmalig aanzetten: *Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, map `/docs` → Save*.
+
 ## De lijst bijwerken
 De app haalt bij het starten `data/data.json` uit deze repository op. Pas je dat bestand aan en verhoog je `versie`, dan krijgt iedereen de nieuwe lijst. Een nieuwe APK is daarvoor niet nodig.
 
