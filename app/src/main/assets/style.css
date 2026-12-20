@@ -28,3 +28,6 @@ h2{margin:0 0 6px}
 .knop.grijs{background:#333;border-color:#333}
 footer{color:var(--zacht);font-size:13px;padding:0 24px 24px}
 @media (max-width:640px){.paneel{flex-direction:column}.paneel img{width:100%}main{grid-template-columns:repeat(2,1fr);gap:10px;padding:8px 12px 30px}header{padding:12px}}
+.kop{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.kop h1{margin:0}
+.toevoegen{margin-left:auto;color:var(--tekst);text-decoration:none;font-weight:600;background:var(--accent);border:2px solid var(--accent);border-radius:999px;padding:8px 18px}
