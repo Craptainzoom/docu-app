@@ -62,11 +62,11 @@ var terugNaar=null;
 function open(id){
   var x=st.docs.filter(function(d){return d.id===id})[0];if(!x)return false;
   terugNaar=document.querySelector('.kaart[data-id="'+id.replace(/"/g,'')+'"]');
-  $('d-video').src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(x.id)+'?autoplay=1&playsinline=1&rel=0&modestbranding=1';
+  $('d-video').src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(x.id)+'?autoplay=1&playsinline=1&rel=0&modestbranding=1'+(x.playlist?'&list='+encodeURIComponent(x.playlist):'');
   $('d-titel').textContent=x.titel;$('d-meta').textContent=[meta(x),x.onderwerp].filter(Boolean).join(' · ');
   $('d-tekst').textContent=x.beschrijving||'';
   $('d-extra').textContent=[x.taal?'Taal: '+x.taal:'',x.streaming?'Ook te zien via: '+x.streaming:''].filter(Boolean).join(' · ');
-  $('d-yt').href='https://www.youtube.com/watch?v='+encodeURIComponent(x.id);
+  $('d-yt').href='https://www.youtube.com/watch?v='+encodeURIComponent(x.id)+(x.playlist?'&list='+encodeURIComponent(x.playlist):'');
   document.title=x.titel+' · Watch Doc';
   $('detail').hidden=false;document.body.classList.add('open');$('detail').querySelector('.paneel').scrollTop=0;
   return true;
