@@ -26,10 +26,14 @@ jobs:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
         run: gradle :app:assembleRelease --no-daemon
       - name: Hernoem
-        run: cp app/build/outputs/apk/release/app-release.apk docu-app.apk
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk docu-app.apk
+          cp app/build/outputs/apk/release/app-release.apk watch-doc.apk
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0.${{ github.run_number }}
-          name: Docu's 1.0.${{ github.run_number }}
+          name: Watch Doc 1.0.${{ github.run_number }}
           make_latest: true
-          files: docu-app.apk
+          files: |
+            docu-app.apk
+            watch-doc.apk
