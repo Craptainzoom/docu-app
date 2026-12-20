@@ -1,9 +1,11 @@
-# Docu's
+# Watch Doc
 
 Android-app met 250 documentaires en muziekdocu's die gratis op YouTube staan.
 Werkt op Android-telefoons, de Nvidia Shield en tv's met Android TV of Google TV.
 
-**Downloaden:** [docu-app.apk](https://github.com/Craptainzoom/docu-app/releases/latest/download/docu-app.apk)
+**Downloaden:** [watch-doc.apk](https://github.com/Craptainzoom/docu-app/releases/latest/download/watch-doc.apk)
+
+De oude link [docu-app.apk](https://github.com/Craptainzoom/docu-app/releases/latest/download/docu-app.apk) blijft werken en levert hetzelfde bestand.
 
 ## Installeren
 - **Telefoon:** open de link hierboven en sta "installeren uit onbekende bron" toe.
