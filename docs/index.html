@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141417">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Watch Doc">
+<meta name="description" content="Documentaires en muziekdocu's die gratis op YouTube staan.">
+<title>Watch Doc</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <div class="kop"><h1>Watch Doc</h1><span id="telling"></span></div>
+  <input id="q" type="search" placeholder="Zoek titel, artiest of onderwerp" autocomplete="off" enterkeyhint="search">
+  <div class="row" id="lijsten"></div>
+  <div class="row filters">
+    <select id="genre" aria-label="Genre"></select>
+    <select id="minimdb" aria-label="IMDb-score">
+      <option value="0">Alle IMDb-scores</option><option value="7">IMDb 7+</option>
+      <option value="7.5">IMDb 7,5+</option><option value="8">IMDb 8+</option></select>
+    <select id="sort" aria-label="Sorteren">
+      <option value="imdb">Beste IMDb eerst</option><option value="nieuw">Nieuwste eerst</option>
+      <option value="oud">Oudste eerst</option><option value="titel">Titel A-Z</option><option value="kort">Kortste eerst</option></select>
+  </div>
+</header>
+<main id="grid"><p class="leeg">De lijst wordt geladen…</p></main>
+<div id="detail" hidden role="dialog" aria-modal="true" aria-labelledby="d-titel">
+  <div class="paneel">
+    <button id="d-sluit" class="sluit" aria-label="Sluiten">✕</button>
+    <div class="speler"><iframe id="d-video" title="YouTube-video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <div class="info">
+      <h2 id="d-titel"></h2>
+      <p id="d-meta" class="meta"></p>
+      <p id="d-tekst"></p>
+      <p id="d-extra" class="klein"></p>
+      <p><a id="d-yt" class="knop" target="_blank" rel="noopener">Speelt hij niet? Open op YouTube</a></p>
+      <p class="klein">Dit is een upload op YouTube. Die kan zonder waarschuwing verdwijnen.</p>
+    </div>
+  </div>
+</div>
+<footer id="voet"></footer>
+<script src="app.js"></script>
+</body></html>
