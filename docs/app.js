@@ -2,7 +2,8 @@
 'use strict';
 /* Zelfde online lijst als de Android-app: groeit automatisch mee met elke push naar main */
 var BRON='https://raw.githubusercontent.com/Craptainzoom/docu-app/main/data/data.json';
-var LIJSTEN=[['alle','Alles'],['docu','Documentaires'],['muziek',"Muziekdocu's"]];
+var LIJSTEN=[['alle','Alles'],['docu','Documentaires'],['muziek',"Muziekdocu's"],['nl','Nederlands']];
+function inLijst(x){return st.lijst==='alle'||(st.lijst==='nl'?genres(x).indexOf('nederlands')>=0:x.lijst===st.lijst)}
 var st={lijst:'alle',docs:[],versie:''};
 var $=function(id){return document.getElementById(id)};
 
@@ -23,10 +24,11 @@ function zet(d){st.docs=d.docs;st.versie=d.versie;vulGenres();toon();
   $('voet').textContent='Lijst van '+d.versie+' · '+d.docs.length+' titels · bron: '+(d.bron||'FMT Documentaires en FMT Muziekdocs (Erwin Blom)');
   vanHash();}
 
-function genreVan(x){return (x.genre||'').split('/')[0].trim().toLowerCase()}
+/* Hoofdgenre = eerste deel van 'genre'; 'labels' geeft extra genres, bijv. 'tip van gebruiker' */
+function genres(x){var g=[(x.genre||'').split('/')[0].trim().toLowerCase()];(x.labels||[]).forEach(function(l){l=String(l).trim().toLowerCase();if(l&&g.indexOf(l)<0)g.push(l)});return g.filter(Boolean)}
 function vulGenres(){
   var s=$('genre'),oud=s.value,set={};
-  st.docs.forEach(function(x){if(st.lijst==='alle'||x.lijst===st.lijst){var g=genreVan(x);if(g)set[g]=(set[g]||0)+1}});
+  st.docs.forEach(function(x){if(inLijst(x))genres(x).forEach(function(g){set[g]=(set[g]||0)+1})});
   var gs=Object.keys(set).sort(function(a,b){return a.localeCompare(b,'nl')});
   s.innerHTML='<option value="">Alle genres</option>'+gs.map(function(g){return '<option value="'+esc(g)+'">'+esc(g.charAt(0).toUpperCase()+g.slice(1))+' ('+set[g]+')</option>'}).join('');
   if(set[oud])s.value=oud;
@@ -41,10 +43,10 @@ function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\
 function lijst(){
   var q=norm($('q').value).trim(),g=$('genre').value,min=parseFloat($('minimdb').value)||0,so=$('sort').value;
   var r=st.docs.filter(function(x){
-    if(st.lijst!=='alle'&&x.lijst!==st.lijst)return false;
-    if(g&&genreVan(x)!==g)return false;
+    if(!inLijst(x))return false;
+    if(g&&genres(x).indexOf(g)<0)return false;
     if(min&&!(x.imdb>=min))return false;
-    if(q&&norm(x.titel+' '+x.onderwerp+' '+x.genre+' '+x.beschrijving).indexOf(q)<0)return false;
+    if(q&&norm([x.titel,x.onderwerp,x.genre,(x.labels||[]).join(' '),x.tip_van,x.beschrijving].join(' ')).indexOf(q)<0)return false;
     return true});
   var f={imdb:function(a,b){return (b.imdb||0)-(a.imdb||0)},nieuw:function(a,b){return (b.jaar||0)-(a.jaar||0)},
     oud:function(a,b){return (a.jaar||9999)-(b.jaar||9999)},titel:function(a,b){return a.titel.localeCompare(b.titel,'nl')},
@@ -65,7 +67,7 @@ function open(id){
   $('d-video').src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(x.id)+'?autoplay=1&playsinline=1&rel=0&modestbranding=1'+(x.playlist?'&list='+encodeURIComponent(x.playlist):'');
   $('d-titel').textContent=x.titel;$('d-meta').textContent=[meta(x),x.onderwerp].filter(Boolean).join(' · ');
   $('d-tekst').textContent=x.beschrijving||'';
-  $('d-extra').textContent=[x.taal?'Taal: '+x.taal:'',x.streaming?'Ook te zien via: '+x.streaming:''].filter(Boolean).join(' · ');
+  $('d-extra').textContent=[x.tip_van?'Tip van '+x.tip_van:'',x.taal?'Taal: '+x.taal:'',x.streaming?'Ook te zien via: '+x.streaming:''].filter(Boolean).join(' · ');
   $('d-yt').href='https://www.youtube.com/watch?v='+encodeURIComponent(x.id)+(x.playlist?'&list='+encodeURIComponent(x.playlist):'');
   document.title=x.titel+' · Watch Doc';
   $('detail').hidden=false;document.body.classList.add('open');$('detail').querySelector('.paneel').scrollTop=0;

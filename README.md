@@ -18,6 +18,9 @@ Dezelfde lijst staat ook als website op **https://craptainzoom.github.io/docu-ap
 
 Eenmalig aanzetten: *Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, map `/docs` → Save*.
 
+### Tips van gebruikers
+Via de knop *Toevoegen* (`docs/toevoegen.html`) kunnen bezoekers een docu tippen: naam, titel, YouTube-link en een of meer genres. Inzendingen gaan naar een Google Formulier (instellingen in `docs/tips-config.js`), waarvan de antwoorden in een Google Sheet komen. De dagelijkse zoekronde controleert elke tip (juiste en volledige video, langer dan 20 minuten) en zet goede tips via `data/nieuw.json` online met `"labels": ["tip van gebruiker", ...]` en `"tip_van": "<naam>"`. Het veld `labels` geeft extra genres naast het hoofdgenre.
+
 ## De lijst bijwerken
 De app haalt bij het starten `data/data.json` uit deze repository op. Pas je dat bestand aan en verhoog je `versie`, dan krijgt iedereen de nieuwe lijst. Een nieuwe APK is daarvoor niet nodig.
 
