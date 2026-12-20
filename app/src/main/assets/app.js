@@ -63,11 +63,11 @@ function open(id,van){
   $('d-img').src=thumb(x.id);$('d-titel').textContent=x.titel;$('d-meta').textContent=[meta(x),x.onderwerp].filter(Boolean).join(' · ');
   $('d-tekst').textContent=x.beschrijving;
   $('d-extra').textContent=[x.taal?'Taal: '+x.taal:'',x.streaming?'Ook te zien via: '+x.streaming:''].filter(Boolean).join(' · ');
-  $('d-play').onclick=function(){speel(x.id)};
+  $('d-play').onclick=function(){speel(x.id,x.playlist)};
   $('detail').hidden=false;$('d-play').focus();
 }
 function sluit(){$('detail').hidden=true;if(terugNaar)terugNaar.focus()}
-function speel(id){if(window.Android&&Android.play)Android.play(id);else location.href='https://www.youtube.com/watch?v='+id}
+function speel(id,lijst){if(lijst&&window.Android&&Android.playList)Android.playList(id,lijst);else if(window.Android&&Android.play)Android.play(id);else location.href='https://www.youtube.com/watch?v='+id+(lijst?'&list='+encodeURIComponent(lijst):'')}
 window.handleBack=function(){if(!$('detail').hidden){sluit();return true}
   if(document.activeElement&&document.activeElement.closest&&document.activeElement.closest('main')){$('q').focus();window.scrollTo(0,0);return true}
   return false};

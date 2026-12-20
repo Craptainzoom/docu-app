@@ -6,7 +6,7 @@ import datetime, json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA, NIEUW = ROOT / 'data/data.json', ROOT / 'data/nieuw.json'
 INGEBOUWD = ROOT / 'app/src/main/assets/data.js'
-VELDEN = ['id', 'titel', 'jaar', 'lijst', 'genre', 'onderwerp', 'beschrijving', 'duur', 'imdb', 'rt', 'taal', 'streaming']
+VELDEN = ['id', 'titel', 'jaar', 'lijst', 'genre', 'onderwerp', 'beschrijving', 'duur', 'imdb', 'rt', 'taal', 'streaming', 'playlist']
 VERPLICHT = ['id', 'titel', 'lijst', 'beschrijving']
 
 data = json.loads(DATA.read_text())
