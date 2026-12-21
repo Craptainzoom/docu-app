@@ -67,8 +67,14 @@ class MainActivity : Activity() {
         } catch (e: PackageManager.NameNotFoundException) { false }
 
         @JavascriptInterface
-        fun play(id: String) {
-            val url = "https://www.youtube.com/watch?v=$id"
+        fun play(id: String) = open("https://www.youtube.com/watch?v=$id")
+
+        /** Speelt een hele YouTube-playlist af, beginnend bij video [id] (voor docuseries). */
+        @JavascriptInterface
+        fun playList(id: String, list: String) =
+            open("https://www.youtube.com/watch?v=$id&list=" + Uri.encode(list))
+
+        private fun open(url: String) {
             act.runOnUiThread {
                 for (pkg in players) {
                     if (installed(act, pkg)) {
