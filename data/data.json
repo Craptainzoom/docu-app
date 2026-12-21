@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-20 08:33",
+"versie": "2026-12-21 08:33",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -616,7 +616,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "BR_PBKMmgAE",
@@ -3514,7 +3515,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "m0m573MxXXw",
@@ -3528,7 +3530,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "12C14gx4PMs",
@@ -3542,7 +3545,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Geen gesproken tekst",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "MPJcnW2LlN8",
@@ -3556,7 +3560,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "0EOg7a_k10g",
@@ -3570,7 +3575,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "Sm88-N6Rnts",
@@ -3584,7 +3590,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Russisch; Engelse ondertiteling",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "BJYtuLbUv8w",
@@ -3598,7 +3605,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "dS2ab9VISSI",
@@ -3612,7 +3620,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels (upload met Duitse beschrijving, mogelijk Duits nagesynchroniseerd)",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "1Y1MjBpjURE",
@@ -3626,7 +3635,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Italiaans",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "G3rH8TyOjTU",
@@ -3640,7 +3650,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "MgP4mh4vt34",
@@ -3654,7 +3665,8 @@
 "imdb": null,
 "rt": null,
 "taal": "IJslands en Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "goJ2DTpTsXU",
@@ -3668,7 +3680,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Turks (ondertiteling niet bekend)",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "tLjKf-cEncw",
@@ -3682,7 +3695,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "pzq_THA3hVc",
@@ -3696,7 +3710,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "ugJB5haR0SE",
@@ -3710,7 +3725,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "NnpnRLiacZY",
@@ -3724,7 +3740,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "icYvr39VB5Q",
@@ -3738,7 +3755,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels; Engelse ondertiteling",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "wSZWxjeua3g",
@@ -3752,7 +3770,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels; Zweedse ondertiteling",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "M4oxipESPtk",
@@ -3766,7 +3785,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Mandarijn; Engelse ondertiteling",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "_UvoPGqi8uM",
@@ -3780,7 +3800,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "vJ9qHCSAgDE",
@@ -3794,7 +3815,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "bpea6SrqoxI",
@@ -3808,7 +3830,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "yPhlcxP8GqY",
@@ -3822,7 +3845,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "B6jbHUmerqw",
@@ -3836,7 +3860,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "7Pg8i9Vw40A",
@@ -3850,7 +3875,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "rSJMhAhCkI8",
@@ -3864,7 +3890,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "JbImAxOuPhI",
@@ -3878,7 +3905,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "EoMi95tfgP4",
@@ -3892,7 +3920,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "yK3wz-OyR1U",
@@ -3906,7 +3935,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "Gr7T07WfIhM",
@@ -3920,7 +3950,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "TbdRAIpH_I4",
@@ -3934,7 +3965,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "OeY45imitsQ",
@@ -3948,7 +3980,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "uqx2EDopvgM",
@@ -3962,7 +3995,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Russisch en Engels (ondertitels Engels)",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "4oOPgUZkwM4",
@@ -3976,7 +4010,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "_4ixBUFSmd0",
@@ -3990,7 +4025,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "cNvgEQ0RHs8",
@@ -4004,7 +4040,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "hrxcsDyyGdo",
@@ -4018,7 +4055,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "UidPGHvBc4Y",
@@ -4032,7 +4070,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "cJtSdFBBxWA",
@@ -4046,7 +4085,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "Emb5BWQSfak",
@@ -4060,7 +4100,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "zpeoRKi8exk",
@@ -4074,7 +4115,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "CD4tuHs86KA",
@@ -4088,7 +4130,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "78NJCOSIaTg",
@@ -4102,7 +4145,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "luI-ecZ0AQM",
@@ -4116,7 +4160,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "abj2A4b3u1Q",
@@ -4130,7 +4175,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "ss2aYsa9s90",
@@ -4144,7 +4190,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "c6vFJv3Mnh4",
@@ -4158,7 +4205,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "FWmB_nYkknw",
@@ -4172,7 +4220,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels en Bengaals",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "GsRpS6XGiOs",
@@ -4186,7 +4235,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "a6-Oz66jlg0",
@@ -4200,7 +4250,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "S-9P3aLZz-k",
@@ -4214,7 +4265,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "sSynUYdf4Lg",
@@ -4228,7 +4280,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Perzisch (Spaanse ondertitels)",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "OIfLZxUCi-A",
@@ -4242,7 +4295,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels en Arabisch (Portugese ondertitels)",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "OCs_ymOZ-ro",
@@ -4256,7 +4310,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "d9w9u8jOF5o",
@@ -4270,7 +4325,8 @@
 "imdb": null,
 "rt": null,
 "taal": "Engels",
-"streaming": null
+"streaming": null,
+"playlist": null
 },
 {
 "id": "mHUoqM3iyag",
@@ -4284,7 +4340,243 @@
 "imdb": null,
 "rt": null,
 "taal": "Nederlands",
-"streaming": null
+"streaming": null,
+"playlist": null
+},
+{
+"id": "znEc8uEA8F4",
+"titel": "Blond, Blue Eyes",
+"jaar": 2006,
+"lijst": "docu",
+"genre": "Nederlands/biografie",
+"onderwerp": "Rutger Hauer",
+"beschrijving": "Simone de Vries volgt acteur Rutger Hauer, van zijn Nederlandse jeugd tot zijn Hollywoodcarrière.",
+"duur": 61,
+"imdb": null,
+"rt": null,
+"taal": "Nederlands en Engels",
+"streaming": null,
+"labels": [
+"tip van gebruiker",
+"biografie"
+],
+"tip_van": "Simone",
+"playlist": null
+},
+{
+"id": "W0CB_K34Vlo",
+"titel": "Kinky Friedman: Proud to Be an Asshole from El Paso",
+"jaar": 2001,
+"lijst": "docu",
+"genre": "Nederlands/biografie",
+"onderwerp": "Kinky Friedman",
+"beschrijving": "Simone de Vries maakte voor de NPO (Uur van de Wolf) een portret van de Texaanse countryzanger, schrijver en provocateur Kinky Friedman, met onder anderen Willie Nelson en Bill Clinton.",
+"duur": 55,
+"imdb": null,
+"rt": null,
+"taal": "Engels",
+"streaming": null,
+"labels": [
+"tip van gebruiker",
+"biografie"
+],
+"tip_van": "Simone",
+"playlist": null
+},
+{
+"id": "YXIkrYbqRO0",
+"titel": "Food, Inc.",
+"jaar": 2008,
+"lijst": "docu",
+"genre": "maatschappij/eten",
+"onderwerp": "De Amerikaanse voedselindustrie",
+"beschrijving": "Robert Kenner kijkt achter de schermen van de Amerikaanse voedselindustrie, die in handen is van een paar grote bedrijven, met gevolgen voor boeren, dieren en consumenten.",
+"duur": 94,
+"imdb": null,
+"rt": null,
+"taal": "Engels",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "d3QEpQ9ozVU",
+"titel": "Glas",
+"jaar": 1958,
+"lijst": "docu",
+"genre": "Nederlands/kunst",
+"onderwerp": "Glasblazers in Leerdam",
+"beschrijving": "Bert Haanstra zet ambachtelijke glasblazers en een machinale fabriek speels tegenover elkaar, op jazzmuziek. De eerste Nederlandse film die een Oscar won. Restauratie van Beeld & Geluid.",
+"duur": 11,
+"imdb": null,
+"rt": null,
+"taal": "Geen gesproken tekst",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "ZfUOQhi8u4Q",
+"titel": "Hemelbestormers",
+"jaar": 2014,
+"lijst": "docu",
+"genre": "Nederlands/sport",
+"onderwerp": "Nederlandse expeditie naar de Cho Oyu",
+"beschrijving": "Geertjan Lassche volgt een Nederlandse expeditie naar de Cho Oyu in de Himalaya, een berg waarop bij eerdere tochten klimmers omkwamen.",
+"duur": 90,
+"imdb": null,
+"rt": null,
+"taal": "Nederlands",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "RTofnFCi4Ik",
+"titel": "Häxan",
+"jaar": 1922,
+"lijst": "docu",
+"genre": "geschiedenis",
+"onderwerp": "Hekserij door de eeuwen heen",
+"beschrijving": "Benjamin Christensens stomme film mengt documentaire, horror en naspeelde scènes over bijgeloof en hekserij, van de middeleeuwen tot de psychiatrie van de jaren twintig.",
+"duur": 106,
+"imdb": null,
+"rt": null,
+"taal": "Stom (tussentitels Engels)",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "12Z6_TAs19k",
+"titel": "Into the Abyss",
+"jaar": 2011,
+"lijst": "docu",
+"genre": "true crime",
+"onderwerp": "Een drievoudige moord in Texas en de doodstraf",
+"beschrijving": "Werner Herzog spreekt met twee veroordeelden voor een drievoudige moord in Texas, van wie er een kort daarna wordt geëxecuteerd, en met nabestaanden en betrokkenen.",
+"duur": 107,
+"imdb": null,
+"rt": null,
+"taal": "Engels (Spaanse ondertitels)",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "PJAxZcaofxs",
+"titel": "Iron Maiden: Flight 666",
+"jaar": 2009,
+"lijst": "muziek",
+"genre": "Metal/concertfilm",
+"onderwerp": "Iron Maiden op wereldtournee",
+"beschrijving": "Iron Maiden vliegt in een eigen Boeing, met zanger Bruce Dickinson als piloot, de wereld rond voor de Somewhere Back in Time-tour.",
+"duur": 112,
+"imdb": null,
+"rt": null,
+"taal": "Engels (Portugese ondertitels)",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "b-8VSm6DJS8",
+"titel": "Italianamerican",
+"jaar": 1974,
+"lijst": "docu",
+"genre": "familie",
+"onderwerp": "Martin Scorsese's ouders",
+"beschrijving": "Martin Scorsese interviewt zijn ouders aan de keukentafel in Little Italy over hun leven als Italiaanse immigranten, inclusief het recept voor de saus van zijn moeder.",
+"duur": 50,
+"imdb": null,
+"rt": null,
+"taal": "Engels",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "nc3pUAEdVjE",
+"titel": "Joan Rivers: A Piece of Work",
+"jaar": 2010,
+"lijst": "docu",
+"genre": "biografie/humor",
+"onderwerp": "Comédienne Joan Rivers",
+"beschrijving": "Een jaar uit het leven van de 75-jarige comédienne Joan Rivers, die blijft knokken voor optredens en erkenning.",
+"duur": 84,
+"imdb": null,
+"rt": null,
+"taal": "Engels",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "4k9OMX8umns",
+"titel": "Johan Cruijff: En un momento dado",
+"jaar": 2004,
+"lijst": "docu",
+"genre": "Nederlands/sport",
+"onderwerp": "Johan Cruijff en Barcelona",
+"beschrijving": "Ramón Gieling onderzoekt wat Johan Cruijff betekent voor Barcelona en Catalonië, van zijn jaren als speler tot het Dream Team. Via het kanaal van de regisseur.",
+"duur": 93,
+"imdb": null,
+"rt": null,
+"taal": "Spaans, Catalaans en Nederlands",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "OM-ovhtt4nM",
+"titel": "Justin Bieber's Believe",
+"jaar": 2013,
+"lijst": "muziek",
+"genre": "Pop/concertfilm",
+"onderwerp": "Justin Bieber op tournee",
+"beschrijving": "Concertfilm en portret van Justin Bieber tijdens zijn Believe-tour, met interviews met onder anderen Usher en Scooter Braun.",
+"duur": 92,
+"imdb": null,
+"rt": null,
+"taal": "Engels",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "UM8wRawJx4Y",
+"titel": "Mensen van morgen",
+"jaar": 1964,
+"lijst": "docu",
+"genre": "Nederlands/maatschappij",
+"onderwerp": "Jongeren in 1964",
+"beschrijving": "Kees Brusse interviewt jongeren van heel verschillende komaf, onder wie een prostituee, een ongehuwde moeder en een monteur, over hun ideeën en idealen.",
+"duur": 92,
+"imdb": null,
+"rt": null,
+"taal": "Nederlands",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "FDuXxNPYP2k",
+"titel": "Microcosmos",
+"jaar": 1996,
+"lijst": "docu",
+"genre": "natuur",
+"onderwerp": "Insecten van dichtbij",
+"beschrijving": "Claude Nuridsany en Marie Pérennou filmen met macrocamera's een zomerdag in een Franse wei, vanuit het perspectief van insecten. Vrijwel zonder gesproken tekst.",
+"duur": 75,
+"imdb": null,
+"rt": null,
+"taal": "Vrijwel geen gesproken tekst",
+"streaming": null,
+"playlist": null
+},
+{
+"id": "LHAyjM28fXM",
+"titel": "Moi, un noir",
+"jaar": 1958,
+"lijst": "docu",
+"genre": "maatschappij",
+"onderwerp": "Jonge migranten in Abidjan",
+"beschrijving": "Jean Rouch laat jonge Nigerese migranten in Abidjan hun eigen dagelijks leven naspelen en becommentariëren. Een mijlpaal van de etnografische film.",
+"duur": 70,
+"imdb": null,
+"rt": null,
+"taal": "Frans (Spaanse ondertitels)",
+"streaming": null,
+"playlist": null
 }
 ]
 }
