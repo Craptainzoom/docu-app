@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-23 12:26",
+"versie": "2026-12-23 12:27",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -7123,6 +7123,105 @@
 "taal": "Engels",
 "onderwerpen": [
 "truecrime"
+]
+},
+{
+"id": "mNytLN23AJo",
+"titel": "Hearts of Darkness: A Filmmaker's Apocalypse",
+"jaar": 1991,
+"lijst": "docu",
+"genre": "filmgeschiedenis",
+"onderwerp": "Het maken van Apocalypse Now",
+"beschrijving": "Eleanor Coppola filmde hoe de opnames van Apocalypse Now in de Filipijnen uitliepen op storm, een hartaanval van Martin Sheen en een bijna failliete Francis Ford Coppola.",
+"duur": 96,
+"taal": "Engels",
+"onderwerpen": [
+"kunst"
+]
+},
+{
+"id": "gGACig6dZIo",
+"titel": "Ajax - Daar hoorden zij engelen zingen",
+"jaar": 2000,
+"lijst": "docu",
+"genre": "Nederlands/sport",
+"onderwerp": "Een seizoen bij Ajax",
+"beschrijving": "Roel van Dalen volgde Ajax in het dramatische seizoen 1999-2000, van bestuurskamer en kleedkamer tot de jeugd en de voetbalschool in Ghana.",
+"duur": 95,
+"taal": "Nederlands",
+"onderwerpen": [
+"sport"
+]
+},
+{
+"id": "tl4HUvc21wk",
+"titel": "Paradise Lost: The Child Murders at Robin Hood Hills",
+"jaar": 1996,
+"lijst": "docu",
+"genre": "true crime",
+"onderwerp": "De West Memphis Three",
+"beschrijving": "Joe Berlinger en Bruce Sinofsky volgen het proces tegen drie tieners die in Arkansas worden beschuldigd van een rituele moord op drie jongens.",
+"duur": 147,
+"taal": "Engels",
+"onderwerpen": [
+"truecrime"
+]
+},
+{
+"id": "3KBjOJaS_6g",
+"titel": "Stop Making Sense",
+"jaar": 1984,
+"lijst": "muziek",
+"genre": "rock/new wave",
+"onderwerp": "Talking Heads live",
+"beschrijving": "Jonathan Demme filmde Talking Heads in 1983 in het Pantages Theatre; de show bouwt zich nummer voor nummer op, met David Byrne in zijn beroemde grote pak.",
+"duur": 85,
+"taal": "Engels",
+"onderwerpen": [
+"muziek"
+],
+"muziekgenre": "rock"
+},
+{
+"id": "WhCJNmFTpoA",
+"titel": "A Personal Journey with Martin Scorsese Through American Movies (1/3)",
+"jaar": 1995,
+"lijst": "docu",
+"genre": "filmgeschiedenis",
+"onderwerp": "Scorsese over Amerikaanse films",
+"beschrijving": "Martin Scorsese neemt je mee langs zijn favoriete Amerikaanse films en regisseurs, van de stomme film tot de jaren zestig.",
+"duur": 65,
+"taal": "Engels",
+"onderwerpen": [
+"kunst"
+]
+},
+{
+"id": "OCw7JfjxW9Q",
+"titel": "A Personal Journey with Martin Scorsese Through American Movies (2/3)",
+"jaar": 1995,
+"lijst": "docu",
+"genre": "filmgeschiedenis",
+"onderwerp": "Scorsese over Amerikaanse films",
+"beschrijving": "Tweede deel van Scorseses persoonlijke reis door de Amerikaanse film.",
+"duur": 79,
+"taal": "Engels",
+"onderwerpen": [
+"kunst"
+]
+},
+{
+"id": "k734XnmhPxE",
+"titel": "A Personal Journey with Martin Scorsese Through American Movies (3/3)",
+"jaar": 1995,
+"lijst": "docu",
+"genre": "filmgeschiedenis",
+"onderwerp": "Scorsese over Amerikaanse films",
+"beschrijving": "Derde en laatste deel van Scorseses persoonlijke reis door de Amerikaanse film.",
+"duur": 68,
+"taal": "Engels",
+"onderwerpen": [
+"kunst"
 ]
 }
 ]
