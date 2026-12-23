@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-23 12:27",
+"versie": "2026-12-23 12:31",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -2256,7 +2256,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/wetenschap",
 "onderwerp": "Atoombom / Oppenheimer",
-"beschrijving": "Over J. Robert Oppenheimer en de ontwikkeling van de eerste atoombom.",
+"beschrijving": "Jon Else spreekt met wetenschappers die in Los Alamos werkten, onder wie Hans Bethe en Freeman Dyson, en met Oppenheimers broer Frank. Ze vertellen over de opwinding van het onderzoek en de schok na Hiroshima en Nagasaki. De film volgt ook hoe Oppenheimer later in ongenade viel. Genomineerd voor een Oscar en een belangrijke bron voor latere films over hem.",
 "duur": 87,
 "imdb": 7.7,
 "rt": null,
@@ -2265,7 +2265,12 @@
 "onderwerpen": [
 "geschiedenis",
 "wetenschap"
-]
+],
+"kort": "Hoe natuurkundige J. Robert Oppenheimer de eerste atoombom bouwde, en daarna worstelde met de gevolgen. Een klassieke en invloedrijke documentaire.",
+"kort_en": "How physicist J. Robert Oppenheimer built the first atomic bomb and then wrestled with the consequences. A classic and influential documentary.",
+"beschrijving_en": "Jon Else talks to scientists who worked at Los Alamos, including Hans Bethe and Freeman Dyson, and to Oppenheimer's brother Frank. They describe the excitement of the research and the shock after Hiroshima and Nagasaki. The film also follows Oppenheimer's later fall from grace. Oscar-nominated and an important source for later films about him.",
+"onderwerp_en": "Oppenheimer and the atomic bomb",
+"taal_en": "English"
 },
 {
 "id": "gUDhvIXCtKk",
@@ -2274,7 +2279,7 @@
 "lijst": "docu",
 "genre": "sport",
 "onderwerp": "Parijs-Roubaix 1976",
-"beschrijving": "Jørgen Leth volgt de wielerklassieker Parijs-Roubaix van 1976 van start tot finish.",
+"beschrijving": "Leth volgt de koers van de vroege voorbereidingen tot de finish op de wielerbaan van Roubaix. Eddy Merckx, Roger De Vlaeminck en Freddy Maertens strijden over de beruchte kasseien. Je ziet monteurs, verzorgers, toeschouwers en valpartijen in de modder. Een poëtische film die de wielersport als een moderne heldensage toont.",
 "duur": 107,
 "imdb": 7.7,
 "rt": null,
@@ -2282,7 +2287,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Jørgen Leth filmt de wielerklassieker Parijs-Roubaix van 1976 met camera's op motoren, in de auto en zelfs in een helikopter. Een van de mooiste sportfilms ooit.",
+"kort_en": "Jørgen Leth films the 1976 Paris-Roubaix cycling classic with cameras on motorbikes, in cars and even in a helicopter. One of the most beautiful sports films ever.",
+"beschrijving_en": "Leth follows the race from the early preparations to the finish in the Roubaix velodrome. Eddy Merckx, Roger De Vlaeminck and Freddy Maertens battle over the notorious cobbles. You see mechanics, soigneurs, spectators and crashes in the mud. A poetic film that portrays cycling as a modern heroic saga.",
+"onderwerp_en": "The Paris-Roubaix cycling race",
+"taal_en": "English"
 },
 {
 "id": "3obUI6vwfBU",
@@ -2291,7 +2301,7 @@
 "lijst": "docu",
 "genre": "natuur",
 "onderwerp": "Mens en dier",
-"beschrijving": "Bert Haanstra onderzoekt de overeenkomsten en verschillen tussen mens en dier.",
+"beschrijving": "Haanstra filmde met hulp van gedragswetenschappers als Jane Goodall dieren over de hele wereld, van chimpansees tot wilde honden. Hij zet hun gedrag naast dat van mensen en stelt de vraag wat ons uniek maakt. De film is speels gemonteerd maar eindigt met een ernstige waarschuwing over menselijk geweld. Dit is de Engelstalige internationale versie.",
 "duur": 104,
 "imdb": 7.7,
 "rt": null,
@@ -2299,7 +2309,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "natuur"
-]
+],
+"kort": "Bert Haanstra vergelijkt het gedrag van mensen en dieren, van agressie tot samenwerking. De Nederlandse Oscargenomineerde documentaire Bij de beesten af.",
+"kort_en": "Bert Haanstra compares human and animal behaviour, from aggression to cooperation. The Oscar-nominated Dutch documentary Bij de beesten af.",
+"beschrijving_en": "With help from behavioural scientists such as Jane Goodall, Haanstra filmed animals around the world, from chimpanzees to wild dogs. He sets their behaviour alongside that of humans and asks what makes us unique. Playfully edited, the film ends with a serious warning about human violence. This is the English-language international version.",
+"onderwerp_en": "Human and animal behaviour",
+"taal_en": "English international version"
 },
 {
 "id": "UakjjGggQTc",
@@ -2308,7 +2323,7 @@
 "lijst": "docu",
 "genre": "true crime",
 "onderwerp": "Zaak Friedman",
-"beschrijving": "Een ogenschijnlijk gewoon gezin uit Long Island valt uiteen na beschuldigingen van misbruik.",
+"beschrijving": "Andrew Jarecki wilde een film maken over clowns in New York en kwam zo bij David Friedman, wiens vader Arnold en broer Jesse eind jaren tachtig werden aangeklaagd. De familie had thuisvideo's van de ruzies en het proces. De film laat bewust in het midden wat er echt gebeurde. Verontrustend, en genomineerd voor een Oscar.",
 "duur": 108,
 "imdb": 7.6,
 "rt": 97,
@@ -2316,7 +2331,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "truecrime"
-]
+],
+"kort": "Een gewoon ogend gezin uit Long Island valt uiteen als vader en zoon worden beschuldigd van kindermisbruik. De familie filmde alles zelf.",
+"kort_en": "An ordinary-seeming Long Island family falls apart when father and son are accused of child abuse. The family filmed everything themselves.",
+"beschrijving_en": "Andrew Jarecki set out to make a film about clowns in New York and met David Friedman, whose father Arnold and brother Jesse were charged in the late 1980s. The family had home videos of their arguments and the trial. The film deliberately leaves open what really happened. Disturbing, and nominated for an Oscar.",
+"onderwerp_en": "The Friedman family case",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "JaFVr_cJJIY",
@@ -2325,7 +2345,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Eén dag op aarde",
-"beschrijving": "Samengesteld uit duizenden video's die mensen over de hele wereld op 24 juli 2010 maakten.",
+"beschrijving": "YouTube en Ridley Scott riepen mensen op om een gewone dag vast te leggen, en kregen meer dan 80.000 inzendingen uit 192 landen. Van een geboorte tot een man die elke dag zijn eigen hart moet controleren, van een Koreaanse fietser tot een Peruaanse schoenpoetser. Kleine momenten vormen samen een portret van de mensheid. Ontroerend en verrassend.",
 "duur": 95,
 "imdb": 7.6,
 "rt": 79,
@@ -2333,7 +2353,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Duizenden mensen over de hele wereld filmden hun dag op 24 juli 2010. Kevin Macdonald monteerde er één film van.",
+"kort_en": "Thousands of people around the world filmed their day on 24 July 2010. Kevin Macdonald edited it into a single film.",
+"beschrijving_en": "YouTube and Ridley Scott asked people to record an ordinary day and received more than 80,000 submissions from 192 countries. From a birth to a cyclist from Korea and a shoeshine boy in Peru. Small moments together form a portrait of humanity. Moving and surprising.",
+"onderwerp_en": "One day around the world",
+"taal_en": "Multilingual; subtitles in many languages, including Dutch"
 },
 {
 "id": "qOyyrp6Ykq8",
@@ -2342,7 +2367,7 @@
 "lijst": "docu",
 "genre": "biografie/politiek",
 "onderwerp": "Ruth Bader Ginsburg",
-"beschrijving": "Portret van rechter Ruth Bader Ginsburg en haar strijd voor gelijke rechten.",
+"beschrijving": "Julie Cohen en Betsy West volgen Ginsburg in de sportschool, bij de opera en in de rechtszaal. Ze laten zien hoe zij als advocaat in de jaren zeventig zaken over discriminatie van vrouwen won. Ook haar huwelijk met Marty Ginsburg en haar vriendschap met de conservatieve rechter Scalia komen aan bod. Warm en informatief.",
 "duur": 98,
 "imdb": 7.6,
 "rt": 93,
@@ -2351,7 +2376,12 @@
 "onderwerpen": [
 "mensen",
 "politiek"
-]
+],
+"kort": "Een portret van Ruth Bader Ginsburg, de rechter van het Amerikaanse Hooggerechtshof die op hoge leeftijd een popicoon werd. Over een leven lang strijd voor gelijkheid.",
+"kort_en": "A portrait of Ruth Bader Ginsburg, the US Supreme Court justice who became a pop icon in her old age. About a lifetime fighting for equality.",
+"beschrijving_en": "Julie Cohen and Betsy West follow Ginsburg at the gym, at the opera and in court. They show how, as a lawyer in the 1970s, she won cases about discrimination against women. Her marriage to Marty Ginsburg and her friendship with conservative justice Scalia also feature. Warm and informative.",
+"onderwerp_en": "Ruth Bader Ginsburg",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "3IAcRjBq93Y",
@@ -2360,7 +2390,7 @@
 "lijst": "docu",
 "genre": "maatschappij/geschiedenis",
 "onderwerp": "Inuit in Canada",
-"beschrijving": "Robert Flaherty's klassieke film over het leven van een Inuit-familie in het Canadese noorden.",
+"beschrijving": "Je ziet Nanook jagen op walrussen en zeehonden, een iglo bouwen en vissen door het ijs. Flaherty liet veel scènes in scène zetten en koos oudere technieken om een traditioneel leven te tonen, wat later kritiek opleverde. Toch is het een indrukwekkende film over leven in extreme kou. Een stomme film met tussentitels.",
 "duur": 78,
 "imdb": 7.6,
 "rt": 100,
@@ -2369,7 +2399,12 @@
 "onderwerpen": [
 "maatschappij",
 "geschiedenis"
-]
+],
+"kort": "Robert Flaherty volgt de Inuit Nanook en zijn familie in het noorden van Canada. Een van de eerste lange documentaires ooit.",
+"kort_en": "Robert Flaherty follows the Inuk Nanook and his family in northern Canada. One of the very first feature-length documentaries.",
+"beschrijving_en": "You see Nanook hunting walrus and seal, building an igloo and fishing through the ice. Flaherty staged many scenes and chose older techniques to show a traditional way of life, which later drew criticism. Still, it is an impressive film about life in extreme cold. A silent film with intertitles.",
+"onderwerp_en": "Inuit life in the Arctic",
+"taal_en": "Silent film with intertitles"
 },
 {
 "id": "Z2E4QXhDdF4",
@@ -2378,7 +2413,7 @@
 "lijst": "docu",
 "genre": "sport/cultuur",
 "onderwerp": "Skateboarden in Dogtown",
-"beschrijving": "Over de Z-Boys, het skateboardteam uit Venice en Santa Monica dat de sport in de jaren zeventig veranderde.",
+"beschrijving": "Stacy Peralta, zelf een van de Z-Boys, vertelt over het team van de Zephyr-surfshop. Tijdens een droogte skaten ze in lege zwembaden en ontwikkelen ze een stijl die de sport voorgoed verandert. Er komen ook Tony Alva en Jay Adams aan het woord. Snel gemonteerd met veel originele foto's en rockmuziek.",
 "duur": 91,
 "imdb": 7.6,
 "rt": 91,
@@ -2387,7 +2422,12 @@
 "onderwerpen": [
 "sport",
 "kunst"
-]
+],
+"kort": "Hoe een groep surfers uit een arme wijk van Los Angeles in de jaren zeventig het skateboarden uitvond zoals we het nu kennen. Verteld door Sean Penn.",
+"kort_en": "How a group of surfers from a poor part of Los Angeles reinvented skateboarding in the 1970s. Narrated by Sean Penn.",
+"beschrijving_en": "Stacy Peralta, himself one of the Z-Boys, tells the story of the Zephyr surf shop team. During a drought they skate in empty swimming pools and develop a style that changes the sport forever. Tony Alva and Jay Adams also speak. Fast-paced, with lots of original photos and rock music.",
+"onderwerp_en": "Skateboarding history",
+"taal_en": "English; Spanish subtitles"
 },
 {
 "id": "uep5zOrsAEA",
@@ -2396,7 +2436,7 @@
 "lijst": "docu",
 "genre": "technologie/maatschappij",
 "onderwerp": "Elektrische auto",
-"beschrijving": "Waarom de elektrische auto EV1 van General Motors eind jaren negentig weer van de weg verdween.",
+"beschrijving": "Chris Paine onderzoekt het verhaal van de EV1, een elektrische auto die door de rijders werd geliefd. Hij kijkt naar de rol van autofabrikanten, oliemaatschappijen, de overheid en de consument. Bekende rijders als Tom Hanks en Mel Gibson komen aan het woord. Martin Sheen vertelt.",
 "duur": 92,
 "imdb": 7.6,
 "rt": 88,
@@ -2405,7 +2445,12 @@
 "onderwerpen": [
 "wetenschap",
 "maatschappij"
-]
+],
+"kort": "In de jaren negentig reden er in Californië elektrische auto's rond, tot General Motors ze terughaalde en vernietigde. Wie zat erachter?",
+"kort_en": "In the 1990s electric cars were on the road in California, until General Motors recalled and destroyed them. Who was behind it?",
+"beschrijving_en": "Chris Paine investigates the story of the EV1, an electric car its drivers loved. He looks at the role of carmakers, oil companies, the government and consumers. Famous drivers such as Tom Hanks and Mel Gibson speak. Narrated by Martin Sheen.",
+"onderwerp_en": "The EV1 electric car",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "UzNl_vA9XWQ",
@@ -2414,7 +2459,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "National Spelling Bee",
-"beschrijving": "Acht kinderen bereiden zich voor op het nationale spellingkampioenschap in de VS.",
+"beschrijving": "Jeffrey Blitz volgt kinderen met heel verschillende achtergronden, van een dochter van Mexicaanse immigranten tot een zoon van Indiase ouders die alles uit de kast trekken. Je ziet hoe ze oefenen en wat de wedstrijd voor hun families betekent. De finale in Washington is net zo spannend als een sportwedstrijd. Genomineerd voor een Oscar.",
 "duur": 97,
 "imdb": 7.6,
 "rt": null,
@@ -2422,7 +2467,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Acht kinderen uit heel Amerika bereiden zich voor op de nationale spellingwedstrijd. Spannend, grappig en ontroerend.",
+"kort_en": "Eight children from across America prepare for the national spelling bee. Tense, funny and moving.",
+"beschrijving_en": "Jeffrey Blitz follows children from very different backgrounds, from the daughter of Mexican immigrants to the son of Indian parents who go all out. You see how they practise and what the contest means to their families. The final in Washington is as tense as any sporting event. Nominated for an Oscar.",
+"onderwerp_en": "The national spelling bee",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "7t89iQ_Ykw8",
@@ -2431,7 +2481,7 @@
 "lijst": "docu",
 "genre": "maatschappij/true crime",
 "onderwerp": "Seksueel geweld in het Amerikaanse leger",
-"beschrijving": "Over seksueel geweld tegen militairen binnen het Amerikaanse leger en het gebrek aan vervolging.",
+"beschrijving": "Kirby Dick laat vrouwen en mannen aan het woord die door collega's werden verkracht. Ze vertellen hoe ze werden tegengewerkt, niet geloofd of zelf gestraft. De film laat zien dat daders zelden worden vervolgd omdat commandanten beslissen. Na het zien van de film veranderde de Amerikaanse minister van Defensie de regels. Genomineerd voor een Oscar.",
 "duur": 98,
 "imdb": 7.6,
 "rt": 99,
@@ -2440,7 +2490,12 @@
 "onderwerpen": [
 "maatschappij",
 "truecrime"
-]
+],
+"kort": "Militairen vertellen over seksueel geweld in het Amerikaanse leger en hoe hun klachten werden genegeerd. Een film die tot echte veranderingen leidde.",
+"kort_en": "Service members talk about sexual assault in the US military and how their complaints were ignored. A film that led to real change.",
+"beschrijving_en": "Kirby Dick lets women and men speak who were raped by colleagues. They describe how they were obstructed, disbelieved or even punished themselves. The film shows that perpetrators are rarely prosecuted because commanders decide. After seeing the film the US defence secretary changed the rules. Nominated for an Oscar.",
+"onderwerp_en": "Sexual assault in the US military",
+"taal_en": "English"
 },
 {
 "id": "zMI_SNrZRzQ",
@@ -2449,7 +2504,7 @@
 "lijst": "docu",
 "genre": "politiek/media",
 "onderwerp": "Tv-debatten 1968",
-"beschrijving": "De felle televisiedebatten tussen William F. Buckley jr. en Gore Vidal tijdens de conventies van 1968.",
+"beschrijving": "Zender ABC zette de twee intellectuelen tegenover elkaar tijdens de partijconventies. De debatten werden steeds persoonlijker en eindigden met beledigingen die toen ongehoord waren. Morgan Neville en Robert Gordon laten zien hoe hier het begin ligt van de schreeuwende praatprogramma's van nu. Met stemmen van Kelsey Grammer en John Lithgow.",
 "duur": 88,
 "imdb": 7.6,
 "rt": 93,
@@ -2457,7 +2512,12 @@
 "streaming": "Alleen huur/koop: Apple TV (huur/koop)",
 "onderwerpen": [
 "politiek"
-]
+],
+"kort": "In 1968 debatteren de conservatieve William F. Buckley en de linkse Gore Vidal live op tv. Hun ruzies veranderden de politieke televisie voorgoed.",
+"kort_en": "In 1968 conservative William F. Buckley and liberal Gore Vidal debate live on TV. Their clashes changed political television forever.",
+"beschrijving_en": "ABC put the two intellectuals face to face during the party conventions. The debates grew increasingly personal and ended in insults that were unheard of at the time. Morgan Neville and Robert Gordon show how this marked the start of today's shouting-match talk shows. With the voices of Kelsey Grammer and John Lithgow.",
+"onderwerp_en": "The Buckley-Vidal debates",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "K-utsxnUfXM",
@@ -2466,7 +2526,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Bijbelverkopers",
-"beschrijving": "De gebroeders Maysles volgen vier verkopers die van deur tot deur bijbels verkopen.",
+"beschrijving": "Albert en David Maysles en Charlotte Zwerin volgen vooral Paul Brennan, die steeds minder verkoopt en het vertrouwen in zichzelf verliest. Je ziet de verkoopgesprekken in huiskamers, de motiverende bijeenkomsten en de lange autoritten. Zonder commentaar ontstaat een melancholiek beeld van de Amerikaanse droom. Een van de belangrijkste films van de direct cinema.",
 "duur": 91,
 "imdb": 7.6,
 "rt": 100,
@@ -2474,7 +2534,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Vier verkopers trekken van deur tot deur om dure bijbels te verkopen aan arme gezinnen. Een klassieker van de gebroeders Maysles.",
+"kort_en": "Four salesmen go door to door selling expensive Bibles to poor families. A classic by the Maysles brothers.",
+"beschrijving_en": "Albert and David Maysles and Charlotte Zwerin mainly follow Paul Brennan, who sells less and less and loses faith in himself. You see the sales pitches in living rooms, the motivational meetings and the long drives. Without narration, a melancholy picture of the American dream emerges. One of the key films of direct cinema.",
+"onderwerp_en": "Door-to-door Bible salesmen",
+"taal_en": "English"
 },
 {
 "id": "9DM-EGjb9MQ",
@@ -2483,7 +2548,7 @@
 "lijst": "docu",
 "genre": "politiek/geschiedenis",
 "onderwerp": "Shin Bet",
-"beschrijving": "Zes voormalige hoofden van de Israëlische veiligheidsdienst Shin Bet kijken terug op hun beleid.",
+"beschrijving": "Dror Moreh interviewde de mannen die tussen 1980 en 2011 de dienst leidden. Ze vertellen over terrorismebestrijding, verhoren, gerichte liquidaties en de moord op premier Rabin. Meerdere van hen stellen dat militaire middelen geen vrede brengen. Een zeldzame blik in een geheime wereld, genomineerd voor een Oscar.",
 "duur": 101,
 "imdb": 7.6,
 "rt": 94,
@@ -2492,7 +2557,12 @@
 "onderwerpen": [
 "politiek",
 "geschiedenis"
-]
+],
+"kort": "Zes voormalige hoofden van de Israëlische veiligheidsdienst Shin Bet blikken openhartig terug. Hun conclusies zijn verrassend kritisch.",
+"kort_en": "Six former heads of Israel's Shin Bet security service look back frankly. Their conclusions are surprisingly critical.",
+"beschrijving_en": "Dror Moreh interviewed the men who led the service between 1980 and 2011. They talk about counter-terrorism, interrogations, targeted killings and the assassination of Prime Minister Rabin. Several of them argue that military means will not bring peace. A rare glimpse into a secret world, nominated for an Oscar.",
+"onderwerp_en": "Israel's Shin Bet security service",
+"taal_en": "Hebrew; automatic Hebrew subtitles"
 },
 {
 "id": "pHSHhTlawR8",
@@ -2501,7 +2571,7 @@
 "lijst": "docu",
 "genre": "geschiedenis",
 "onderwerp": "Koude Oorlog en atoombom",
-"beschrijving": "Collage van propaganda-, nieuws- en instructiefilms uit de begintijd van de atoombom.",
+"beschrijving": "Kevin Rafferty, Jayne Loader en Pierce Rafferty gebruiken alleen bestaand materiaal: overheidsfilms, nieuwsbeelden en popliedjes. Zo zie je hoe Amerikanen werd geleerd dat ze een atoomaanval konden overleven door onder hun schoolbank te duiken. Zonder commentaar laat de film de absurditeit voor zich spreken. Een cultklassieker uit de tijd van de Koude Oorlog.",
 "duur": 86,
 "imdb": 7.6,
 "rt": 92,
@@ -2509,7 +2579,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "Een collage van Amerikaanse propagandafilms over de atoombom uit de jaren veertig en vijftig. Zwart humoristisch en angstaanjagend.",
+"kort_en": "A collage of American propaganda films about the atomic bomb from the 1940s and 1950s. Darkly funny and frightening.",
+"beschrijving_en": "Kevin Rafferty, Jayne Loader and Pierce Rafferty use only existing material: government films, newsreels and pop songs. You see how Americans were taught they could survive a nuclear attack by ducking under their school desks. Without narration, the film lets the absurdity speak for itself. A cult classic from the Cold War era.",
+"onderwerp_en": "Atomic bomb propaganda",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "_dZ8zKbP2r0",
@@ -2518,7 +2593,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/oorlog",
 "onderwerp": "Val van Saigon 1975",
-"beschrijving": "De chaotische laatste dagen van de Vietnamoorlog en de evacuatie van Saigon.",
+"beschrijving": "Rory Kennedy spreekt met diplomaten, militairen en Vietnamezen die erbij waren. Sommige Amerikanen negeerden bevelen om Zuid-Vietnamese collega's en hun families te redden. Je ziet helikopters op daken en schepen vol vluchtelingen. Een spannende reconstructie die werd genomineerd voor een Oscar.",
 "duur": 98,
 "imdb": 7.6,
 "rt": 95,
@@ -2526,7 +2601,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "In april 1975 nadert het Noord-Vietnamese leger Saigon. Amerikanen en Zuid-Vietnamezen proberen zo veel mogelijk mensen te evacueren.",
+"kort_en": "In April 1975 the North Vietnamese army closes in on Saigon. Americans and South Vietnamese try to evacuate as many people as possible.",
+"beschrijving_en": "Rory Kennedy talks to diplomats, soldiers and Vietnamese people who were there. Some Americans defied orders to rescue South Vietnamese colleagues and their families. You see helicopters on rooftops and ships full of refugees. A gripping reconstruction nominated for an Oscar.",
+"onderwerp_en": "The fall of Saigon",
+"taal_en": "English; subtitled"
 },
 {
 "id": "d95J8yzvjbQ",
@@ -2535,7 +2615,7 @@
 "lijst": "docu",
 "genre": "wetenschap/technologie",
 "onderwerp": "DeepMind en AI",
-"beschrijving": "Vijf jaar achter de schermen bij DeepMind, van de eerste AI-doorbraak tot AlphaFold.",
+"beschrijving": "De film volgt Hassabis en zijn team in hun zoektocht naar kunstmatige algemene intelligentie. Je ziet hoe AlphaGo de beste Go-speler ter wereld verslaat en hoe AlphaFold de structuur van eiwitten voorspelt. Ook de risico's en ethische vragen van AI komen aan bod. Gemaakt door het team achter AlphaGo, en het lab werkte mee.",
 "duur": 84,
 "imdb": 7.6,
 "rt": null,
@@ -2543,7 +2623,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "wetenschap"
-]
+],
+"kort": "Vijf jaar achter de schermen bij DeepMind, het AI-lab van Demis Hassabis. Van computerspellen tot de Nobelprijs voor AlphaFold.",
+"kort_en": "Five years behind the scenes at DeepMind, Demis Hassabis's AI lab. From computer games to the Nobel Prize for AlphaFold.",
+"beschrijving_en": "The film follows Hassabis and his team in their quest for artificial general intelligence. You see AlphaGo beat the world's best Go player and AlphaFold predict the structure of proteins. The risks and ethical questions of AI are also discussed. Made by the team behind AlphaGo, with the lab's cooperation.",
+"onderwerp_en": "DeepMind and artificial intelligence",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "eYZxcCPGzm8",
@@ -2552,7 +2637,7 @@
 "lijst": "docu",
 "genre": "Nederlands/maatschappij",
 "onderwerp": "Nederlanders in de jaren zestig",
-"beschrijving": "Bert Haanstra's speelse portret van de Nederlanders en hun gewoonten (Alleman).",
+"beschrijving": "Haanstra filmde Nederlanders op het strand, in de kerk, op de markt en in de polder, vaak zonder dat ze het wisten. Hij bouwt de film op als een speels mozaïek over een klein en vol land. Alleman was in 1963 een enorm bioscoopsucces en werd genomineerd voor een Oscar. In deze versie geeft Haanstra zelf Engels commentaar.",
 "duur": 83,
 "imdb": 7.6,
 "rt": null,
@@ -2560,7 +2645,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Bert Haanstra laat met verborgen camera en veel humor zien hoe Nederlanders leven, werken en feesten. De internationale versie van Alleman.",
+"kort_en": "Bert Haanstra uses hidden cameras and plenty of humour to show how the Dutch live, work and celebrate. The international version of Alleman.",
+"beschrijving_en": "Haanstra filmed Dutch people at the beach, in church, at the market and in the polder, often without them knowing. He builds the film as a playful mosaic of a small, crowded country. Alleman was a huge box-office hit in 1963 and was nominated for an Oscar. In this version Haanstra himself provides English commentary.",
+"onderwerp_en": "The Dutch and their habits",
+"taal_en": "English international version with Haanstra's commentary"
 },
 {
 "id": "40p5hCsW7IY",
@@ -2569,7 +2659,7 @@
 "lijst": "docu",
 "genre": "politiek",
 "onderwerp": "Bush-regering na 9/11",
-"beschrijving": "Michael Moore bekritiseert de regering-Bush, de oorlog in Irak en de nasleep van 11 september.",
+"beschrijving": "Moore begint bij de omstreden verkiezing van 2000 en laat zien hoe Bush op 11 september reageerde. Hij legt banden tussen de familie Bush en Saoedische zakenlieden en volgt een moeder uit Flint die haar zoon in Irak verloor. De film won de Gouden Palm in Cannes. Fel, eenzijdig en een grote invloed op het debat in die tijd.",
 "duur": 122,
 "imdb": 7.5,
 "rt": 83,
@@ -2577,7 +2667,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "politiek"
-]
+],
+"kort": "Michael Moore valt de regering van George W. Bush aan over 11 september en de oorlog in Irak. De best bezochte documentaire ooit in de VS.",
+"kort_en": "Michael Moore attacks the George W. Bush administration over 9/11 and the Iraq war. The highest-grossing documentary ever in the US.",
+"beschrijving_en": "Moore starts with the disputed 2000 election and shows how Bush reacted on 11 September. He draws links between the Bush family and Saudi businessmen and follows a mother from Flint who lost her son in Iraq. The film won the Palme d'Or at Cannes. Fierce, one-sided and hugely influential in the debate of the time.",
+"onderwerp_en": "The Bush administration and Iraq",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "_0vRuHn9MmI",
@@ -2586,7 +2681,7 @@
 "lijst": "docu",
 "genre": "economie/true crime",
 "onderwerp": "Enron-schandaal",
-"beschrijving": "Hoe energiebedrijf Enron door fraude ten onder ging.",
+"beschrijving": "Alex Gibney baseert zich op het boek van journalisten Bethany McLean en Peter Elkind. Hij laat zien hoe topmannen Kenneth Lay en Jeff Skilling winsten verzonnen en hoe handelaren de stroomcrisis in Californië uitbuitten. Opnamen van telefoongesprekken maken het pijnlijk concreet. Duizenden werknemers verloren hun pensioen. Genomineerd voor een Oscar.",
 "duur": 109,
 "imdb": 7.5,
 "rt": 97,
@@ -2595,7 +2690,12 @@
 "onderwerpen": [
 "politiek",
 "truecrime"
-]
+],
+"kort": "Hoe energiebedrijf Enron met boekhoudtrucs een van de grootste bedrijven van Amerika werd en in 2001 instortte. Een helder verhaal over hebzucht.",
+"kort_en": "How energy company Enron used accounting tricks to become one of America's biggest companies and then collapsed in 2001. A clear story of greed.",
+"beschrijving_en": "Alex Gibney bases the film on the book by journalists Bethany McLean and Peter Elkind. He shows how executives Kenneth Lay and Jeff Skilling invented profits and how traders exploited the California power crisis. Recordings of phone calls make it painfully concrete. Thousands of employees lost their pensions. Nominated for an Oscar.",
+"onderwerp_en": "The Enron scandal",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "y9sCdPdoKLk",
@@ -2604,7 +2704,7 @@
 "lijst": "docu",
 "genre": "maatschappij/biografie",
 "onderwerp": "Edith en Edie Beale",
-"beschrijving": "De Maysles-broers portretteren moeder en dochter Beale, familie van Jackie Kennedy, in hun vervallen landhuis.",
+"beschrijving": "Edith Bouvier Beale en haar dochter Little Edie leven teruggetrokken in East Hampton, tussen wasbeertjes en stapels afval. Ze zingen, ruziën en praten over vroeger, toen Little Edie een toekomst als danseres leek te hebben. De Maysles laten hen gewoon zijn wie ze zijn. Grappig, verdrietig en onvergetelijk.",
 "duur": 95,
 "imdb": 7.5,
 "rt": 94,
@@ -2613,7 +2713,12 @@
 "onderwerpen": [
 "maatschappij",
 "mensen"
-]
+],
+"kort": "Een excentrieke moeder en dochter, familie van Jackie Kennedy, wonen in een vervallen villa vol katten. Een cultklassieker van de gebroeders Maysles.",
+"kort_en": "An eccentric mother and daughter, relatives of Jackie Kennedy, live in a crumbling mansion full of cats. A cult classic by the Maysles brothers.",
+"beschrijving_en": "Edith Bouvier Beale and her daughter Little Edie live reclusively in East Hampton among raccoons and heaps of rubbish. They sing, bicker and talk about the past, when Little Edie seemed to have a future as a dancer. The Maysles simply let them be themselves. Funny, sad and unforgettable.",
+"onderwerp_en": "Big Edie and Little Edie Beale",
+"taal_en": "English"
 },
 {
 "id": "D6ivmgA2gIo",
@@ -2622,7 +2727,7 @@
 "lijst": "docu",
 "genre": "biografie",
 "onderwerp": "Familie van Sarah Polley",
-"beschrijving": "Sarah Polley onderzoekt een familiegeheim en hoe familieleden zich hetzelfde verhaal verschillend herinneren.",
+"beschrijving": "Polley interviewt haar vader, broers, zussen en vrienden van haar overleden moeder Diane. Iedereen vertelt het verhaal net iets anders. Gaandeweg komt een familiegeheim naar boven over wie haar biologische vader is. Polley speelt ook met wat echt en nagespeeld is, en dat maakt de film extra bijzonder.",
 "duur": 109,
 "imdb": 7.5,
 "rt": 94,
@@ -2630,7 +2735,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "mensen"
-]
+],
+"kort": "Actrice en regisseur Sarah Polley onderzoekt een geheim in haar eigen familie. Een slimme film over hoe we verhalen vertellen.",
+"kort_en": "Actress and director Sarah Polley investigates a secret in her own family. A clever film about how we tell stories.",
+"beschrijving_en": "Polley interviews her father, siblings and friends of her late mother Diane. Everyone tells the story slightly differently. Gradually a family secret emerges about who her biological father is. Polley also plays with what is real and what is re-enacted, which makes the film all the more remarkable.",
+"onderwerp_en": "Sarah Polley's family",
+"taal_en": "English"
 },
 {
 "id": "exLWO-tKaU4",
@@ -2639,7 +2749,7 @@
 "lijst": "docu",
 "genre": "true crime/kunst",
 "onderwerp": "Kunstenares en dief",
-"beschrijving": "Een Tsjechische kunstenares raakt bevriend met de man die haar schilderijen stal.",
+"beschrijving": "In Oslo werden twee schilderijen van Barbora Kysilkova gestolen. Bij de rechtszaak vraagt zij de dief, Karl-Bertil Nordland, of ze hem mag schilderen. Er ontstaat een bijzondere band tussen twee mensen die allebei met hun eigen problemen worstelen. Benjamin Ree vertelt het verhaal vanuit beide kanten, met verrassende wendingen.",
 "duur": 107,
 "imdb": 7.5,
 "rt": 97,
@@ -2648,7 +2758,12 @@
 "onderwerpen": [
 "truecrime",
 "kunst"
-]
+],
+"kort": "Een Tsjechische kunstenares raakt bevriend met de man die twee van haar schilderijen stal. Een ongewoon en ontroerend verhaal.",
+"kort_en": "A Czech artist befriends the man who stole two of her paintings. An unusual and moving story.",
+"beschrijving_en": "Two paintings by Barbora Kysilkova were stolen in Oslo. At the trial she asks the thief, Karl-Bertil Nordland, if she can paint him. A remarkable bond develops between two people who both struggle with their own problems. Benjamin Ree tells the story from both sides, with surprising twists.",
+"onderwerp_en": "An artist and the thief who robbed her",
+"taal_en": "English"
 },
 {
 "id": "b0f8XpqWGXM",
@@ -2657,7 +2772,7 @@
 "lijst": "docu",
 "genre": "true crime",
 "onderwerp": "Frédéric Bourdin / Nicholas Barclay",
-"beschrijving": "Het bizarre verhaal van een Franse oplichter die zich voordeed als een vermiste Amerikaanse jongen.",
+"beschrijving": "In 1994 verdween de dertienjarige Nicholas Barclay in Texas. Drie jaar later meldde zich in Spanje een jongen die zei dat hij Nicholas was, terwijl hij ouder was en een andere oogkleur had. Bart Layton laat de oplichter Frédéric Bourdin en de familie zelf vertellen. Spannend als een thriller, met een verontrustend einde.",
 "duur": 99,
 "imdb": 7.4,
 "rt": 95,
@@ -2665,7 +2780,12 @@
 "streaming": "Alleen huur/koop: Apple TV (huur/koop)",
 "onderwerpen": [
 "truecrime"
-]
+],
+"kort": "Een Fransman doet zich voor als een vermiste Amerikaanse tiener en wordt door de familie met open armen ontvangen. Ongelooflijk maar waar.",
+"kort_en": "A Frenchman poses as a missing American teenager and is welcomed by the family with open arms. Incredible but true.",
+"beschrijving_en": "In 1994 thirteen-year-old Nicholas Barclay vanished in Texas. Three years later a young man in Spain claimed to be Nicholas, although he was older and had a different eye colour. Bart Layton lets the impostor Frédéric Bourdin and the family tell the story themselves. As tense as a thriller, with an unsettling ending.",
+"onderwerp_en": "Impostor Frédéric Bourdin",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "YCSo2hZRcXk",
@@ -2674,7 +2794,7 @@
 "lijst": "docu",
 "genre": "politiek",
 "onderwerp": "Amerikaanse verkiezingen 2018",
-"beschrijving": "Vier vrouwelijke kandidaten dagen gevestigde politici uit bij de Amerikaanse Congresverkiezingen van 2018.",
+"beschrijving": "Rachel Lears volgt Ocasio-Cortez, toen nog serveerster in de Bronx, en drie andere kandidaten in hun campagnes voor het Congres. Ze hebben weinig geld maar veel vrijwilligers. De film laat zien hoe zwaar zo'n campagne is en hoe onverwacht de uitslag kan zijn. Inspirerend en spannend, ook als je de afloop kent.",
 "duur": 87,
 "imdb": 7.4,
 "rt": 99,
@@ -2682,7 +2802,12 @@
 "streaming": "Netflix",
 "onderwerpen": [
 "politiek"
-]
+],
+"kort": "Vier vrouwen zonder politieke ervaring dagen in 2018 gevestigde Amerikaanse politici uit. Een van hen is Alexandria Ocasio-Cortez.",
+"kort_en": "Four women with no political experience challenge established US politicians in 2018. One of them is Alexandria Ocasio-Cortez.",
+"beschrijving_en": "Rachel Lears follows Ocasio-Cortez, then a bartender in the Bronx, and three other candidates in their campaigns for Congress. They have little money but lots of volunteers. The film shows how tough such a campaign is and how unexpected the outcome can be. Inspiring and gripping, even if you know how it ends.",
+"onderwerp_en": "Grassroots candidates for Congress",
+"taal_en": "English; subtitles in many languages, including Dutch"
 },
 {
 "id": "PHfaonlVEfg",
@@ -2691,7 +2816,7 @@
 "lijst": "muziek",
 "genre": "Folk/rock",
 "onderwerp": "Sixto Rodriguez",
-"beschrijving": "Twee Zuid-Afrikaanse fans gaan op zoek naar de mysterieuze singer-songwriter Rodriguez, die in de VS onbekend bleef maar in Zuid-Afrika een legende werd.",
+"beschrijving": "Begin jaren zeventig maakte Sixto Rodriguez in Detroit twee albums die in de VS flopten. In Zuid-Afrika werden ze een symbool van verzet tegen apartheid, terwijl niemand wist wie hij was. Er gingen verhalen dat hij zich op het podium had gedood. Malik Bendjelloul volgt de zoektocht naar de waarheid. Een feelgoodfilm met prachtige muziek.",
 "duur": 86,
 "imdb": 8.2,
 "rt": 95,
@@ -2700,7 +2825,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "folk"
+"muziekgenre": "folk",
+"kort": "Twee Zuid-Afrikaanse fans zoeken uit wat er gebeurd is met de Amerikaanse zanger Rodriguez, die in hun land groter was dan Elvis. Een Oscarwinnaar met een onwaarschijnlijke ontknoping.",
+"kort_en": "Two South African fans try to find out what happened to American singer Rodriguez, who was bigger than Elvis in their country. An Oscar winner with an improbable twist.",
+"beschrijving_en": "In the early 1970s Sixto Rodriguez made two albums in Detroit that flopped in the US. In South Africa they became a symbol of resistance to apartheid, though nobody knew who he was. Rumours said he had killed himself on stage. Malik Bendjelloul follows the search for the truth. A feel-good film with wonderful music.",
+"onderwerp_en": "Singer Sixto Rodriguez",
+"taal_en": "English"
 },
 {
 "id": "D8NnWqHm9bY",
@@ -2709,7 +2839,7 @@
 "lijst": "muziek",
 "genre": "Documentaire/LHBTQ",
 "onderwerp": "Ballroomscene New York",
-"beschrijving": "Portret van de ballroomcultuur in New York in de jaren tachtig, met drag, voguing en de huizen van de zwarte en latino LHBTQ-gemeenschap.",
+"beschrijving": "Jennie Livingston filmde de balls in Harlem, waar deelnemers in categorieën strijden om wie het meest overtuigend een rol speelt. Ze spreekt met legendes als Pepper LaBeija, Dorian Corey en Willi Ninja, de man achter het voguing. De 'houses' werken als nieuwe families voor jongeren die thuis zijn verstoten. Een film over stijl, armoede, racisme en trots.",
 "duur": 77,
 "imdb": 8.2,
 "rt": 99,
@@ -2718,7 +2848,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "dance"
+"muziekgenre": "dance",
+"kort": "De ballroomscene van zwarte en Latijns-Amerikaanse queer en trans New Yorkers in de jaren tachtig. Een liefdevol portret dat de popcultuur blijvend beïnvloedde.",
+"kort_en": "The ballroom scene of Black and Latino queer and trans New Yorkers in the 1980s. A loving portrait that left a lasting mark on pop culture.",
+"beschrijving_en": "Jennie Livingston filmed the balls in Harlem, where contestants compete in categories to perform a role most convincingly. She talks to legends such as Pepper LaBeija, Dorian Corey and Willi Ninja, the man behind voguing. The 'houses' act as new families for young people rejected at home. A film about style, poverty, racism and pride.",
+"onderwerp_en": "New York's ballroom scene",
+"taal_en": "English; Spanish subtitles"
 },
 {
 "id": "7CrqOG_Qkns",
@@ -2727,7 +2862,7 @@
 "lijst": "muziek",
 "genre": "Rock/festival",
 "onderwerp": "Woodstock-festival",
-"beschrijving": "Oscarwinnend verslag van het legendarische festival van 1969, met optredens van onder meer Jimi Hendrix, Santana en The Who.",
+"beschrijving": "Michael Wadleigh en een team met onder anderen Martin Scorsese en Thelma Schoonmaker filmden drie dagen lang op het podium en tussen het publiek. Naast optredens van Joe Cocker, Janis Joplin en Crosby, Stills & Nash zie je modder, regen, naakte zwemmers en lokale bewoners. De gesplitste beelden waren toen vernieuwend. Een van de beroemdste concertfilms ooit.",
 "duur": 184,
 "imdb": 8.1,
 "rt": 100,
@@ -2736,7 +2871,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Het legendarische festival van 1969, met Jimi Hendrix, The Who, Santana en een half miljoen bezoekers. Een Oscarwinnaar die de tijdgeest vangt.",
+"kort_en": "The legendary 1969 festival, with Jimi Hendrix, The Who, Santana and half a million visitors. An Oscar winner that captures the spirit of the age.",
+"beschrijving_en": "Michael Wadleigh and a crew including Martin Scorsese and Thelma Schoonmaker filmed for three days on stage and among the crowd. Besides performances by Joe Cocker, Janis Joplin and Crosby, Stills & Nash, you see mud, rain, skinny-dippers and local residents. The split-screen images were groundbreaking at the time. One of the most famous concert films ever.",
+"onderwerp_en": "The Woodstock festival",
+"taal_en": "English"
 },
 {
 "id": "ZJZJK0V9fc4",
@@ -2745,7 +2885,7 @@
 "lijst": "muziek",
 "genre": "Hiphop",
 "onderwerp": "Tupac Shakur",
-"beschrijving": "Tupac vertelt in archiefmateriaal en in zijn eigen woorden over zijn leven, muziek en dood.",
+"beschrijving": "Lauren Lazin maakte de film in samenwerking met Tupacs moeder Afeni Shakur. Doordat hij alleen zelf aan het woord is, voelt het als een autobiografie. Hij praat over zijn jeugd, zijn muziek, de gevangenis, de rivaliteit tussen oost- en westkust en zijn angst om jong te sterven. Genomineerd voor een Oscar.",
 "duur": 113,
 "imdb": 7.9,
 "rt": 77,
@@ -2754,7 +2894,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "hiphop"
+"muziekgenre": "hiphop",
+"kort": "Tupac Shakur vertelt zijn eigen levensverhaal, volledig opgebouwd uit interviews en archiefbeelden. Van de Black Panthers tot zijn dood in 1996.",
+"kort_en": "Tupac Shakur tells his own life story, built entirely from interviews and archive footage. From the Black Panthers to his death in 1996.",
+"beschrijving_en": "Lauren Lazin made the film in collaboration with Tupac's mother Afeni Shakur. Because only he speaks, it feels like an autobiography. He talks about his childhood, his music, prison, the East Coast-West Coast rivalry and his fear of dying young. Nominated for an Oscar.",
+"onderwerp_en": "Tupac Shakur",
+"taal_en": "English"
 },
 {
 "id": "ULWtfUmDphE",
@@ -2763,7 +2908,7 @@
 "lijst": "muziek",
 "genre": "Reggae",
 "onderwerp": "Bob Marley",
-"beschrijving": "Een uitgebreide biografie van Bob Marley, van zijn jeugd in Jamaica tot zijn wereldwijde invloed, gemaakt met medewerking van zijn zoon Ziggy.",
+"beschrijving": "Kevin Macdonald spreekt met familie, bandleden, vriendinnen en zakenpartners. Hij laat zien hoe Marley als zoon van een witte vader en een zwarte moeder opgroeide, en hoe hij met The Wailers reggae wereldberoemd maakte. Ook de aanslag op zijn leven in 1976 en het concert dat vrede moest brengen komen aan bod. Een warm en volledig portret.",
 "duur": 144,
 "imdb": 7.9,
 "rt": 95,
@@ -2772,7 +2917,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "soul"
+"muziekgenre": "soul",
+"kort": "Een uitgebreide biografie van Bob Marley, van zijn jeugd in Jamaica tot zijn wereldwijde roem en vroege dood. Met medewerking van zijn familie.",
+"kort_en": "An extensive biography of Bob Marley, from his childhood in Jamaica to worldwide fame and early death. Made with his family's cooperation.",
+"beschrijving_en": "Kevin Macdonald talks to family, bandmates, girlfriends and business partners. He shows how Marley grew up as the son of a white father and a Black mother, and how he and The Wailers made reggae world-famous. The 1976 attempt on his life and the concert meant to bring peace also feature. A warm and thorough portrait.",
+"onderwerp_en": "Bob Marley",
+"taal_en": "English"
 },
 {
 "id": "jIRpTSk2yEY",
@@ -2781,7 +2931,7 @@
 "lijst": "muziek",
 "genre": "Rock/concertfilm",
 "onderwerp": "The Rolling Stones",
-"beschrijving": "De Maysles-broers volgen de Amerikaanse tournee van de Rolling Stones in 1969, die eindigt in het geweld bij Altamont.",
+"beschrijving": "Albert en David Maysles en Charlotte Zwerin filmden de concerten en de chaotische voorbereiding van het gratis festival, waar de Hells Angels de beveiliging deden. Tussendoor laten ze Mick Jagger en Charlie Watts naar de beelden kijken. Je ziet hoe de sfeer steeds grimmiger wordt. Een van de beste en meest verontrustende concertfilms.",
 "duur": 92,
 "imdb": 7.8,
 "rt": 93,
@@ -2790,7 +2940,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "De Rolling Stones-tournee van 1969 eindigt op het festival van Altamont, waar een fan wordt doodgestoken. Het einde van de jaren zestig in beeld.",
+"kort_en": "The Rolling Stones' 1969 tour ends at the Altamont festival, where a fan is stabbed to death. The end of the sixties on screen.",
+"beschrijving_en": "Albert and David Maysles and Charlotte Zwerin filmed the concerts and the chaotic organisation of the free festival, where the Hells Angels provided security. In between they show Mick Jagger and Charlie Watts watching the footage. You see the mood turning ever darker. One of the best and most disturbing concert films.",
+"onderwerp_en": "The Rolling Stones at Altamont",
+"taal_en": "English"
 },
 {
 "id": "BL9fF4Jtovc",
@@ -2799,7 +2954,7 @@
 "lijst": "muziek",
 "genre": "Soul/Motown",
 "onderwerp": "The Funk Brothers",
-"beschrijving": "Het verhaal van de Funk Brothers, de sessiemuzikanten achter honderden Motown-hits.",
+"beschrijving": "Paul Justman vertelt het verhaal van de sessiemuzikanten in de kelderstudio van Motown in Detroit. Met verhalen, nagespeelde scènes en een reünieconcert, waar zangers als Chaka Khan en Ben Harper hun hits opnieuw zingen. De overgebleven bandleden vertellen met humor over hun tijd. Een eerbetoon dat deze muzikanten eindelijk de erkenning geeft.",
 "duur": 108,
 "imdb": 7.8,
 "rt": 91,
@@ -2808,7 +2963,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "soul"
+"muziekgenre": "soul",
+"kort": "De Funk Brothers speelden op meer nummer 1-hits dan de Beatles, Elvis en de Rolling Stones samen. Toch kende niemand hun namen.",
+"kort_en": "The Funk Brothers played on more number-one hits than the Beatles, Elvis and the Rolling Stones combined. Yet nobody knew their names.",
+"beschrijving_en": "Paul Justman tells the story of the session musicians in Motown's basement studio in Detroit. With anecdotes, re-enactments and a reunion concert where singers such as Chaka Khan and Ben Harper sing the hits again. The surviving band members talk about their time with humour. A tribute that finally gives these musicians recognition.",
+"onderwerp_en": "The Funk Brothers of Motown",
+"taal_en": "English"
 },
 {
 "id": "YEKRAn-ZleM",
@@ -2817,7 +2977,7 @@
 "lijst": "muziek",
 "genre": "Hiphop",
 "onderwerp": "Hiphop-dj's",
-"beschrijving": "Geschiedenis van de hiphop-dj en turntablism, van de Bronx in de jaren zeventig tot de internationale scene.",
+"beschrijving": "Doug Pray spreekt met pioniers als Grandmaster Flash, Afrika Bambaataa en Grand Wizzard Theodore, die het scratchen zou hebben uitgevonden. Ook DJ Shadow, Mix Master Mike en Qbert laten zien wat ze kunnen. De film legt uit hoe de draaitafel van afspeelapparaat een instrument werd. Leuk voor liefhebbers en voor wie de cultuur wil leren kennen.",
 "duur": 88,
 "imdb": 7.8,
 "rt": 95,
@@ -2826,7 +2986,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "hiphop"
+"muziekgenre": "hiphop",
+"kort": "De geschiedenis van de hiphop-dj, van de feesten in de Bronx tot de draaitafelvirtuozen van nu. Energiek en vol scratches.",
+"kort_en": "The history of the hip-hop DJ, from parties in the Bronx to today's turntable virtuosos. Energetic and full of scratches.",
+"beschrijving_en": "Doug Pray talks to pioneers such as Grandmaster Flash, Afrika Bambaataa and Grand Wizzard Theodore, said to have invented scratching. DJ Shadow, Mix Master Mike and Qbert also show what they can do. The film explains how the turntable went from playback device to instrument. Fun for fans and for anyone wanting to get to know the culture.",
+"onderwerp_en": "Hip-hop DJs and turntablism",
+"taal_en": "English"
 },
 {
 "id": "BADaK_1VfnI",
@@ -2835,7 +3000,7 @@
 "lijst": "muziek",
 "genre": "Singer-songwriter/country",
 "onderwerp": "Townes Van Zandt",
-"beschrijving": "Portret van de getroebleerde singer-songwriter Townes Van Zandt, met familie, vrienden en collega's als Willie Nelson.",
+"beschrijving": "Margaret Brown spreekt met familie, vrienden en muzikanten als Willie Nelson, Steve Earle en Emmylou Harris. Van Zandt kwam uit een rijke familie, kreeg als jongeman shocktherapie en leefde later in armoede en verslaving. Toch schreef hij liedjes als Pancho and Lefty die anderen beroemd maakten. Een poëtische film over talent en zelfdestructie.",
 "duur": 99,
 "imdb": 7.8,
 "rt": 94,
@@ -2844,7 +3009,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "folk"
+"muziekgenre": "folk",
+"kort": "Een portret van de Texaanse singer-songwriter Townes Van Zandt, geliefd bij collega's en verwoest door drank. Mooi en droevig.",
+"kort_en": "A portrait of Texan singer-songwriter Townes Van Zandt, adored by his peers and ravaged by drink. Beautiful and sad.",
+"beschrijving_en": "Margaret Brown talks to family, friends and musicians such as Willie Nelson, Steve Earle and Emmylou Harris. Van Zandt came from a wealthy family, received shock treatment as a young man and later lived in poverty and addiction. Yet he wrote songs such as Pancho and Lefty that made others famous. A poetic film about talent and self-destruction.",
+"onderwerp_en": "Townes Van Zandt",
+"taal_en": "English"
 },
 {
 "id": "Jwskv2G0X8A",
@@ -2853,7 +3023,7 @@
 "lijst": "muziek",
 "genre": "Rock/studio",
 "onderwerp": "Sound City Studios",
-"beschrijving": "Dave Grohl over de geschiedenis van studio Sound City in Los Angeles, waar onder meer Nevermind werd opgenomen.",
+"beschrijving": "Grohl kocht de legendarische Neve-mengtafel van de studio toen die dichtging. In het eerste deel vertellen muzikanten en producers over de klassieke albums die er werden opgenomen, van Nevermind tot Rumours. In het tweede deel neemt Grohl met gasten als Paul McCartney en Stevie Nicks nieuwe nummers op. Een liefdesverklaring aan muziek maken met echte mensen in één ruimte.",
 "duur": 107,
 "imdb": 7.8,
 "rt": 100,
@@ -2862,7 +3032,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Dave Grohl vertelt over Sound City, de versleten studio in Los Angeles waar Nirvana, Fleetwood Mac en Neil Young opnamen. Een ode aan analoge muziek.",
+"kort_en": "Dave Grohl tells the story of Sound City, the shabby Los Angeles studio where Nirvana, Fleetwood Mac and Neil Young recorded. An ode to analogue music.",
+"beschrijving_en": "Grohl bought the studio's legendary Neve mixing desk when it closed. In the first part, musicians and producers talk about the classic albums recorded there, from Nevermind to Rumours. In the second, Grohl records new songs with guests such as Paul McCartney and Stevie Nicks. A love letter to making music with real people in one room.",
+"onderwerp_en": "Sound City studio",
+"taal_en": "English"
 },
 {
 "id": "uY6-jUdMLzk",
