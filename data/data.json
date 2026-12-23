@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-23 12:33",
+"versie": "2026-12-23 12:35",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -3759,7 +3759,7 @@
 "lijst": "muziek",
 "genre": "Metal",
 "onderwerp": "Thrashmetal",
-"beschrijving": "Rick Ernst spreekt met tientallen muzikanten uit de scene in de Bay Area, New York en Europa. Ze vertellen hoe ze punk en heavy metal combineerden tot iets snellers en hardere. Ook bands als Exodus, Testament en Kreator komen aan bod. Veel oude concertbeelden en anekdotes.",
+"beschrijving": "Rick Ernst spreekt met tientallen muzikanten uit de scene in de Bay Area, New York en Europa. Ze vertellen hoe ze punk en heavy metal combineerden tot iets snellers en harders. Ook bands als Exodus, Testament en Kreator komen aan bod. Veel oude concertbeelden en anekdotes.",
 "duur": 100,
 "imdb": 7.7,
 "rt": null,
@@ -3851,7 +3851,7 @@
 "lijst": "muziek",
 "genre": "Punk",
 "onderwerp": "Social Distortion / Youth Brigade",
-"beschrijving": "Social Distortion en Youth Brigade op hun chaotische tournee door de VS in 1982.",
+"beschrijving": "Adam Small en Peter Stuart reden mee met de jonge bands. De bus valt steeds stil, er komt nauwelijks geld binnen en de stemming slaat om. Halverwege haakt een van de bandleden af. Je ziet ook optredens in kleine zalen en de fans die de bands onderdak geven. Een van de eerlijkste films over punk in de jaren tachtig.",
 "duur": 78,
 "imdb": 7.7,
 "rt": null,
@@ -3860,7 +3860,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Social Distortion en Youth Brigade gaan in 1982 in een oude schoolbus op tournee door Amerika en Canada. Een rommelige en eerlijke kijk op het punkleven.",
+"kort_en": "Social Distortion and Youth Brigade tour the US and Canada in an old school bus in 1982. A scrappy and honest look at punk life on the road.",
+"beschrijving_en": "Adam Small and Peter Stuart rode along with the young bands. The bus keeps breaking down, hardly any money comes in and the mood sours. Halfway through, one of the band members quits. You also see shows in small venues and the fans who give the bands a place to stay. One of the most honest films about 1980s punk.",
+"onderwerp_en": "A 1982 punk tour",
+"taal_en": "English"
 },
 {
 "id": "KDzGu_w5WAo",
@@ -3869,7 +3874,7 @@
 "lijst": "muziek",
 "genre": "Post-hardcore",
 "onderwerp": "Fugazi",
-"beschrijving": "Jem Cohen volgt Fugazi gedurende tien jaar, met optredens en repetities.",
+"beschrijving": "Cohen mengt optredens, repetities, studiowerk en gesprekken met fans. Fugazi uit Washington stond bekend om lage ticketprijzen, geen merchandise en concerten voor alle leeftijden. Ian MacKaye en Guy Picciotto zijn de bekendste gezichten. Gefilmd op verschillende formaten, van Super 8 tot video. Voor fans een schat.",
 "duur": 117,
 "imdb": 7.9,
 "rt": null,
@@ -3878,7 +3883,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Jem Cohen filmde tien jaar lang de punkband Fugazi, op het podium en daarbuiten. Geen gewone bandfilm, maar een collage.",
+"kort_en": "Jem Cohen filmed the punk band Fugazi for ten years, on stage and off. Not a standard band film, but a collage.",
+"beschrijving_en": "Cohen mixes performances, rehearsals, studio work and conversations with fans. Fugazi from Washington were known for cheap tickets, no merchandise and all-ages shows. Ian MacKaye and Guy Picciotto are the best-known faces. Shot on various formats, from Super 8 to video. A treasure for fans.",
+"onderwerp_en": "Fugazi",
+"taal_en": "English"
 },
 {
 "id": "4oD5rH7yDyI",
@@ -3887,7 +3897,7 @@
 "lijst": "muziek",
 "genre": "Rock",
 "onderwerp": "U2",
-"beschrijving": "Davis Guggenheim over het ontstaan van Achtung Baby en hoe U2 zichzelf begin jaren negentig opnieuw uitvond.",
+"beschrijving": "Na het succes van The Joshua Tree en het bekritiseerde Rattle and Hum wist de band niet hoe verder. In de Hansa-studio in Berlijn ontstonden ruzies over de richting van de muziek. Uit een jamsessie groeide het nummer One, dat de band weer bij elkaar bracht. Bono, The Edge, Adam Clayton en Larry Mullen vertellen erover, terwijl ze terugkeren naar de studio.",
 "duur": 86,
 "imdb": 7.4,
 "rt": null,
@@ -3896,7 +3906,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Hoe U2 begin jaren negentig in Berlijn bijna uit elkaar viel en zichzelf opnieuw uitvond met Achtung Baby. Gemaakt door Davis Guggenheim.",
+"kort_en": "How U2 nearly broke up in Berlin in the early 1990s and reinvented themselves with Achtung Baby. Made by Davis Guggenheim.",
+"beschrijving_en": "After the success of The Joshua Tree and the criticised Rattle and Hum, the band didn't know where to go next. At the Hansa studio in Berlin they fought over the direction of the music. A jam session produced the song One, which brought the band back together. Bono, The Edge, Adam Clayton and Larry Mullen talk about it as they return to the studio.",
+"onderwerp_en": "U2 and Achtung Baby",
+"taal_en": "English"
 },
 {
 "id": "4ej7SzOEnRA",
@@ -3905,7 +3920,7 @@
 "lijst": "muziek",
 "genre": "Folk",
 "onderwerp": "Pete Seeger",
-"beschrijving": "Het leven van folkmuzikant en activist Pete Seeger.",
+"beschrijving": "Jim Brown volgt Seeger van zijn jonge jaren met Woody Guthrie tot zijn strijd om de Hudson-rivier schoon te maken. In de jaren vijftig werd hij op een zwarte lijst gezet omdat hij weigerde voor een commissie over zijn politieke ideeën te getuigen. Bruce Springsteen, Bob Dylan en Joan Baez vertellen over zijn invloed. Vol muziek en idealisme.",
 "duur": 98,
 "imdb": 8.4,
 "rt": 95,
@@ -3914,7 +3929,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "folk"
+"muziekgenre": "folk",
+"kort": "Het leven van folkzanger en activist Pete Seeger, die met zijn banjo zong voor arbeiders, burgerrechten en het milieu. Een warm portret.",
+"kort_en": "The life of folk singer and activist Pete Seeger, who sang with his banjo for workers, civil rights and the environment. A warm portrait.",
+"beschrijving_en": "Jim Brown follows Seeger from his early years with Woody Guthrie to his fight to clean up the Hudson River. In the 1950s he was blacklisted for refusing to testify about his political views before a committee. Bruce Springsteen, Bob Dylan and Joan Baez talk about his influence. Full of music and idealism.",
+"onderwerp_en": "Pete Seeger",
+"taal_en": "English"
 },
 {
 "id": "0h721lQrrjk",
@@ -3923,7 +3943,7 @@
 "lijst": "muziek",
 "genre": "Elektronische muziek",
 "onderwerp": "Belgische dance",
-"beschrijving": "De geschiedenis van de Belgische elektronische muziek, van new beat tot techno.",
+"beschrijving": "Jozef Devillé begint bij de grote dansorgels in Belgische zalen en volgt de lijn naar de discotheken van de jaren zeventig en de new beat van de jaren tachtig. Clubs als de Boccaccio werden legendarisch. Dj's, producers en clubgangers vertellen over hun tijd. Ook de opkomst van labels als R&S Records komt aan bod.",
 "duur": 85,
 "imdb": 8.0,
 "rt": null,
@@ -3932,7 +3952,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "dance"
+"muziekgenre": "dance",
+"kort": "Hoe België een broedplaats werd voor elektronische dansmuziek, van de orgels van draaiorgelzalen tot new beat en techno. Een verrassend verhaal.",
+"kort_en": "How Belgium became a breeding ground for electronic dance music, from dance-hall organs to new beat and techno. A surprising story.",
+"beschrijving_en": "Jozef Devillé starts with the big dance organs in Belgian halls and traces the line to the discos of the 1970s and the new beat of the 1980s. Clubs such as the Boccaccio became legendary. DJs, producers and clubbers talk about their time. The rise of labels such as R&S Records is also covered.",
+"onderwerp_en": "Belgian electronic music",
+"taal_en": "English"
 },
 {
 "id": "W0PszBID3Lk",
@@ -3941,7 +3966,7 @@
 "lijst": "muziek",
 "genre": "New wave",
 "onderwerp": "Klaus Nomi",
-"beschrijving": "Portret van de excentrieke zanger en performer Klaus Nomi.",
+"beschrijving": "Andrew Horn spreekt met vrienden en collega's van de Duitse zanger, die in New York uitgroeide tot een cultfiguur. Hij trad op met David Bowie bij Saturday Night Live en had zijn eigen opvallende kostuums en make-up. Nomi was een van de eerste bekende mensen die stierf aan aids, in 1983. Een fascinerend en droevig verhaal.",
 "duur": 96,
 "imdb": 7.4,
 "rt": 94,
@@ -3950,7 +3975,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Klaus Nomi zong opera als een buitenaards wezen in de New Yorkse new-wavescene van eind jaren zeventig. Een portret van een unieke artiest.",
+"kort_en": "Klaus Nomi sang opera like an alien in New York's late-1970s new wave scene. A portrait of a unique artist.",
+"beschrijving_en": "Andrew Horn talks to friends and colleagues of the German singer, who became a cult figure in New York. He performed with David Bowie on Saturday Night Live and had his own striking costumes and make-up. Nomi was one of the first well-known people to die of AIDS, in 1983. A fascinating and sad story.",
+"onderwerp_en": "Klaus Nomi",
+"taal_en": "English"
 },
 {
 "id": "ZVYZyNBpnGg",
@@ -3959,7 +3989,7 @@
 "lijst": "muziek",
 "genre": "Jazz",
 "onderwerp": "Jazzzangers/jazzmuzikanten",
-"beschrijving": "Het verhaal achter de beroemde foto van 57 jazzmuzikanten in Harlem in 1958.",
+"beschrijving": "Art Kane, toen nog geen beroemd fotograaf, maakte de foto voor het tijdschrift Esquire. Jean Bach spreekt met muzikanten die erop staan, zoals Sonny Rollins, Art Farmer en Dizzy Gillespie. Ze vertellen grappige verhalen over die ochtend en over hun collega's. Met thuisfilms van die dag en veel muziek. Genomineerd voor een Oscar.",
 "duur": 60,
 "imdb": 7.4,
 "rt": 86,
@@ -3968,7 +3998,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "jazz"
+"muziekgenre": "jazz",
+"kort": "In 1958 poseerden 57 jazzmuzikanten voor één foto op een stoep in Harlem. De film vertelt het verhaal achter dat beroemde beeld.",
+"kort_en": "In 1958, 57 jazz musicians posed for one photo on a Harlem stoop. The film tells the story behind that famous image.",
+"beschrijving_en": "Art Kane, not yet a famous photographer, took the picture for Esquire magazine. Jean Bach talks to musicians in it, such as Sonny Rollins, Art Farmer and Dizzy Gillespie. They tell funny stories about that morning and about their colleagues. With home movies from the day and plenty of music. Nominated for an Oscar.",
+"onderwerp_en": "A famous jazz photograph",
+"taal_en": "English"
 },
 {
 "id": "YYAXXM9mXoM",
@@ -3977,7 +4012,7 @@
 "lijst": "muziek",
 "genre": "Blues",
 "onderwerp": "Blues",
-"beschrijving": "Wim Wenders over blues, met Skip James, Blind Willie Johnson en J.B. Lenoir.",
+"beschrijving": "Wenders gebruikt nagespeelde scènes in zwart-wit, zeldzaam archief en nieuwe versies van hun nummers door muzikanten als Beck, Nick Cave en Lou Reed. Laurence Fishburne spreekt de stem in van Blind Willie Johnson. Vooral de teruggevonden filmpjes van J.B. Lenoir zijn bijzonder. Een poëtisch eerbetoon aan de blues.",
 "duur": 99,
 "imdb": 7.4,
 "rt": null,
@@ -3986,7 +4021,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "jazz"
+"muziekgenre": "jazz",
+"kort": "Wim Wenders brengt drie bluesmuzikanten tot leven: Skip James, Blind Willie Johnson en J.B. Lenoir. Een liefdevolle film uit de reeks van Martin Scorsese.",
+"kort_en": "Wim Wenders brings three blues musicians to life: Skip James, Blind Willie Johnson and J.B. Lenoir. A loving film from Martin Scorsese's series.",
+"beschrijving_en": "Wenders uses black-and-white re-enactments, rare archive material and new versions of their songs by musicians such as Beck, Nick Cave and Lou Reed. Laurence Fishburne voices Blind Willie Johnson. The rediscovered footage of J.B. Lenoir is especially remarkable. A poetic tribute to the blues.",
+"onderwerp_en": "Blues musicians",
+"taal_en": "English"
 },
 {
 "id": "uMGL5mlJXgE",
@@ -3995,7 +4035,7 @@
 "lijst": "muziek",
 "genre": "Jazz/concertfilm",
 "onderwerp": "Newport Jazz Festival",
-"beschrijving": "Concertfilm van het Newport Jazz Festival van 1958, met onder meer Louis Armstrong en Thelonious Monk.",
+"beschrijving": "Fotograaf Bert Stern filmde niet alleen de optredens, maar ook het publiek, de zeilwedstrijden en het zomerse stadje Newport. Anita O'Day zingt in haar beroemde hoed, Chuck Berry speelt rock-'n-roll en Mahalia Jackson sluit af met gospel. De kleurrijke beelden geven een prachtig tijdsbeeld. Onlangs gerestaureerd.",
 "duur": 83,
 "imdb": 7.9,
 "rt": 97,
@@ -4004,7 +4044,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "jazz"
+"muziekgenre": "jazz",
+"kort": "Een zonnige concertfilm van het Newport Jazz Festival van 1958, met Louis Armstrong, Thelonious Monk en Mahalia Jackson. Een van de eerste grote festivalfilms.",
+"kort_en": "A sun-soaked concert film of the 1958 Newport Jazz Festival, with Louis Armstrong, Thelonious Monk and Mahalia Jackson. One of the first great festival films.",
+"beschrijving_en": "Photographer Bert Stern filmed not only the performances but also the audience, the yacht races and the summery town of Newport. Anita O'Day sings in her famous hat, Chuck Berry plays rock 'n' roll and Mahalia Jackson closes with gospel. The colourful images give a wonderful sense of the time. Recently restored.",
+"onderwerp_en": "The 1958 Newport Jazz Festival",
+"taal_en": "English"
 },
 {
 "id": "7JTSAd2tXaI",
@@ -4013,7 +4058,7 @@
 "lijst": "muziek",
 "genre": "Britpop",
 "onderwerp": "Pulp",
-"beschrijving": "Florian Habicht volgt Pulp rond hun laatste concert in hun thuisstad Sheffield in 2012.",
+"beschrijving": "Florian Habicht volgt Jarvis Cocker en de band, maar ook kioskhouders, oude dames, fans en kinderen in Sheffield. Ze vertellen wat Pulp voor hen betekent of zingen hun nummers. Het concert zelf, met hits als Common People, loopt door de film heen. Grappig, warm en heel Brits.",
 "duur": 90,
 "imdb": 7.1,
 "rt": 86,
@@ -4022,7 +4067,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Pulp speelt in 2012 hun laatste concert in hun thuisstad Sheffield. De film gaat net zo veel over de inwoners als over de band.",
+"kort_en": "Pulp play their last concert in their home town of Sheffield in 2012. The film is as much about the townspeople as about the band.",
+"beschrijving_en": "Florian Habicht follows Jarvis Cocker and the band, but also newsagents, elderly ladies, fans and children in Sheffield. They talk about what Pulp means to them or sing their songs. The concert itself, with hits such as Common People, runs through the film. Funny, warm and very British.",
+"onderwerp_en": "Pulp and Sheffield",
+"taal_en": "English"
 },
 {
 "id": "d_-xReCd2lw",
@@ -4031,7 +4081,7 @@
 "lijst": "muziek",
 "genre": "Hiphop",
 "onderwerp": "Rap",
-"beschrijving": "Ice-T en Andy Baybutt praten met tientallen rappers over de kunst van het rappen.",
+"beschrijving": "Ice-T reist van New York via Detroit naar Los Angeles en vraagt collega's naar hun techniek, inspiratie en eerste rhymes. Veel rappers doen spontaan een stukje voor de camera. Je hoort onder anderen Nas, Snoop Dogg, Dr. Dre, Chuck D en KRS-One. Geen verhaal over geld of vetes, maar over het vak zelf.",
 "duur": 112,
 "imdb": 7.1,
 "rt": 85,
@@ -4040,7 +4090,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "hiphop"
+"muziekgenre": "hiphop",
+"kort": "Ice-T praat met tientallen rappers over hoe zij schrijven en rappen, van Grandmaster Caz tot Eminem en Kanye West. Over hiphop als ambacht.",
+"kort_en": "Ice-T talks to dozens of rappers about how they write and rap, from Grandmaster Caz to Eminem and Kanye West. About hip-hop as a craft.",
+"beschrijving_en": "Ice-T travels from New York via Detroit to Los Angeles, asking fellow rappers about their technique, inspiration and first rhymes. Many perform a verse for the camera on the spot. You hear Nas, Snoop Dogg, Dr. Dre, Chuck D and KRS-One, among others. Not a story about money or feuds, but about the craft itself.",
+"onderwerp_en": "The art of rapping",
+"taal_en": "English"
 },
 {
 "id": "Sm3fMuUN9FM",
@@ -4049,7 +4104,7 @@
 "lijst": "muziek",
 "genre": "Dans/hiphop",
 "onderwerp": "Krumping / clowning",
-"beschrijving": "David LaChapelle over de dansstijlen krumping en clowning in South Central Los Angeles.",
+"beschrijving": "Na de rellen van 1992 begon Tommy the Clown op kinderfeestjes te dansen als clown. Daaruit groeide een beweging van jongeren die dansen om bendes en geweld te ontlopen. LaChapelle laat zien hoe krumping een uitlaatklep werd voor woede en verdriet. De dansbeelden zijn zo snel dat ze niet versneld lijken, en dat zijn ze ook niet.",
 "duur": 87,
 "imdb": 7.1,
 "rt": 83,
@@ -4058,7 +4113,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "In South Central Los Angeles ontstaan nieuwe, explosieve dansstijlen als krumping en clowning. Fotograaf David LaChapelle legt ze vast.",
+"kort_en": "In South Central Los Angeles, explosive new dance styles such as krumping and clowning emerge. Photographer David LaChapelle captures them.",
+"beschrijving_en": "After the 1992 riots, Tommy the Clown started dancing as a clown at children's parties. This grew into a movement of young people who dance to escape gangs and violence. LaChapelle shows how krumping became an outlet for anger and grief. The dance scenes are so fast they look sped up, but they are not.",
+"onderwerp_en": "Krumping and clowning in LA",
+"taal_en": "English"
 },
 {
 "id": "lskgDo0bT1c",
@@ -4067,7 +4127,7 @@
 "lijst": "muziek",
 "genre": "Punk/hardcore",
 "onderwerp": "DC-punk",
-"beschrijving": "De DIY-punkscene van Washington, DC in de jaren tachtig, met Minor Threat, Bad Brains en Fugazi.",
+"beschrijving": "Scott Crawford, die als tiener zelf een fanzine maakte, spreekt met Ian MacKaye, Henry Rollins, Dave Grohl en vele anderen. Ze vertellen hoe ze hun eigen label Dischord oprichtten en concerten organiseerden voor alle leeftijden. Ook de straight-edge-beweging, zonder drank en drugs, ontstond hier. Veel archief van kleine zalen en kelders.",
 "duur": 103,
 "imdb": 7.1,
 "rt": 80,
@@ -4076,7 +4136,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "De doe-het-zelf-punkscene van Washington DC in de jaren tachtig, met Minor Threat, Bad Brains en Fugazi. Over muziek, idealen en straight edge.",
+"kort_en": "The DIY punk scene of Washington DC in the 1980s, with Minor Threat, Bad Brains and Fugazi. About music, ideals and straight edge.",
+"beschrijving_en": "Scott Crawford, who made a fanzine as a teenager, talks to Ian MacKaye, Henry Rollins, Dave Grohl and many others. They describe how they founded their own label, Dischord, and organised all-ages shows. The straight-edge movement, without alcohol or drugs, also began here. Lots of archive footage from small venues and basements.",
+"onderwerp_en": "Washington DC punk scene",
+"taal_en": "English; Brazilian Portuguese subtitles"
 },
 {
 "id": "sc6WzZvyLZI",
@@ -4085,7 +4150,7 @@
 "lijst": "muziek",
 "genre": "Hiphop/graffiti",
 "onderwerp": "Graffiti/hiphop New York",
-"beschrijving": "Klassieker uit 1983 over graffiti, breaking en de vroege hiphopcultuur in New York.",
+"beschrijving": "Tony Silver en Henry Chalfant volgen graffitischrijvers als Skeme, Dondi en Seen, die hun namen op metrotreinen spuiten. Je hoort ook burgemeester Ed Koch en de vervoersmaatschappij, die alles doen om het te stoppen. Breakdancers van de Rock Steady Crew laten hun kunsten zien. Een levendig document van een cultuur die de wereld zou veroveren.",
 "duur": 69,
 "imdb": 8.0,
 "rt": 80,
@@ -4094,7 +4159,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "hiphop"
+"muziekgenre": "hiphop",
+"kort": "Graffiti, breakdance en de vroege hiphopcultuur in het New York van begin jaren tachtig. Een klassieker die generaties schrijvers inspireerde.",
+"kort_en": "Graffiti, breakdancing and early hip-hop culture in early-1980s New York. A classic that inspired generations of writers.",
+"beschrijving_en": "Tony Silver and Henry Chalfant follow graffiti writers such as Skeme, Dondi and Seen, who spray their names on subway trains. You also hear Mayor Ed Koch and the transit authority, who do everything to stop it. Breakdancers from the Rock Steady Crew show their moves. A vivid record of a culture that would conquer the world.",
+"onderwerp_en": "Graffiti and early hip-hop",
+"taal_en": "English"
 },
 {
 "id": "P8-4hByqXsw",
@@ -4103,7 +4173,7 @@
 "lijst": "muziek",
 "genre": "Metal",
 "onderwerp": "Metal",
-"beschrijving": "Antropoloog Sam Dunn onderzoekt de cultuur, geschiedenis en controverse rond heavy metal.",
+"beschrijving": "Dunn reist van Engeland en de VS naar Noorwegen en het festival in Wacken. Hij spreekt met Ronnie James Dio, Alice Cooper, Tony Iommi en Dee Snider, en met Noorse blackmetalmuzikanten die kerken in brand staken. Hij kijkt naar religie, geweld, seks en de vraag waarom metal zo veel buitenstaanders aantrekt. Ook interessant als je geen fan bent.",
 "duur": 98,
 "imdb": 8.0,
 "rt": 90,
@@ -4112,7 +4182,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "metal"
+"muziekgenre": "metal",
+"kort": "Antropoloog en metalfan Sam Dunn onderzoekt waarom heavy metal zo geliefd en zo verguisd is. Een slimme en grappige zoektocht.",
+"kort_en": "Anthropologist and metal fan Sam Dunn investigates why heavy metal is so loved and so despised. A smart and funny quest.",
+"beschrijving_en": "Dunn travels from England and the US to Norway and the Wacken festival. He talks to Ronnie James Dio, Alice Cooper, Tony Iommi and Dee Snider, and to Norwegian black metal musicians who burned churches. He looks at religion, violence, sex and why metal attracts so many outsiders. Interesting even if you're not a fan.",
+"onderwerp_en": "Heavy metal culture",
+"taal_en": "English; Portuguese subtitles"
 },
 {
 "id": "x9IHUPamCB4",
@@ -4121,7 +4196,7 @@
 "lijst": "muziek",
 "genre": "Muziek/gezondheid",
 "onderwerp": "Muziek en geheugen",
-"beschrijving": "Hoe muziek mensen met dementie kan helpen herinneringen en emoties terug te vinden.",
+"beschrijving": "Dan Cohen begon het project Music & Memory in Amerikaanse verpleeghuizen. Michael Rossato-Bennett filmt bewoners die nauwelijks meer reageren en ineens gaan zingen, praten en lachen bij muziek van vroeger. Beroemd is de scène met de oude Henry, die opbloeit bij Cab Calloway. Neuroloog Oliver Sacks legt uit wat er in het brein gebeurt.",
 "duur": 78,
 "imdb": 8.2,
 "rt": 75,
@@ -4130,7 +4205,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "wereld"
+"muziekgenre": "wereld",
+"kort": "Een maatschappelijk werker laat mensen met dementie hun favoriete muziek horen via een koptelefoon. Hun reacties zijn overweldigend.",
+"kort_en": "A social worker lets people with dementia listen to their favourite music on headphones. Their reactions are overwhelming.",
+"beschrijving_en": "Dan Cohen started the Music & Memory project in American nursing homes. Michael Rossato-Bennett films residents who barely respond anymore suddenly singing, talking and laughing to music from their past. The scene with elderly Henry coming alive to Cab Calloway is famous. Neurologist Oliver Sacks explains what happens in the brain.",
+"onderwerp_en": "Music and dementia",
+"taal_en": "English"
 },
 {
 "id": "K6JbXPhfV9k",
@@ -4139,7 +4219,7 @@
 "lijst": "muziek",
 "genre": "Cubaanse muziek",
 "onderwerp": "Buena Vista Social Club",
-"beschrijving": "Wim Wenders volgt de Cubaanse muzikanten van Buena Vista Social Club, onder wie Ibrahim Ferrer en Compay Segundo.",
+"beschrijving": "Gitarist Ry Cooder bracht in 1996 een groep oudere Cubaanse muzikanten bij elkaar voor een album, dat wereldwijd een enorm succes werd. Wenders filmt hen in Havana, bij optredens in Amsterdam en tijdens het concert in New York. Ibrahim Ferrer, Compay Segundo en Omara Portuondo vertellen over hun leven. Genomineerd voor een Oscar.",
 "duur": 118,
 "imdb": 7.6,
 "rt": 90,
@@ -4148,7 +4228,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "wereld"
+"muziekgenre": "wereld",
+"kort": "Wim Wenders volgt de Cubaanse muzikanten van Buena Vista Social Club, van Havana tot Carnegie Hall. Een film vol warmte en muziek.",
+"kort_en": "Wim Wenders follows the Cuban musicians of Buena Vista Social Club, from Havana to Carnegie Hall. A film full of warmth and music.",
+"beschrijving_en": "In 1996 guitarist Ry Cooder brought together a group of older Cuban musicians for an album that became a huge worldwide success. Wenders films them in Havana, at concerts in Amsterdam and at the show in New York. Ibrahim Ferrer, Compay Segundo and Omara Portuondo talk about their lives. Nominated for an Oscar.",
+"onderwerp_en": "Buena Vista Social Club",
+"taal_en": "English and Spanish"
 },
 {
 "id": "4E4SV-_jwhw",
@@ -4157,7 +4242,7 @@
 "lijst": "muziek",
 "genre": "Elektronische muziek",
 "onderwerp": "Lev Termen",
-"beschrijving": "Het bijzondere leven van Lev Termen, uitvinder van de theremin.",
+"beschrijving": "Termen werd in de jaren twintig in New York een beroemdheid. Toen verdween hij plotseling en dacht men dat hij dood was. Steven M. Martin ontdekt dat hij door de Sovjetgeheime dienst was meegenomen en in een kamp aan spionageapparatuur werkte. Op hoge leeftijd ziet hij zijn oude leerling Clara Rockmore terug. Deze upload heeft een Russische titel; de taal is niet gecontroleerd.",
 "duur": 81,
 "imdb": 7.3,
 "rt": 100,
@@ -4166,7 +4251,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "dance"
+"muziekgenre": "dance",
+"kort": "Het leven van Lev Termen, de Russische uitvinder van de theremin, het instrument dat je bespeelt zonder het aan te raken. Een ongelooflijk verhaal.",
+"kort_en": "The life of Lev Termen, the Russian inventor of the theremin, the instrument you play without touching it. An incredible story.",
+"beschrijving_en": "In the 1920s Termen became a celebrity in New York. Then he suddenly vanished and was thought to be dead. Steven M. Martin discovers he was taken by the Soviet secret police and worked on spying equipment in a camp. In old age he is reunited with his former pupil Clara Rockmore. This upload has a Russian title; the audio language has not been checked.",
+"onderwerp_en": "Theremin inventor Lev Termen",
+"taal_en": "Russian title; audio not checked (original is English)"
 },
 {
 "id": "VckguL3CN-o",
@@ -4175,7 +4265,7 @@
 "lijst": "muziek",
 "genre": "Grunge",
 "onderwerp": "Kurt Cobain",
-"beschrijving": "Meditatief portret van Kurt Cobain, opgebouwd uit interviews met journalist Michael Azerrad.",
+"beschrijving": "AJ Schnack gebruikt meer dan 25 uur aan interviews die Azerrad voor zijn boek opnam. Daarbij toont hij beelden van Aberdeen, Olympia en Seattle, de plaatsen waar Cobain leefde. Hij praat over zijn jeugd, zijn maagpijn, roem, drugs en zijn dochter. Een meditatieve en intieme film, met muziek van zijn helden in plaats van Nirvana.",
 "duur": 85,
 "imdb": 7.2,
 "rt": 74,
@@ -4184,7 +4274,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Kurt Cobain vertelt zijn eigen verhaal via opnamen van gesprekken met journalist Michael Azerrad. Je ziet hem bijna niet, je hoort hem alleen.",
+"kort_en": "Kurt Cobain tells his own story through recordings of conversations with journalist Michael Azerrad. You barely see him; you only hear him.",
+"beschrijving_en": "AJ Schnack uses more than 25 hours of interviews Azerrad recorded for his book. Over them he shows images of Aberdeen, Olympia and Seattle, the places where Cobain lived. He talks about his childhood, his stomach pain, fame, drugs and his daughter. A meditative and intimate film, with music by his heroes instead of Nirvana.",
+"onderwerp_en": "Kurt Cobain in his own words",
+"taal_en": "English"
 },
 {
 "id": "wFMHyxCQesg",
@@ -4193,7 +4288,7 @@
 "lijst": "muziek",
 "genre": "Soul/rock",
 "onderwerp": "Muscle Shoals",
-"beschrijving": "De kleine studiostad Muscle Shoals in Alabama, waar grote soul- en rockplaten werden opgenomen.",
+"beschrijving": "Greg 'Freddy' Camalier vertelt het verhaal van producer Rick Hall en zijn FAME-studio, en van de sessiemuzikanten die later hun eigen studio begonnen. Witte muzikanten speelden er soul voor zwarte artiesten, midden in het gescheiden zuiden. Mick Jagger, Keith Richards, Bono en Alicia Keys vertellen over de magie. Prachtige beelden van de rivier en het landschap.",
 "duur": 108,
 "imdb": 7.8,
 "rt": 97,
@@ -4202,7 +4297,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "soul"
+"muziekgenre": "soul",
+"kort": "In het kleine stadje Muscle Shoals in Alabama werden hits opgenomen van Aretha Franklin, de Rolling Stones en Wilson Pickett. Wat maakte die plek zo bijzonder?",
+"kort_en": "In the small town of Muscle Shoals, Alabama, hits were recorded by Aretha Franklin, the Rolling Stones and Wilson Pickett. What made the place so special?",
+"beschrijving_en": "Greg 'Freddy' Camalier tells the story of producer Rick Hall and his FAME studio, and of the session musicians who later started their own studio. White musicians played soul for Black artists there, in the middle of the segregated South. Mick Jagger, Keith Richards, Bono and Alicia Keys talk about its magic. Beautiful images of the river and the landscape.",
+"onderwerp_en": "Muscle Shoals studios",
+"taal_en": "English"
 },
 {
 "id": "fiYQcUJrCmk",
@@ -4211,7 +4311,7 @@
 "lijst": "muziek",
 "genre": "Metal",
 "onderwerp": "Lemmy Kilmister",
-"beschrijving": "Portret van Motörhead-frontman Lemmy Kilmister.",
+"beschrijving": "Greg Olliver en Wes Orshoski volgden Lemmy drie jaar lang, thuis in zijn volgepropte appartement in Los Angeles, in zijn stamkroeg en op tournee. Hij vertelt over zijn tijd als roadie van Jimi Hendrix, zijn jaren bij Hawkwind en de oprichting van Motörhead. Collega's bewonderen zijn eerlijkheid. Grappig, droog en vol rock-'n-roll.",
 "duur": 112,
 "imdb": 7.8,
 "rt": 86,
@@ -4220,7 +4320,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "metal"
+"muziekgenre": "metal",
+"kort": "Een portret van Lemmy Kilmister, de frontman van Motörhead, die leefde zoals hij speelde: hard en luid. Met Dave Grohl, Ozzy Osbourne en Metallica.",
+"kort_en": "A portrait of Lemmy Kilmister, the Motörhead frontman who lived as he played: hard and loud. With Dave Grohl, Ozzy Osbourne and Metallica.",
+"beschrijving_en": "Greg Olliver and Wes Orshoski followed Lemmy for three years, at home in his cluttered Los Angeles flat, in his favourite bar and on tour. He talks about his time as Jimi Hendrix's roadie, his years with Hawkwind and the founding of Motörhead. Fellow musicians admire his honesty. Funny, dry and full of rock 'n' roll.",
+"onderwerp_en": "Lemmy of Motörhead",
+"taal_en": "English"
 },
 {
 "id": "Sj3J3-mVUC8",
@@ -4229,7 +4334,7 @@
 "lijst": "muziek",
 "genre": "Rock",
 "onderwerp": "Foo Fighters",
-"beschrijving": "De geschiedenis van Foo Fighters, van Dave Grohls soloproject tot stadionband.",
+"beschrijving": "James Moll laat alle huidige en vroegere bandleden aan het woord, ook de leden die vertrokken of werden ontslagen. Ze praten openhartig over ruzies, verslaving en de dood. De film eindigt met de opnames van het album Wasting Light in Grohls garage. Voor fans en voor wie wil weten hoe een band overleeft.",
 "duur": 101,
 "imdb": 8.2,
 "rt": null,
@@ -4238,7 +4343,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "De geschiedenis van Foo Fighters, van het soloproject waarmee Dave Grohl na de dood van Kurt Cobain begon tot een stadionband. Eerlijk en luid.",
+"kort_en": "The history of Foo Fighters, from the solo project Dave Grohl started after Kurt Cobain's death to a stadium band. Honest and loud.",
+"beschrijving_en": "James Moll lets all current and former band members speak, including those who left or were fired. They talk frankly about fights, addiction and death. The film ends with the recording of the album Wasting Light in Grohl's garage. For fans and for anyone wondering how a band survives.",
+"onderwerp_en": "Foo Fighters",
+"taal_en": "English"
 },
 {
 "id": "qJODX9X3BYo",
@@ -4247,7 +4357,7 @@
 "lijst": "muziek",
 "genre": "Rock",
 "onderwerp": "Sessiemuzikanten",
-"beschrijving": "Over de sessiemuzikanten die in de jaren zeventig speelden op platen van onder meer James Taylor en Carole King.",
+"beschrijving": "Denny Tedesco, die eerder The Wrecking Crew maakte, volgt Danny Kortchmar, Leland Sklar, Russ Kunkel en Waddy Wachtel. Ze vormden de achtergrond van de singer-songwriters uit Laurel Canyon en speelden later met Jackson Browne, Phil Collins en Don Henley. Veel van deze sterren vertellen over hen. Een warme film over muzikale vriendschap.",
 "duur": 100,
 "imdb": 8.0,
 "rt": 100,
@@ -4256,7 +4366,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Vier sessiemuzikanten speelden in de jaren zeventig op platen van James Taylor, Carole King en Linda Ronstadt. Nu vertellen ze hun verhaal.",
+"kort_en": "Four session musicians played on 1970s records by James Taylor, Carole King and Linda Ronstadt. Now they tell their story.",
+"beschrijving_en": "Denny Tedesco, who previously made The Wrecking Crew, follows Danny Kortchmar, Leland Sklar, Russ Kunkel and Waddy Wachtel. They backed the Laurel Canyon singer-songwriters and later played with Jackson Browne, Phil Collins and Don Henley. Many of these stars talk about them. A warm film about musical friendship.",
+"onderwerp_en": "Session musicians of the 1970s",
+"taal_en": "English"
 },
 {
 "id": "NVtIjrY-Q4c",
@@ -4265,7 +4380,7 @@
 "lijst": "muziek",
 "genre": "Indie/festival",
 "onderwerp": "ATP-festival",
-"beschrijving": "Over het Britse festival All Tomorrow's Parties, samengesteld door bands en muzikanten.",
+"beschrijving": "Het festival vond plaats in vakantieparken met chalets, waar bands en publiek naast elkaar woonden. Jonathan Caouette en anderen monteerden opnamen van iedereen die er was, op elk soort camera. Je ziet optredens van onder anderen Sonic Youth, Grinderman, Portishead en Iggy and the Stooges. Een sfeervol en chaotisch eerbetoon aan een bijzonder festival.",
 "duur": 82,
 "imdb": 7.0,
 "rt": null,
@@ -4274,7 +4389,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Een collage van tien jaar All Tomorrow's Parties, het Britse festival dat door bands zelf wordt samengesteld. Gemaakt met beelden van fans en artiesten.",
+"kort_en": "A collage of ten years of All Tomorrow's Parties, the British festival curated by the bands themselves. Made with footage from fans and artists.",
+"beschrijving_en": "The festival took place in holiday camps with chalets, where bands and audiences stayed side by side. Jonathan Caouette and others edited footage from everyone who was there, on every kind of camera. You see performances by Sonic Youth, Grinderman, Portishead and Iggy and the Stooges, among others. An atmospheric and chaotic tribute to a special festival.",
+"onderwerp_en": "All Tomorrow's Parties festival",
+"taal_en": "English"
 },
 {
 "id": "BabX8k1myTc",
@@ -4283,7 +4403,7 @@
 "lijst": "muziek",
 "genre": "Rock/pop",
 "onderwerp": "Sessiemuzikanten",
-"beschrijving": "Over de sessiemuzikanten achter grote sterren, die zelf zelden erkenning krijgen.",
+"beschrijving": "Fran Strine spreekt met gitaristen, drummers en toetsenisten die op tournee gaan met de grootste namen. Ze vertellen over talent, onzekerheid, slechte betaling en de spanning met de ster voor wie ze spelen. Je ziet ook hoe ze worden vervangen als het de ster uitkomt. Een eerlijke blik achter de schermen van de muziekindustrie.",
 "duur": 98,
 "imdb": 7.2,
 "rt": 40,
@@ -4292,7 +4412,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Wie speelt er eigenlijk achter de grote sterren? Sessiemuzikanten van Billy Joel, Alice Cooper en Pink vertellen over hun leven in de schaduw.",
+"kort_en": "Who actually plays behind the big stars? Session musicians for Billy Joel, Alice Cooper and Pink talk about their lives in the shadows.",
+"beschrijving_en": "Fran Strine talks to guitarists, drummers and keyboard players who tour with the biggest names. They talk about talent, insecurity, poor pay and the tension with the star they play for. You also see how easily they are replaced when it suits the star. An honest look behind the scenes of the music industry.",
+"onderwerp_en": "Session musicians",
+"taal_en": "English"
 },
 {
 "id": "lcow3pz3L80",
@@ -4301,7 +4426,7 @@
 "lijst": "muziek",
 "genre": "Hiphop",
 "onderwerp": "Freestyle rap",
-"beschrijving": "De kunst en cultuur van freestyle-rap en battle-rap.",
+"beschrijving": "Kevin Fitzgerald volgde jarenlang rappers in Los Angeles, New York en elders. Supernatural, Mos Def, Black Thought en anderen laten zien hoe ze improviseren. Ze vertellen ook over de wortels van freestyle in Afrikaanse en Afro-Amerikaanse orale tradities. Een levendige film over taal, ritme en snel denken.",
 "duur": 71,
 "imdb": 7.4,
 "rt": 94,
@@ -4310,7 +4435,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "hiphop"
+"muziekgenre": "hiphop",
+"kort": "Een film over freestylerappen, waarbij rappers ter plekke teksten verzinnen. Van straathoeken tot battles in clubs.",
+"kort_en": "A film about freestyle rap, where rappers make up lyrics on the spot. From street corners to battles in clubs.",
+"beschrijving_en": "Kevin Fitzgerald spent years following rappers in Los Angeles, New York and elsewhere. Supernatural, Mos Def, Black Thought and others show how they improvise. They also talk about the roots of freestyle in African and African-American oral traditions. A lively film about language, rhythm and quick thinking.",
+"onderwerp_en": "Freestyle rap",
+"taal_en": "English"
 },
 {
 "id": "OEvvd8humuM",
@@ -4319,7 +4449,7 @@
 "lijst": "muziek",
 "genre": "Punk/new wave/concertfilm",
 "onderwerp": "Punk/new wave",
-"beschrijving": "Concertfilm uit 1981 met optredens van punk-, new wave- en postpunkbands als The Police, XTC en Gary Numan.",
+"beschrijving": "Derek Burbidge filmde optredens in Engeland, Frankrijk en de VS. Elke band krijgt één nummer, zonder interviews of uitleg. Je ziet onder anderen Joan Jett, The Cramps, Echo & the Bunnymen, Dead Kennedys en Klaus Nomi. Lang niet alle bands werden later beroemd, wat de film juist interessant maakt.",
 "duur": 121,
 "imdb": 7.9,
 "rt": null,
@@ -4328,7 +4458,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Een concertfilm met meer dan dertig punk- en new-wavebands uit 1980, van The Police en XTC tot Devo en Gary Numan. Een tijdcapsule van een muzikale revolutie.",
+"kort_en": "A concert film with over thirty punk and new wave bands from 1980, from The Police and XTC to Devo and Gary Numan. A time capsule of a musical revolution.",
+"beschrijving_en": "Derek Burbidge filmed performances in England, France and the US. Each band gets one song, without interviews or explanation. You see Joan Jett, The Cramps, Echo & the Bunnymen, Dead Kennedys and Klaus Nomi, among others. Far from all the bands later became famous, which is exactly what makes the film interesting.",
+"onderwerp_en": "Punk and new wave live",
+"taal_en": "English"
 },
 {
 "id": "koCIfTiqCsA",
@@ -4337,7 +4472,7 @@
 "lijst": "muziek",
 "genre": "Soul/funk",
 "onderwerp": "Zaire 74",
-"beschrijving": "Concertregistraties van het muziekfestival Zaire 74, rond de bokswedstrijd tussen Ali en Foreman.",
+"beschrijving": "Jeffrey Levy-Hinte gebruikte beelden die destijds voor When We Were Kings werden gemaakt maar nooit werden gebruikt. Je ziet de voorbereiding van het festival in Kinshasa, de reis van de Amerikaanse muzikanten en hun ontmoeting met Afrikaanse artiesten als Miriam Makeba en Franco. Daarna volgen de optredens. Een prachtig tijdsdocument over zwarte trots.",
 "duur": 92,
 "imdb": 7.1,
 "rt": 85,
@@ -4346,7 +4481,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "soul"
+"muziekgenre": "soul",
+"kort": "Het muziekfestival Zaire 74 rond het beroemde bokspartij tussen Ali en Foreman, met James Brown, B.B. King en Celia Cruz. Pure energie.",
+"kort_en": "The Zaire 74 music festival around the famous Ali-Foreman fight, with James Brown, B.B. King and Celia Cruz. Pure energy.",
+"beschrijving_en": "Jeffrey Levy-Hinte used footage shot at the time for When We Were Kings that was never used. You see the preparation of the festival in Kinshasa, the trip of the American musicians and their meeting with African artists such as Miriam Makeba and Franco. Then come the performances. A wonderful record of Black pride.",
+"onderwerp_en": "The Zaire 74 music festival",
+"taal_en": "English"
 },
 {
 "id": "2vH9RQWeP0I",
@@ -4355,7 +4495,7 @@
 "lijst": "muziek",
 "genre": "Hiphop",
 "onderwerp": "Hiphop-beefs",
-"beschrijving": "Over rivaliteit en conflicten in de hiphop, van vroege battles tot dodelijke vetes.",
+"beschrijving": "Peter Spirer laat zien hoe 'beef' begon als een sportieve wedstrijd tussen rappers. Hij volgt bekende conflicten, zoals KRS-One tegen MC Shan, Ice Cube tegen N.W.A en Jay-Z tegen Nas. Daarna gaat het over de strijd tussen de oost- en westkust die eindigde met twee moorden. Met veel interviews en archief.",
 "duur": 103,
 "imdb": 7.2,
 "rt": null,
@@ -4364,7 +4504,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "hiphop"
+"muziekgenre": "hiphop",
+"kort": "Over ruzies en rivaliteit in de hiphop, van battles op straat tot de dodelijke vetes rond Tupac en Biggie. Verteld door Ving Rhames.",
+"kort_en": "About feuds and rivalry in hip-hop, from street battles to the deadly feuds around Tupac and Biggie. Narrated by Ving Rhames.",
+"beschrijving_en": "Peter Spirer shows how 'beef' began as a sporting contest between rappers. He follows well-known conflicts such as KRS-One versus MC Shan, Ice Cube versus N.W.A and Jay-Z versus Nas. Then the film turns to the East Coast-West Coast rivalry that ended in two murders. With lots of interviews and archive footage.",
+"onderwerp_en": "Feuds in hip-hop",
+"taal_en": "English"
 },
 {
 "id": "NvJ0Dn_N0dM",
@@ -4373,7 +4518,7 @@
 "lijst": "muziek",
 "genre": "New Orleans-muziek",
 "onderwerp": "New Orleans",
-"beschrijving": "Les Blank over de muziek, parades en het straatleven van New Orleans.",
+"beschrijving": "Blank filmde de Mardi Gras Indians in hun spectaculaire verenkostuums, de brassbands op straat en muzikanten als Professor Longhair en The Wild Tchoupitoulas. Hij laat zien hoe muziek, eten en traditie in de stad samenkomen. Zonder commentaar, alleen beeld en geluid. Een kleurrijk portret van een unieke cultuur.",
 "duur": 58,
 "imdb": 7.4,
 "rt": null,
@@ -4382,7 +4527,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "soul"
+"muziekgenre": "soul",
+"kort": "Les Blank viert de muziek, parades en het straatleven van New Orleans, van Mardi Gras tot jazzbegrafenissen. Een feestelijke film.",
+"kort_en": "Les Blank celebrates the music, parades and street life of New Orleans, from Mardi Gras to jazz funerals. A festive film.",
+"beschrijving_en": "Blank filmed the Mardi Gras Indians in their spectacular feathered costumes, the brass bands in the streets and musicians such as Professor Longhair and The Wild Tchoupitoulas. He shows how music, food and tradition come together in the city. No narration, just image and sound. A colourful portrait of a unique culture.",
+"onderwerp_en": "New Orleans music and culture",
+"taal_en": "English"
 },
 {
 "id": "CaaoJxDilnM",
@@ -4391,7 +4541,7 @@
 "lijst": "muziek",
 "genre": "Klassiek",
 "onderwerp": "Isaac Stern",
-"beschrijving": "Vioolvirtuoos Isaac Stern geeft in 1979 masterclasses in China, kort na de Culturele Revolutie.",
+"beschrijving": "Murray Lerner volgt Stern tijdens zijn concerten en masterclasses in Peking en Shanghai. Hij laat zien hoe Chinese kinderen technisch heel goed spelen, maar volgens Stern nog moeten leren met gevoel te spelen. Een muziekdocent vertelt hoe hij tijdens de Culturele Revolutie werd opgesloten omdat hij westerse muziek speelde. Een ontroerende ontmoeting tussen twee werelden.",
 "duur": 82,
 "imdb": 7.4,
 "rt": null,
@@ -4400,7 +4550,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "wereld"
+"muziekgenre": "wereld",
+"kort": "Violist Isaac Stern reist in 1979 naar China, kort na de Culturele Revolutie, en geeft les aan jonge muzikanten. Een Oscarwinnaar vol muziek.",
+"kort_en": "Violinist Isaac Stern travels to China in 1979, shortly after the Cultural Revolution, and teaches young musicians. An Oscar winner full of music.",
+"beschrijving_en": "Murray Lerner follows Stern at his concerts and masterclasses in Beijing and Shanghai. He shows how Chinese children play with great technique but, according to Stern, still need to learn to play with feeling. A music teacher describes being locked up during the Cultural Revolution for playing Western music. A moving meeting of two worlds.",
+"onderwerp_en": "Isaac Stern in China",
+"taal_en": "English"
 },
 {
 "id": "OO5mXx75S-k",
@@ -4409,7 +4564,7 @@
 "lijst": "muziek",
 "genre": "Flamenco",
 "onderwerp": "Flamenco",
-"beschrijving": "Carlos Saura brengt flamencozangers, -gitaristen en -dansers samen in een studio.",
+"beschrijving": "Samen met cameraman Vittorio Storaro filmde Saura de verschillende stijlen van de flamenco, elk in een eigen sfeer en licht. Je ziet onder anderen Paco de Lucía, Manolo Sanlúcar, Joaquín Cortés en Lola Flores. Het resultaat is een prachtige reeks optredens. Spaans, zonder ondertiteling, maar dat maakt hier weinig uit.",
 "duur": 98,
 "imdb": 7.4,
 "rt": 81,
@@ -4418,7 +4573,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "wereld"
+"muziekgenre": "wereld",
+"kort": "Carlos Saura brengt de beste flamencozangers, gitaristen en dansers samen in een studio. Geen verhaal, alleen muziek en dans.",
+"kort_en": "Carlos Saura brings together the best flamenco singers, guitarists and dancers in a studio. No story, just music and dance.",
+"beschrijving_en": "Together with cinematographer Vittorio Storaro, Saura filmed the different styles of flamenco, each in its own mood and light. You see Paco de Lucía, Manolo Sanlúcar, Joaquín Cortés and Lola Flores, among others. The result is a beautiful series of performances. In Spanish without subtitles, but that hardly matters here.",
+"onderwerp_en": "Flamenco music and dance",
+"taal_en": "Spanish"
 },
 {
 "id": "t6UU8PyxybM",
@@ -4427,7 +4587,7 @@
 "lijst": "muziek",
 "genre": "Americana/bluegrass",
 "onderwerp": "O Brother, Where Art Thou?",
-"beschrijving": "Concertregistratie uit 2000 met de muzikanten van de soundtrack van O Brother, Where Art Thou?",
+"beschrijving": "D.A. Pennebaker, Chris Hegedus en Nick Doob filmden het concert in Nashville in 2000 en de repetities ervoor. Je hoort bluegrass, gospel en oude volksliedjes. Hoogtepunt is Ralph Stanley met zijn a-capellaversie van O Death. Gastheren zijn de broers Coen, die de film maakten.",
 "duur": 98,
 "imdb": 7.3,
 "rt": 96,
@@ -4436,7 +4596,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "folk"
+"muziekgenre": "folk",
+"kort": "Een concert met de muzikanten van de soundtrack van O Brother, Where Art Thou?, met Alison Krauss, Emmylou Harris en Ralph Stanley. Pure Americana.",
+"kort_en": "A concert with the musicians from the O Brother, Where Art Thou? soundtrack, with Alison Krauss, Emmylou Harris and Ralph Stanley. Pure Americana.",
+"beschrijving_en": "D.A. Pennebaker, Chris Hegedus and Nick Doob filmed the concert in Nashville in 2000 and the rehearsals before it. You hear bluegrass, gospel and old folk songs. The highlight is Ralph Stanley with his a cappella version of O Death. The hosts are the Coen brothers, who made the film.",
+"onderwerp_en": "O Brother soundtrack concert",
+"taal_en": "English"
 },
 {
 "id": "YDukMQIz1Sc",
@@ -4445,7 +4610,7 @@
 "lijst": "muziek",
 "genre": "Tribute",
 "onderwerp": "Neil Diamond-imitators",
-"beschrijving": "Een echtpaar uit Milwaukee treedt samen op met een eerbetoon aan Neil Diamond.",
+"beschrijving": "Greg Kohs volgde Mike en Claire Sardina jarenlang. Ze treden op in kroegen en op feesten, en kregen zelfs een moment met Eddie Vedder van Pearl Jam. Dan krijgt het stel te maken met een ernstig ongeluk, ziekte en geldproblemen. Ze blijven zingen. De film werd in 2025 een speelfilm met Hugh Jackman en Kate Hudson.",
 "duur": 85,
 "imdb": 7.9,
 "rt": null,
@@ -4454,7 +4619,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "pop"
+"muziekgenre": "pop",
+"kort": "Een echtpaar uit Milwaukee treedt op als Lightning & Thunder, een eerbetoon aan Neil Diamond. Een ontroerend verhaal over liefde, tegenslag en doorzetten.",
+"kort_en": "A Milwaukee couple perform as Lightning & Thunder, a Neil Diamond tribute act. A moving story about love, setbacks and perseverance.",
+"beschrijving_en": "Greg Kohs followed Mike and Claire Sardina for years. They perform in bars and at parties, and even shared a moment with Eddie Vedder of Pearl Jam. Then the couple face a serious accident, illness and money worries. They keep singing. In 2025 the story became a feature film with Hugh Jackman and Kate Hudson.",
+"onderwerp_en": "A Neil Diamond tribute act",
+"taal_en": "English"
 },
 {
 "id": "TMForDXgkrA",
@@ -4463,7 +4633,7 @@
 "lijst": "muziek",
 "genre": "Pop/avant-garde",
 "onderwerp": "Scott Walker",
-"beschrijving": "Stephen Kijak over het leven en werk van de raadselachtige Scott Walker.",
+"beschrijving": "Stephen Kijak volgt Walkers carrière, van de hits met The Walker Brothers tot zijn steeds experimentelere soloalbums. Je ziet zeldzame beelden van de opnames van The Drift, waarbij een percussionist op een stuk vlees slaat. Muzikanten als Bowie, Brian Eno, Radiohead en Jarvis Cocker vertellen over zijn invloed. Walker zelf geeft een zeldzaam interview.",
 "duur": 95,
 "imdb": 7.2,
 "rt": 86,
@@ -4472,7 +4642,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "pop"
+"muziekgenre": "pop",
+"kort": "Scott Walker was in de jaren zestig een tieneridool en werd later een van de raadselachtigste avant-gardemuzikanten. Een portret met David Bowie als producent.",
+"kort_en": "Scott Walker was a teen idol in the 1960s and later became one of the most enigmatic avant-garde musicians. A portrait executive-produced by David Bowie.",
+"beschrijving_en": "Stephen Kijak follows Walker's career, from the hits with The Walker Brothers to his increasingly experimental solo albums. You see rare footage of the recording of The Drift, with a percussionist punching a slab of meat. Musicians such as Bowie, Brian Eno, Radiohead and Jarvis Cocker talk about his influence. Walker himself gives a rare interview.",
+"onderwerp_en": "Scott Walker",
+"taal_en": "English"
 },
 {
 "id": "79DB9qaezxI",
