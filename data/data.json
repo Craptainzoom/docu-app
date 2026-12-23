@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-23 12:11",
+"versie": "2026-12-23 12:17",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -9,7 +9,7 @@
 "lijst": "docu",
 "genre": "natuur",
 "onderwerp": "David Attenborough / natuur en klimaat",
-"beschrijving": "David Attenborough blikt terug op zijn leven en de achteruitgang van de natuur, en schetst hoe de mens de planeet weer leefbaar kan maken.",
+"beschrijving": "Op 93-jarige leeftijd noemt David Attenborough deze film zijn getuigenverklaring. Hij volgt zijn eigen loopbaan vanaf de jaren vijftig en zet daar telkens tegenover hoeveel wilde natuur er sindsdien is verdwenen, van oerwouden tot oceanen. Het tweede deel kijkt vooruit: wat gebeurt er als we zo doorgaan, en welke oplossingen zijn er? Met schitterende natuurbeelden en een rustige, maar dringende toon.",
 "duur": 84,
 "imdb": 8.9,
 "rt": 96,
@@ -17,7 +17,12 @@
 "streaming": "Netflix",
 "onderwerpen": [
 "natuur"
-]
+],
+"kort": "David Attenborough kijkt terug op een leven lang natuurfilms en ziet hoe de wilde natuur in die tijd is gekrompen. Een persoonlijke getuigenis met een oproep om het tij te keren.",
+"kort_en": "David Attenborough looks back on a lifetime of nature filmmaking and on how much wild nature has vanished in that time. A personal witness statement with a call to turn the tide.",
+"beschrijving_en": "At 93, David Attenborough calls this film his witness statement. He traces his own career from the 1950s and sets it against how much wild nature has disappeared since, from rainforests to oceans. The second half looks ahead: what happens if we carry on like this, and what solutions exist? Stunning nature footage with a calm but urgent tone.",
+"onderwerp_en": "David Attenborough / nature and climate",
+"taal_en": "English"
 },
 {
 "id": "fbL-X7wXTa8",
@@ -26,7 +31,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Bio-industrie en dierenrechten",
-"beschrijving": "Met dronebeelden en verborgen camera's legt de film de omstandigheden in de Australische bio-industrie en andere vormen van diergebruik bloot.",
+"beschrijving": "Dominion bundelt beelden van verborgen camera's en drones uit varkens-, kippen- en andere bedrijven in Australië. De film laat ook andere vormen van diergebruik zien, zoals voor kleding en vermaak. Verteld door onder anderen Joaquin Phoenix en Rooney Mara wil de film de vraag stellen welk recht de mens heeft om dieren zo te gebruiken. Een uitgesproken activistische film met harde beelden.",
 "duur": 116,
 "imdb": 8.9,
 "rt": null,
@@ -34,7 +39,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Met verborgen camera's en drones laat Dominion zien wat er in de Australische bio-industrie gebeurt. Confronterend en niet voor gevoelige kijkers.",
+"kort_en": "Using hidden cameras and drones, Dominion shows what goes on inside Australia's factory farms. Confronting and not for sensitive viewers.",
+"beschrijving_en": "Dominion compiles hidden-camera and drone footage from pig, chicken and other farms in Australia. It also covers other uses of animals, such as for clothing and entertainment. Narrated by Joaquin Phoenix and Rooney Mara, among others, the film asks what right humans have to use animals this way. An outspoken activist film with harsh imagery.",
+"onderwerp_en": "Factory farming and animal rights",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "fC5qucSk18w",
@@ -43,7 +53,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Mens-zijn wereldwijd",
-"beschrijving": "Yann Arthus-Bertrand interviewt mensen in zestig landen over liefde, geluk, oorlog en wat ons mens maakt, afgewisseld met luchtbeelden.",
+"beschrijving": "Fotograaf en filmmaker Yann Arthus-Bertrand interviewde ruim tweeduizend mensen over de hele wereld met steeds dezelfde vragen. Ze vertellen in close-up over hun grootste beproeving, wat liefde voor hen is en wat het leven betekent. Tussen de verhalen door zie je zijn kenmerkende luchtbeelden van landschappen en mensenmassa's. Een lange, meditatieve film over wat mensen verbindt.",
 "duur": 191,
 "imdb": 8.6,
 "rt": null,
@@ -51,7 +61,12 @@
 "streaming": "Alleen huur/koop: Amazon Video (huur/koop)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Duizenden mensen uit zestig landen vertellen recht in de camera over liefde, armoede, oorlog en geluk. Afgewisseld met adembenemende luchtbeelden.",
+"kort_en": "Thousands of people from sixty countries speak straight to camera about love, poverty, war and happiness. Interspersed with breathtaking aerial footage.",
+"beschrijving_en": "Photographer and filmmaker Yann Arthus-Bertrand interviewed more than two thousand people around the world, asking them the same questions. In close-up they talk about their greatest ordeal, what love means to them and what gives life meaning. Between the stories come his trademark aerial shots of landscapes and crowds. A long, meditative film about what connects people.",
+"onderwerp_en": "Being human around the world",
+"taal_en": "Multilingual (interviews in their own language); automatic English subtitles"
 },
 {
 "id": "RsHPNjsrUBs",
@@ -60,7 +75,7 @@
 "lijst": "docu",
 "genre": "oorlog/geschiedenis",
 "onderwerp": "Oorlog in Oekraïne",
-"beschrijving": "AP-journalisten leggen twintig dagen lang de belegering van Marioepol door het Russische leger vast.",
+"beschrijving": "Begin 2022 rijdt de Oekraïense AP-journalist Mstyslav Chernov met zijn collega's Marioepol in, vlak voordat de stad wordt omsingeld. Twintig dagen lang filmen ze bombardementen, overvolle ziekenhuizen en een kraamkliniek die wordt getroffen. Hun beelden gaan de wereld over en worden door Rusland nep genoemd. De film won de Oscar voor beste documentaire en is zwaar om te zien, maar belangrijk.",
 "duur": 97,
 "imdb": 8.5,
 "rt": 100,
@@ -68,7 +83,12 @@
 "streaming": "NPO Start/NPO Plus; Huur/koop: Picl (huur)",
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "Een AP-team blijft als enige journalisten achter in het belegerde Marioepol en filmt twintig dagen lang de Russische aanval. Oscarwinnaar en een rauw ooggetuigenverslag.",
+"kort_en": "An AP team are the last journalists left in besieged Mariupol and film the Russian assault for twenty days. Oscar winner and a raw eyewitness account.",
+"beschrijving_en": "In early 2022 Ukrainian AP journalist Mstyslav Chernov and his colleagues drive into Mariupol just before the city is encircled. For twenty days they film bombardments, overcrowded hospitals and a maternity ward being hit. Their footage goes around the world and is dismissed by Russia as fake. The film won the Oscar for best documentary; hard to watch, but important.",
+"onderwerp_en": "War in Ukraine",
+"taal_en": "English and Ukrainian; automatic English subtitles"
 },
 {
 "id": "cDSgMlVWbfU",
@@ -77,7 +97,7 @@
 "lijst": "docu",
 "genre": "true crime",
 "onderwerp": "Moord op Andrew Bagby",
-"beschrijving": "Een filmmaker maakt een film over zijn vermoorde vriend, bedoeld als brief aan diens zoontje Zachary; de zaak neemt een gruwelijke wending.",
+"beschrijving": "Nadat zijn jeugdvriend Andrew Bagby is vermoord, besluit Kurt Kuenne vrienden en familie te interviewen voor een film voor Andrews zoontje Zachary. Gaandeweg wordt het ook een verslag van de strijd van Andrews ouders om de voogdij over hun kleinzoon, terwijl de verdachte op vrije voeten is. Kijk het liefst zonder er vooraf iets over te lezen. Persoonlijk, woedend en hartverscheurend.",
 "duur": 94,
 "imdb": 8.5,
 "rt": null,
@@ -85,7 +105,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "truecrime"
-]
+],
+"kort": "Een filmmaker maakt een film over zijn vermoorde vriend Andrew, als aandenken voor diens zoontje. Wat volgt is een van de meest aangrijpende true-crimefilms ooit.",
+"kort_en": "A filmmaker makes a film about his murdered friend Andrew as a keepsake for Andrew's baby son. What follows is one of the most devastating true crime films ever made.",
+"beschrijving_en": "After his childhood friend Andrew Bagby is murdered, Kurt Kuenne interviews friends and family for a film meant for Andrew's baby son Zachary. Along the way it becomes a record of Andrew's parents' fight for custody of their grandson while the suspect remains free. Best watched without reading anything about it first. Personal, furious and heartbreaking.",
+"onderwerp_en": "The murder of Andrew Bagby",
+"taal_en": "English; title mentions Turkish subtitles"
 },
 {
 "id": "TY0S2FY7UGQ",
@@ -94,7 +119,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Mens, cultuur en natuur",
-"beschrijving": "Beeldend gedicht zonder woorden over de aarde, haar culturen, rituelen en de invloed van de moderne wereld.",
+"beschrijving": "Ron Fricke filmde Baraka in 24 landen zonder interviews of commentaar. Beelden van tempels, natuur en rituelen wisselen af met drukke steden, fabrieken en armoede, zodat je zelf verbanden legt. De beelden zijn op 70mm gefilmd en gelden als een van de mooiste ooit vastgelegd. Een film om op een groot scherm te ondergaan.",
 "duur": 98,
 "imdb": 8.5,
 "rt": 85,
@@ -102,7 +127,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Een woordloze reis langs 24 landen, van heilige rituelen tot fabrieken en vuilnisbelten. Pure beeld en muziek, gefilmd op 70mm.",
+"kort_en": "A wordless journey through 24 countries, from sacred rituals to factories and rubbish dumps. Pure image and music, shot on 70mm.",
+"beschrijving_en": "Ron Fricke filmed Baraka in 24 countries without interviews or narration. Images of temples, nature and rituals alternate with crowded cities, factories and poverty, leaving you to draw the connections. Shot on 70mm, it is often called one of the most beautiful films ever made. A film to experience on a big screen.",
+"onderwerp_en": "People, culture and nature",
+"taal_en": "Almost no spoken words"
 },
 {
 "id": "8MlnT80E1b0",
@@ -111,7 +141,7 @@
 "lijst": "docu",
 "genre": "natuur",
 "onderwerp": "Milieu en klimaat",
-"beschrijving": "Vanuit de lucht gefilmde reis langs 54 landen die laat zien hoe de milieuproblemen van de aarde met elkaar samenhangen.",
+"beschrijving": "Home bestaat bijna helemaal uit luchtbeelden, gefilmd in tientallen landen. Een voice-over vertelt hoe het leven op aarde is ontstaan en hoe landbouw, industrie en steden in korte tijd de balans hebben verstoord. De film werd in 2009 tegelijk in veel landen gratis uitgebracht om zoveel mogelijk mensen te bereiken. Mooi om te zien, met een duidelijke boodschap.",
 "duur": 118,
 "imdb": 8.5,
 "rt": null,
@@ -119,7 +149,12 @@
 "streaming": "GuideDoc; Plex (gratis met reclame)",
 "onderwerpen": [
 "natuur"
-]
+],
+"kort": "Vanuit de lucht laat Yann Arthus-Bertrand zien hoe mooi de aarde is en hoe de mens haar uitput. Een visueel overweldigende milieufilm.",
+"kort_en": "From the air, Yann Arthus-Bertrand shows how beautiful the Earth is and how humans are exhausting it. A visually overwhelming environmental film.",
+"beschrijving_en": "Home consists almost entirely of aerial footage shot in dozens of countries. A voice-over tells how life on Earth came about and how farming, industry and cities have upset the balance in a short time. In 2009 the film was released for free in many countries at once to reach as many people as possible. Beautiful to watch, with a clear message.",
+"onderwerp_en": "Environment and climate",
+"taal_en": "English voice-over"
 },
 {
 "id": "z6j_nop4wh0",
@@ -128,7 +163,7 @@
 "lijst": "docu",
 "genre": "geschiedenis",
 "onderwerp": "Easy Company, Tweede Wereldoorlog",
-"beschrijving": "Veteranen van Easy Company vertellen over hun oorlogservaringen; de HBO-documentaire hoort bij de serie Band of Brothers.",
+"beschrijving": "De oud-parachutisten van Easy Company, wier verhaal werd verfilmd in de HBO-serie Band of Brothers, vertellen zelf over hun oorlog. Van de training in de VS via de landing in Normandië en Market Garden in Nederland tot de bittere winter in Bastogne. Met archiefbeelden en foto's. Ingetogen en ontroerend, ook zonder de serie te kennen.",
 "duur": 78,
 "imdb": 8.5,
 "rt": null,
@@ -136,7 +171,12 @@
 "streaming": "HBO Max; HBO Max (Amazon Channel)",
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "De echte veteranen van Easy Company vertellen over D-Day, Bastogne en de vriendschap die hen erdoor sleepte. De documentaire bij de serie Band of Brothers.",
+"kort_en": "The real veterans of Easy Company talk about D-Day, Bastogne and the friendship that pulled them through. The documentary companion to Band of Brothers.",
+"beschrijving_en": "The former paratroopers of Easy Company, whose story was dramatised in HBO's Band of Brothers, tell their own war story. From training in the US through the Normandy landings and Market Garden in the Netherlands to the bitter winter at Bastogne. With archive footage and photos. Understated and moving, even if you have not seen the series.",
+"onderwerp_en": "Easy Company, World War II",
+"taal_en": "English"
 },
 {
 "id": "3HCqArkC7Ew",
@@ -145,7 +185,7 @@
 "lijst": "docu",
 "genre": "politiek",
 "onderwerp": "Journalistiek in India",
-"beschrijving": "Intiem portret van tv-journalist Ravish Kumar, die in een gepolariseerd India probeert onafhankelijk nieuws te blijven maken.",
+"beschrijving": "Vinay Shukla volgde nieuwslezer Ravish Kumar van NDTV twee jaar lang op de redactie en thuis. Terwijl de kijkcijfers dalen, collega's vertrekken en hij bedreigd wordt, probeert Kumar kritische journalistiek te blijven maken tegenover schreeuwerige, regeringsgezinde zenders. De film laat zien wat het persoonlijk kost om overeind te blijven. Een tijdloos verhaal over journalistiek onder druk.",
 "duur": 95,
 "imdb": 8.5,
 "rt": 91,
@@ -153,7 +193,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "politiek"
-]
+],
+"kort": "Een portret van Ravish Kumar, een van de laatste onafhankelijke tv-journalisten in India. Over persvrijheid in een steeds vijandiger klimaat.",
+"kort_en": "A portrait of Ravish Kumar, one of the last independent TV journalists in India. About press freedom in an increasingly hostile climate.",
+"beschrijving_en": "Vinay Shukla followed NDTV anchor Ravish Kumar for two years in the newsroom and at home. As ratings fall, colleagues leave and threats pour in, Kumar tries to keep doing critical journalism against loud, pro-government channels. The film shows the personal cost of standing firm. A timeless story about journalism under pressure.",
+"onderwerp_en": "Journalism in India",
+"taal_en": "English and Hindi"
 },
 {
 "id": "WGhAGojg-mI",
@@ -162,7 +207,7 @@
 "lijst": "docu",
 "genre": "politiek",
 "onderwerp": "Indiase politiek / Arvind Kejriwal",
-"beschrijving": "Volgt activist Arvind Kejriwal en de opkomst van zijn nieuwe partij Aam Aadmi Party in de Indiase politiek.",
+"beschrijving": "Khushboo Ranka en Vinay Shukla kregen toegang tot de binnenste kring van Arvind Kejriwal, een anticorruptieactivist die in 2012 de Aam Aadmi Party opricht. Ze volgen de campagne voor de verkiezingen in Delhi, met ruzies, strategie en idealisme. De film laat zien hoe rommelig en menselijk politiek van dichtbij is. Een zeldzame blik achter de schermen van de grootste democratie ter wereld.",
 "duur": 99,
 "imdb": 8.5,
 "rt": 90,
@@ -170,7 +215,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "politiek"
-]
+],
+"kort": "Van binnenuit gefilmd: hoe activist Arvind Kejriwal een nieuwe partij opricht en de gevestigde politiek in Delhi uitdaagt. Spannend als een politieke thriller.",
+"kort_en": "Filmed from the inside: how activist Arvind Kejriwal founds a new party and takes on the political establishment in Delhi. As gripping as a political thriller.",
+"beschrijving_en": "Khushboo Ranka and Vinay Shukla gained access to the inner circle of Arvind Kejriwal, an anti-corruption activist who founded the Aam Aadmi Party in 2012. They follow the campaign for the Delhi elections, with quarrels, strategy and idealism. The film shows how messy and human politics is up close. A rare look behind the scenes of the world's largest democracy.",
+"onderwerp_en": "Indian politics / Arvind Kejriwal",
+"taal_en": "Hindi and English"
 },
 {
 "id": "uBmNov-2SPA",
@@ -179,7 +229,7 @@
 "lijst": "docu",
 "genre": "sport",
 "onderwerp": "Ayrton Senna",
-"beschrijving": "Archiefbeelden en interviews over het leven en de carrière van Formule 1-coureur Ayrton Senna.",
+"beschrijving": "Asif Kapadia gebruikt alleen archiefmateriaal: racebeelden, interviews en opnames uit de coureursbriefings. Zo volg je Senna van zijn begin in de karting tot zijn wereldtitels en de felle rivaliteit met Alain Prost. De film eindigt bij het noodlottige weekend in Imola in 1994. Een sportfilm die vooral over een mens gaat.",
 "duur": 106,
 "imdb": 8.4,
 "rt": 93,
@@ -187,7 +237,12 @@
 "streaming": "Alleen huur/koop: Apple TV (huur/koop)",
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Het leven van Formule 1-legende Ayrton Senna, volledig verteld met archiefbeelden. Snel, spannend en ontroerend, ook als je niets met autosport hebt.",
+"kort_en": "The life of Formula 1 legend Ayrton Senna, told entirely through archive footage. Fast, thrilling and moving, even if you don't care about motor racing.",
+"beschrijving_en": "Asif Kapadia uses only archive material: race footage, interviews and recordings from the drivers' briefings. You follow Senna from his karting days to his world titles and the fierce rivalry with Alain Prost. The film ends with the fatal weekend at Imola in 1994. A sports film that is above all about a person.",
+"onderwerp_en": "Ayrton Senna",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "yUORGlJc7Po",
@@ -196,7 +251,7 @@
 "lijst": "docu",
 "genre": "kunst/biografie",
 "onderwerp": "Fotograaf Sebastião Salgado",
-"beschrijving": "Wim Wenders en Juliano Ribeiro Salgado portretteren fotograaf Sebastião Salgado en zijn werk over mensen, oorlog en natuur.",
+"beschrijving": "Wenders maakte de film samen met Salgado's zoon Juliano Ribeiro Salgado. Salgado vertelt bij zijn foto's over goudmijnen in Brazilië, hongersnood in de Sahel en de genocide in Rwanda, ervaringen die hem bijna braken. Daarna keerde hij zich naar de natuur en plantte met zijn vrouw een heel bos terug. Een film over kijken, en over hoop na wanhoop.",
 "duur": 110,
 "imdb": 8.4,
 "rt": 94,
@@ -205,7 +260,12 @@
 "onderwerpen": [
 "kunst",
 "mensen"
-]
+],
+"kort": "Wim Wenders portretteert fotograaf Sebastião Salgado, die oorlog, honger en ongerepte natuur vastlegde. Met zijn indrukwekkende zwart-witfoto's als rode draad.",
+"kort_en": "Wim Wenders portrays photographer Sebastião Salgado, who documented war, famine and untouched nature. His striking black-and-white photos are the thread throughout.",
+"beschrijving_en": "Wenders made the film with Salgado's son, Juliano Ribeiro Salgado. Alongside his photographs, Salgado talks about gold mines in Brazil, famine in the Sahel and the genocide in Rwanda, experiences that almost broke him. He then turned to nature and, with his wife, replanted an entire forest. A film about looking, and about hope after despair.",
+"onderwerp_en": "Photographer Sebastião Salgado",
+"taal_en": "English and French"
 },
 {
 "id": "DZTgLBZ9Zuc",
@@ -214,7 +274,7 @@
 "lijst": "docu",
 "genre": "oorlog/politiek",
 "onderwerp": "Oorlog in Gaza",
-"beschrijving": "Israëlische militairen getuigen anoniem over de systemen achter het Israëlische optreden in Gaza.",
+"beschrijving": "In NAZA vertellen Israëlische militairen, onherkenbaar gemaakt, over de systemen en bevelen achter het optreden van het leger in Gaza. De film zet hun getuigenissen naast beelden van de gevolgen voor de bevolking. Het is een recente en omstreden film over een conflict dat nog volop gaande is. Kijk hem als bron, met de vragen die daarbij horen.",
 "duur": 78,
 "imdb": 8.4,
 "rt": 100,
@@ -223,7 +283,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "Israëlische militairen getuigen anoniem over hoe het leger in Gaza te werk gaat. Een onthullende film over oorlog en verantwoordelijkheid.",
+"kort_en": "Israeli soldiers testify anonymously about how the army operates in Gaza. A revealing film about war and responsibility.",
+"beschrijving_en": "In NAZA, Israeli soldiers, with their identities hidden, describe the systems and orders behind the army's operations in Gaza. The film sets their testimonies against images of the consequences for the population. It is a recent and contested film about an ongoing conflict. Watch it as a source, with the questions that come with that.",
+"onderwerp_en": "War in Gaza",
+"taal_en": "English and Hebrew; subtitles in many languages"
 },
 {
 "id": "hrgKHk8KRVY",
@@ -232,7 +297,7 @@
 "lijst": "docu",
 "genre": "oorlog",
 "onderwerp": "Oorlog in Oekraïne",
-"beschrijving": "Oekraïense soldaten proberen het dorp Andriivka te heroveren; Mstyslav Chernov volgt hen aan het front.",
+"beschrijving": "Na 20 Days in Mariupol trok Chernov opnieuw naar het front, nu met een brigade tijdens het tegenoffensief van 2023. Met helmcamera's en eigen beelden volg je de soldaten meter voor meter naar het dorp, twee kilometer verderop. De film laat zien hoe traag, gevaarlijk en uitputtend deze oorlog is. Intens en soms moeilijk om naar te kijken.",
 "duur": 108,
 "imdb": 8.4,
 "rt": 94,
@@ -240,7 +305,12 @@
 "streaming": "NPO Start/NPO Plus; Huur/koop: Apple TV (huur/koop), Pathé Thuis (huur/koop), Amazon Video (huur/koop), Picl (huur), meJane (huur/koop)",
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "Mstyslav Chernov volgt Oekraïense soldaten die door een smalle strook bos het dorp Andriivka moeten heroveren. Frontbeelden van zeer dichtbij.",
+"kort_en": "Mstyslav Chernov follows Ukrainian soldiers who must recapture the village of Andriivka through a narrow strip of forest. Frontline footage from extremely close up.",
+"beschrijving_en": "After 20 Days in Mariupol, Chernov returned to the front, this time with a brigade during the 2023 counteroffensive. Through helmet cameras and his own footage you follow the soldiers metre by metre towards the village two kilometres away. The film shows how slow, dangerous and exhausting this war is. Intense and at times hard to watch.",
+"onderwerp_en": "War in Ukraine",
+"taal_en": "Ukrainian and English"
 },
 {
 "id": "I753-8PIjd0",
@@ -249,7 +319,7 @@
 "lijst": "docu",
 "genre": "wetenschap",
 "onderwerp": "Heelal",
-"beschrijving": "National Geographic-reis van het aardoppervlak naar de verste uithoeken van het heelal.",
+"beschrijving": "In één doorlopende computeranimatie reis je van de aarde langs de maan, de planeten en de grens van ons zonnestelsel naar sterrenstelsels en het begin van de tijd. Een verteller legt onderweg uit wat je ziet en hoe ver weg dat is. Geschikt voor iedereen die het heelal eens op schaal wil ervaren. Ook leuk om samen met kinderen te kijken.",
 "duur": 91,
 "imdb": 8.4,
 "rt": null,
@@ -257,7 +327,12 @@
 "streaming": "Magellan TV",
 "onderwerpen": [
 "wetenschap"
-]
+],
+"kort": "Een virtuele reis van de aarde naar de rand van het heelal, langs planeten, sterren en zwarte gaten. Toegankelijke ruimtevaartdocu van National Geographic.",
+"kort_en": "A virtual journey from Earth to the edge of the universe, past planets, stars and black holes. An accessible space documentary from National Geographic.",
+"beschrijving_en": "In one continuous computer animation you travel from Earth past the Moon, the planets and the edge of our solar system to distant galaxies and the beginning of time. A narrator explains what you are seeing and how far away it is. Great for anyone who wants to experience the universe to scale. Also nice to watch with children.",
+"onderwerp_en": "The universe",
+"taal_en": "English; automatic subtitles in many languages"
 },
 {
 "id": "64jLxgCWukY",
@@ -266,7 +341,7 @@
 "lijst": "docu",
 "genre": "kunst/experimenteel",
 "onderwerp": "Stadsleven in de Sovjet-Unie",
-"beschrijving": "Dziga Vertovs stomme film over het dagelijks leven in Sovjetsteden en over de cinema zelf, vol vernieuwende montagetechnieken.",
+"beschrijving": "Zonder verhaal, acteurs of tussentitels toont Vertov het leven in Kyiv, Odesa en Moskou van ochtend tot avond. Hij laat ook de cameraman en de montage zien, zodat de film over zichzelf gaat. Met snelle montage, dubbele belichting en slow motion was hij zijn tijd ver vooruit. In de peiling van Sight and Sound werd hij gekozen tot beste documentaire aller tijden.",
 "duur": 67,
 "imdb": 8.3,
 "rt": 98,
@@ -274,7 +349,12 @@
 "streaming": "GuideDoc; Eye Film Player (gratis)",
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Dziga Vertovs stomme film uit 1929 over een dag in Sovjetsteden, en over het filmen zelf. Een van de invloedrijkste films ooit gemaakt.",
+"kort_en": "Dziga Vertov's 1929 silent film about a day in Soviet cities, and about filmmaking itself. One of the most influential films ever made.",
+"beschrijving_en": "Without plot, actors or intertitles, Vertov shows life in Kyiv, Odesa and Moscow from morning to night. He also shows the cameraman and the editing, so the film becomes about itself. With rapid cutting, double exposures and slow motion it was far ahead of its time. Sight and Sound critics voted it the greatest documentary of all time.",
+"onderwerp_en": "City life in the Soviet Union",
+"taal_en": "Silent film (no dialogue)"
 },
 {
 "id": "tciknLFw8GE",
@@ -283,7 +363,7 @@
 "lijst": "docu",
 "genre": "sport",
 "onderwerp": "Basketbal en de Amerikaanse droom",
-"beschrijving": "Vijf jaar lang volgt de film twee jongens uit Chicago die via basketbal aan armoede hopen te ontsnappen.",
+"beschrijving": "William Gates en Arthur Agee worden op hun veertiende gescout voor een elitaire school en dromen van de NBA. De makers volgden hen en hun families vijf jaar, door blessures, schoolgeld, tegenslagen en kleine overwinningen. Wat begon als sportfilm werd een breed portret van ras, klasse en onderwijs in Amerika. Lang, maar geen minuut te veel.",
 "duur": 174,
 "imdb": 8.3,
 "rt": 98,
@@ -291,7 +371,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Vijf jaar lang volgt de film twee tieners uit Chicago die hopen via basketbal aan de armoede te ontsnappen. Een klassieker over dromen en de werkelijkheid.",
+"kort_en": "Over five years the film follows two Chicago teenagers who hope to escape poverty through basketball. A classic about dreams and reality.",
+"beschrijving_en": "William Gates and Arthur Agee are scouted for an elite school at fourteen and dream of the NBA. The filmmakers followed them and their families for five years, through injuries, tuition fees, setbacks and small victories. What began as a sports film became a broad portrait of race, class and education in America. Long, but not a minute too long.",
+"onderwerp_en": "Basketball and the American dream",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "9Q-0NQjbtJo",
@@ -300,7 +385,7 @@
 "lijst": "docu",
 "genre": "geschiedenis",
 "onderwerp": "Aanslagen 11 september 2001",
-"beschrijving": "De 102 minuten van de aanslagen op 11 september, volledig verteld met amateurbeelden en archiefmateriaal.",
+"beschrijving": "De film beslaat de 102 minuten tussen de inslag van het eerste vliegtuig en de instorting van de noordtoren. Hij is volledig gemaakt van video's die New Yorkers en omroepen die ochtend opnamen, vanuit tientallen plekken in de stad. Er is geen verteller of interview; je hoort alleen wat er toen werd gezegd. Een indringend tijdsdocument.",
 "duur": 96,
 "imdb": 8.3,
 "rt": null,
@@ -308,7 +393,12 @@
 "streaming": "Videoland",
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "De aanslagen van 11 september in real time, alleen met beelden van amateurs en omroepen. Zonder commentaar en daardoor des te heftiger.",
+"kort_en": "The 9/11 attacks in real time, using only footage from amateurs and broadcasters. No narration, which makes it all the more intense.",
+"beschrijving_en": "The film covers the 102 minutes between the first plane hitting and the collapse of the North Tower. It is made entirely of videos shot that morning by New Yorkers and broadcasters from dozens of places in the city. There is no narrator or interview; you only hear what was said at the time. A gripping historical document.",
+"onderwerp_en": "The 9/11 attacks",
+"taal_en": "English"
 },
 {
 "id": "q0gRGoDchMU",
@@ -317,7 +407,7 @@
 "lijst": "docu",
 "genre": "sport/geschiedenis",
 "onderwerp": "Bokser Jack Johnson",
-"beschrijving": "Ken Burns over de eerste zwarte wereldkampioen zwaargewicht boksen en het racisme waarmee hij te maken kreeg.",
+"beschrijving": "Begin twintigste eeuw werd Jack Johnson wereldkampioen in een tijd van rassenscheiding en lynchpartijen. Hij leefde uitdagend, reed in snelle auto's en trouwde met witte vrouwen, wat hem tot doelwit maakte van justitie. Ken Burns vertelt zijn verhaal met foto's, filmbeelden en vertellers, in zijn bekende stijl. Een fascinerend portret van een man die weigerde zich klein te maken.",
 "duur": 209,
 "imdb": 8.3,
 "rt": null,
@@ -326,7 +416,12 @@
 "onderwerpen": [
 "sport",
 "geschiedenis"
-]
+],
+"kort": "Ken Burns over Jack Johnson, de eerste zwarte wereldkampioen zwaargewicht, die blank Amerika tartte. Een verhaal over boksen, racisme en vrijheid.",
+"kort_en": "Ken Burns on Jack Johnson, the first Black heavyweight champion of the world, who defied white America. A story about boxing, racism and freedom.",
+"beschrijving_en": "In the early twentieth century Jack Johnson became world champion in an era of segregation and lynching. He lived defiantly, drove fast cars and married white women, which made him a target of the law. Ken Burns tells his story with photos, film footage and narrators in his familiar style. A fascinating portrait of a man who refused to make himself small.",
+"onderwerp_en": "Boxer Jack Johnson",
+"taal_en": "English"
 },
 {
 "id": "ha4AFaikgdA",
@@ -335,7 +430,7 @@
 "lijst": "docu",
 "genre": "economie/politiek",
 "onderwerp": "Financiële crisis 2008",
-"beschrijving": "Charles Ferguson onderzoekt de oorzaken van de financiële crisis van 2008 en de rol van banken, toezichthouders en economen.",
+"beschrijving": "Charles Ferguson reconstrueert stap voor stap hoe de deregulering van de financiële sector leidde tot de crash van 2008. Hij interviewt bankiers, politici en professoren, en stelt vaak ongemakkelijke vragen over belangenverstrengeling. Matt Damon is de verteller. Ook zonder kennis van economie goed te volgen, en een film die boos maakt.",
 "duur": 109,
 "imdb": 8.2,
 "rt": 98,
@@ -343,7 +438,12 @@
 "streaming": "Alleen huur/koop: Apple TV (huur/koop), Rakuten TV (huur/koop)",
 "onderwerpen": [
 "politiek"
-]
+],
+"kort": "Hoe banken, toezichthouders en economen de financiële crisis van 2008 veroorzaakten. Oscarwinnaar die helder en scherp uitlegt wat er misging.",
+"kort_en": "How banks, regulators and economists caused the 2008 financial crisis. An Oscar winner that explains clearly and sharply what went wrong.",
+"beschrijving_en": "Charles Ferguson reconstructs step by step how the deregulation of the financial sector led to the 2008 crash. He interviews bankers, politicians and professors, often asking awkward questions about conflicts of interest. Matt Damon narrates. Easy to follow without any knowledge of economics, and a film that will make you angry.",
+"onderwerp_en": "The 2008 financial crisis",
+"taal_en": "English"
 },
 {
 "id": "PUSouBbcQTo",
@@ -352,7 +452,7 @@
 "lijst": "docu",
 "genre": "politiek/maatschappij",
 "onderwerp": "Westoever / Masafer Yatta",
-"beschrijving": "Palestijnse en Israëlische makers documenteren de verdrijving van Palestijnse dorpen op de bezette Westoever.",
+"beschrijving": "Basel Adra filmt al jaren hoe het Israëlische leger huizen in Masafer Yatta sloopt om er een oefenterrein te maken. De Israëlische journalist Yuval Abraham sluit zich bij hem aan, en tussen hen groeit een vriendschap met grote ongelijkheid. De film werd gemaakt door een Palestijns-Israëlisch collectief en won de Oscar voor beste documentaire. Ingetogen en tegelijk verpletterend.",
 "duur": 93,
 "imdb": 8.2,
 "rt": 100,
@@ -361,7 +461,12 @@
 "onderwerpen": [
 "politiek",
 "maatschappij"
-]
+],
+"kort": "Een Palestijnse activist en een Israëlische journalist documenteren samen de sloop van dorpen op de Westoever. Oscarwinnaar en een gedeelde aanklacht.",
+"kort_en": "A Palestinian activist and an Israeli journalist together document the demolition of villages in the West Bank. An Oscar winner and a joint indictment.",
+"beschrijving_en": "For years Basel Adra has filmed the Israeli army demolishing homes in Masafer Yatta to create a training zone. Israeli journalist Yuval Abraham joins him, and a friendship marked by deep inequality grows between them. Made by a Palestinian-Israeli collective, the film won the Oscar for best documentary. Understated and devastating at the same time.",
+"onderwerp_en": "West Bank / Masafer Yatta",
+"taal_en": "Arabic and Hebrew; automatic English subtitles"
 },
 {
 "id": "OrptHs4BFl8",
@@ -370,7 +475,7 @@
 "lijst": "docu",
 "genre": "kunst/experimenteel",
 "onderwerp": "Mens en techniek",
-"beschrijving": "Woordloze film van beelden en muziek van Philip Glass over de botsing tussen natuur en moderne, technologische samenleving.",
+"beschrijving": "Koyaanisqatsi is een woord van de Hopi en betekent ongeveer leven uit balans. Godfrey Reggio en cameraman Ron Fricke tonen eerst lege woestijnen en wolken, daarna drukke snelwegen, fabrieken en mensenmassa's in time-lapse. De muziek van Philip Glass draagt de hele film. Een ervaring meer dan een verhaal, en invloedrijk tot in videoclips en reclames.",
 "duur": 86,
 "imdb": 8.2,
 "rt": 91,
@@ -378,7 +483,12 @@
 "streaming": "Alleen huur/koop: Apple TV (huur/koop), Amazon Video (huur/koop)",
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Beelden van natuur, steden en techniek op hypnotiserende muziek van Philip Glass. Een woordloze film over een wereld uit balans.",
+"kort_en": "Images of nature, cities and technology set to Philip Glass's hypnotic score. A wordless film about a world out of balance.",
+"beschrijving_en": "Koyaanisqatsi is a Hopi word meaning roughly life out of balance. Godfrey Reggio and cinematographer Ron Fricke first show empty deserts and clouds, then busy highways, factories and crowds in time-lapse. Philip Glass's music carries the whole film. More an experience than a story, and influential right down to music videos and adverts.",
+"onderwerp_en": "Humans and technology",
+"taal_en": "No dialogue (music only)"
 },
 {
 "id": "3tILiqotj7Y",
@@ -387,7 +497,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/politiek",
 "onderwerp": "Massamoorden Indonesië 1965-66",
-"beschrijving": "Daders van de Indonesische massamoorden spelen hun eigen daden na in scènes uit hun favoriete filmgenres.",
+"beschrijving": "In 1965 en 1966 werden in Indonesië honderdduizenden vermeende communisten vermoord. Joshua Oppenheimer vroeg een aantal daders, die nog steeds als helden worden gezien, hun daden na te spelen als gangsterfilm, western of musical. Gaandeweg begint bij een van hen iets te knagen. Een film die je niet snel vergeet.",
 "duur": 160,
 "imdb": 8.2,
 "rt": 96,
@@ -396,7 +506,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "Indonesische moordenaars uit 1965 spelen trots hun eigen misdaden na in de stijl van hun favoriete films. Huiveringwekkend en uniek.",
+"kort_en": "Indonesian killers from 1965 proudly re-enact their own crimes in the style of their favourite films. Chilling and unique.",
+"beschrijving_en": "In 1965 and 1966 hundreds of thousands of alleged communists were murdered in Indonesia. Joshua Oppenheimer asked some of the killers, still celebrated as heroes, to re-enact their deeds as a gangster film, western or musical. Gradually something begins to gnaw at one of them. A film you will not easily forget.",
+"onderwerp_en": "Mass killings in Indonesia 1965-66",
+"taal_en": "Indonesian; Indonesian subtitles"
 },
 {
 "id": "krfcq5pF8u8",
@@ -405,7 +520,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Racisme en gevangenissen in de VS",
-"beschrijving": "Ava DuVernay laat zien hoe slavernij, racisme en het Amerikaanse gevangenissysteem met elkaar verbonden zijn.",
+"beschrijving": "De titel verwijst naar het dertiende amendement, dat slavernij verbiedt behalve als straf voor een misdaad. DuVernay volgt de lijn van die uitzondering via rassenscheiding en de war on drugs tot het huidige gevangenissysteem. Met archiefbeelden, statistieken en interviews met activisten en politici van links en rechts. Een stevige, goed onderbouwde aanklacht.",
 "duur": 100,
 "imdb": 8.2,
 "rt": 97,
@@ -413,7 +528,12 @@
 "streaming": "Netflix",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Ava DuVernay laat zien hoe de afschaffing van de slavernij overging in massale opsluiting van zwarte Amerikanen. Scherp, helder en urgent.",
+"kort_en": "Ava DuVernay shows how the abolition of slavery turned into the mass incarceration of Black Americans. Sharp, clear and urgent.",
+"beschrijving_en": "The title refers to the Thirteenth Amendment, which bans slavery except as punishment for a crime. DuVernay traces that loophole through segregation and the war on drugs to today's prison system. With archive footage, statistics and interviews with activists and politicians from left and right. A powerful, well-argued indictment.",
+"onderwerp_en": "Racism and prisons in the US",
+"taal_en": "English; subtitles in many languages"
 },
 {
 "id": "RcvH2hvvGh4",
@@ -422,7 +542,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/politiek",
 "onderwerp": "Massamoorden Indonesië 1965-66",
-"beschrijving": "Een oogarts wiens broer werd vermoord, confronteert de daders en zoekt antwoorden voor zijn familie.",
+"beschrijving": "Adi Rukun bekijkt beelden waarin moordenaars opscheppen over de dood van zijn broer. Hij zoekt hen op en stelt, terwijl hij hun ogen meet, de vragen die niemand durft te stellen. Joshua Oppenheimer filmt die gesprekken in een dorp waar daders en nabestaanden nog naast elkaar leven. Ingetogen, spannend en moedig.",
 "duur": 99,
 "imdb": 8.2,
 "rt": 97,
@@ -431,7 +551,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "Een oogarts wiens broer in 1965 werd vermoord, confronteert de daders onder het mom van oogmetingen. Het stille vervolg op The Act of Killing.",
+"kort_en": "An optometrist whose brother was murdered in 1965 confronts the killers while testing their eyesight. The quiet companion to The Act of Killing.",
+"beschrijving_en": "Adi Rukun watches footage of killers boasting about his brother's death. He visits them and, while testing their eyesight, asks the questions nobody dares to ask. Joshua Oppenheimer films these conversations in a village where perpetrators and victims' families still live side by side. Understated, tense and brave.",
+"onderwerp_en": "Mass killings in Indonesia 1965-66",
+"taal_en": "Indonesian; Indonesian subtitles"
 },
 {
 "id": "iZ2zXZ5qjbs",
@@ -440,7 +565,7 @@
 "lijst": "docu",
 "genre": "politiek/oorlog",
 "onderwerp": "Irakoorlog",
-"beschrijving": "Reconstructie van de Amerikaanse bezetting van Irak en de beslissingen die tot chaos leidden.",
+"beschrijving": "Charles Ferguson interviewt diplomaten, militairen en ambtenaren over de eerste maanden na de inval van 2003. Zij vertellen over het ontbinden van het Iraakse leger, de plunderingen en het ontbreken van een plan. De film richt zich niet op de vraag of de oorlog terecht was, maar op hoe hij werd uitgevoerd. Helder en verontrustend.",
 "duur": 102,
 "imdb": 8.2,
 "rt": 96,
@@ -449,7 +574,12 @@
 "onderwerpen": [
 "politiek",
 "geschiedenis"
-]
+],
+"kort": "Een nuchtere reconstructie van de beslissingen die de Amerikaanse bezetting van Irak in chaos stortten. Met insiders die zelf aan tafel zaten.",
+"kort_en": "A sober reconstruction of the decisions that plunged the US occupation of Iraq into chaos. With insiders who were in the room.",
+"beschrijving_en": "Charles Ferguson interviews diplomats, soldiers and officials about the first months after the 2003 invasion. They describe the disbanding of the Iraqi army, the looting and the lack of any plan. The film focuses not on whether the war was justified but on how it was carried out. Clear and disturbing.",
+"onderwerp_en": "The Iraq War",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "u1Tp-ryQPFI",
@@ -458,7 +588,7 @@
 "lijst": "docu",
 "genre": "politiek",
 "onderwerp": "Macht en politiek sinds 1975",
-"beschrijving": "Adam Curtis onderzoekt hoe politici, bankiers en technologiemagnaten een schijnwereld van eenvoudige verhalen creëerden.",
+"beschrijving": "In bijna drie uur verbindt Curtis gebeurtenissen die los van elkaar lijken: New York in de jaren zeventig, Syrië, Kadhafi, de opkomst van internet en Donald Trump. Hij laat zien hoe politici, bankiers en techbedrijven de complexe werkelijkheid inruilden voor eenvoudige verhalen. Zoals altijd met unieke BBC-archiefbeelden en muziek. Je hoeft het niet overal mee eens te zijn om ervan te genieten.",
 "duur": 167,
 "imdb": 8.2,
 "rt": null,
@@ -466,7 +596,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "politiek"
-]
+],
+"kort": "Adam Curtis betoogt dat machthebbers sinds de jaren zeventig een vereenvoudigde nepwereld hebben gebouwd die we allemaal accepteren. Hypnotiserend archiefessay.",
+"kort_en": "Adam Curtis argues that since the 1970s the powerful have built a simplified fake world that we all accept. A hypnotic archive essay.",
+"beschrijving_en": "Over nearly three hours Curtis connects events that seem unrelated: 1970s New York, Syria, Gaddafi, the rise of the internet and Donald Trump. He shows how politicians, bankers and tech companies swapped a complex reality for simple stories. As always, with unique BBC archive footage and music. You don't have to agree with all of it to enjoy it.",
+"onderwerp_en": "Power and politics since 1975",
+"taal_en": "English"
 },
 {
 "id": "uaotkHlHJwo",
@@ -475,7 +610,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/maatschappij",
 "onderwerp": "Rellen in Los Angeles 1992",
-"beschrijving": "Archiefbeelden van de rellen in Los Angeles na de vrijspraak van de agenten die Rodney King mishandelden.",
+"beschrijving": "Na de vrijspraak van de agenten die Rodney King mishandelden, brak in Los Angeles zes dagen lang geweld uit. De film begint jaren eerder met de rellen van Watts in 1965 en de dood van Latasha Harlins, om de woede te verklaren. Je ziet nieuwsbeelden, helikopteropnames en homevideo's, zonder interviews achteraf. Een indrukwekkend tijdsdocument.",
 "duur": 114,
 "imdb": 8.2,
 "rt": 96,
@@ -484,7 +619,12 @@
 "onderwerpen": [
 "geschiedenis",
 "maatschappij"
-]
+],
+"kort": "De rellen in Los Angeles in 1992, volledig verteld met archiefbeelden van tv en amateurs. Zonder commentaar, en daardoor beklemmend.",
+"kort_en": "The 1992 Los Angeles riots, told entirely through TV and amateur footage. No narration, which makes it all the more gripping.",
+"beschrijving_en": "After the acquittal of the officers who beat Rodney King, Los Angeles erupted in six days of violence. The film starts years earlier with the 1965 Watts riots and the death of Latasha Harlins to explain the anger. You see news footage, helicopter shots and home videos, with no interviews after the fact. An impressive historical document.",
+"onderwerp_en": "The 1992 Los Angeles riots",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "vB1DA5jZdIQ",
@@ -493,7 +633,7 @@
 "lijst": "docu",
 "genre": "filmgeschiedenis",
 "onderwerp": "Star Wars-trilogie",
-"beschrijving": "Uitgebreide making-of van de oorspronkelijke Star Wars-trilogie met George Lucas en de cast.",
+"beschrijving": "Empire of Dreams vertelt hoe George Lucas Star Wars bedacht, financierde en met veel tegenslag in Tunesië en Londen opnam. Daarna volgen The Empire Strikes Back en Return of the Jedi. Met interviews met onder anderen Mark Hamill, Harrison Ford en Carrie Fisher, en veel beelden van achter de schermen. Een must voor fans en leuk voor iedereen die van films houdt.",
 "duur": 150,
 "imdb": 8.2,
 "rt": null,
@@ -501,7 +641,12 @@
 "streaming": "Disney Plus",
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "De uitgebreide making-of van de eerste drie Star Wars-films, met George Lucas en de cast. Over een film die bijna mislukte en daarna alles veranderde.",
+"kort_en": "The extensive making-of of the first three Star Wars films, with George Lucas and the cast. About a film that nearly failed and then changed everything.",
+"beschrijving_en": "Empire of Dreams tells how George Lucas conceived, financed and, against many setbacks, shot Star Wars in Tunisia and London. Then come The Empire Strikes Back and Return of the Jedi. With interviews with Mark Hamill, Harrison Ford and Carrie Fisher, among others, and lots of behind-the-scenes footage. A must for fans and fun for anyone who loves films.",
+"onderwerp_en": "The Star Wars trilogy",
+"taal_en": "English"
 },
 {
 "id": "eaVjsuIWnuU",
@@ -510,7 +655,7 @@
 "lijst": "docu",
 "genre": "sport",
 "onderwerp": "Snowboarden / Kevin Pearce",
-"beschrijving": "De rivaliteit tussen snowboarders Kevin Pearce en Shaun White, en Pearces leven na een zwaar hersenletsel.",
+"beschrijving": "Lucy Walker gebruikt jaren aan eigen beelden van Pearce en zijn vrienden, van zijn opkomst tot zijn ongeluk vlak voor de Spelen van 2010. Na zijn zware hersenletsel wil hij terug op de plank, terwijl zijn familie, onder wie zijn broer met downsyndroom, hem probeert tegen te houden. De film stelt scherpe vragen over extreme sporten. Spectaculair en ontroerend.",
 "duur": 109,
 "imdb": 8.2,
 "rt": 96,
@@ -518,7 +663,12 @@
 "streaming": "Alleen huur/koop: Apple TV (huur/koop)",
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Snowboarder Kevin Pearce was de grote rivaal van Shaun White, tot een val zijn leven veranderde. Over sport, risico en een familie die hem opvangt.",
+"kort_en": "Snowboarder Kevin Pearce was Shaun White's great rival, until a crash changed his life. About sport, risk and a family that catches him.",
+"beschrijving_en": "Lucy Walker draws on years of footage of Pearce and his friends, from his rise to his crash just before the 2010 Olympics. After his severe brain injury he wants to get back on the board, while his family, including his brother with Down syndrome, tries to stop him. The film raises pointed questions about extreme sports. Spectacular and moving.",
+"onderwerp_en": "Snowboarding / Kevin Pearce",
+"taal_en": "English"
 },
 {
 "id": "Lu10UUtgxoM",

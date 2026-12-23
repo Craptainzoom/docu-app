@@ -79,7 +79,11 @@ for d in docs.values():
 shutil.copyfile(ROOT / 'docs/watchdoc.js', ROOT / 'app/src/main/assets/watchdoc.js')
 
 nieuwe_docs = list(docs.values())
-if nieuwe_docs == data['docs']:
+try:  # ook bijwerken als data.json al met de hand (bijv. door tools/teksten.py) is aangepast maar de app-kopie nog niet
+    ingebouwd = json.loads(INGEBOUWD.read_text().split('=', 1)[1].rstrip().rstrip(';'))['docs']
+except Exception:
+    ingebouwd = None
+if nieuwe_docs == data['docs'] and nieuwe_docs == ingebouwd:
     print('Geen wijzigingen.'); raise SystemExit(0)
 data['docs'] = nieuwe_docs
 data['versie'] = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M')
