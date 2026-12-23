@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-23 12:39",
+"versie": "2026-12-23 12:41",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -4735,7 +4735,7 @@
 "muziek"
 ],
 "muziekgenre": "punk",
-"kort": "De rise, fall en terugkeer van L7, de vrouwenband die in de jaren negentig grunge en punk een stuk wilder maakte. Vol eigen archiefbeelden.",
+"kort": "De opkomst, val en terugkeer van L7, de vrouwenband die in de jaren negentig grunge en punk een stuk wilder maakte. Vol eigen archiefbeelden.",
 "kort_en": "The rise, fall and return of L7, the women's band that made 1990s grunge and punk a whole lot wilder. Full of their own archive footage.",
 "beschrijving_en": "Sarah Price uses hundreds of hours of footage the band shot themselves. L7 were known for their stunts, such as a tampon thrown into the crowd at the Reading festival. They also founded Rock for Choice, for abortion rights. The film shows how the industry ignored them and how they eventually came back.",
 "onderwerp_en": "L7",
@@ -5231,7 +5231,7 @@
 "lijst": "muziek",
 "genre": "Jazz",
 "onderwerp": "Ron Carter",
-"beschrijving": "Peter Schnall volgt Carter, die op meer dan tweeduizend albums speelde. Hij vertelt over zijn jeugd, het racisme dat hem uit de klassieke muziek hield en zijn jaren in het kwintet van Miles Davis. Muzikanten als Herbie Hancock, Sonny Rollins en Q-Tip praten over zijn invloed. Bill Cosby is ook te zien. Met veel optredens.",
+"beschrijving": "Peter Schnall volgt Carter, die op meer dan tweeduizend albums speelde. Hij vertelt over zijn jeugd, het racisme dat hem uit de klassieke muziek hield en zijn jaren in het kwintet van Miles Davis. Muzikanten als Herbie Hancock, Sonny Rollins en Q-Tip praten over zijn invloed. Met veel optredens.",
 "duur": 112,
 "imdb": 7.9,
 "rt": null,
@@ -5243,7 +5243,7 @@
 "muziekgenre": "jazz",
 "kort": "Een portret van jazzbassist Ron Carter, de meest opgenomen bassist in de geschiedenis. Van Miles Davis tot A Tribe Called Quest.",
 "kort_en": "A portrait of jazz bassist Ron Carter, the most-recorded bassist in history. From Miles Davis to A Tribe Called Quest.",
-"beschrijving_en": "Peter Schnall follows Carter, who played on more than two thousand albums. He talks about his childhood, the racism that kept him out of classical music and his years in Miles Davis's quintet. Musicians such as Herbie Hancock, Sonny Rollins and Q-Tip talk about his influence. Bill Cosby also appears. With lots of performances.",
+"beschrijving_en": "Peter Schnall follows Carter, who played on more than two thousand albums. He talks about his childhood, the racism that kept him out of classical music and his years in Miles Davis's quintet. Musicians such as Herbie Hancock, Sonny Rollins and Q-Tip talk about his influence. With lots of performances.",
 "onderwerp_en": "Bassist Ron Carter",
 "taal_en": "English (multiple audio tracks)"
 },
@@ -5461,7 +5461,7 @@
 "lijst": "muziek",
 "genre": "Hiphop",
 "onderwerp": "Nas",
-"beschrijving": "Over het ontstaan en de invloed van het debuutalbum Illmatic van Nas.",
+"beschrijving": "Regisseur One9 en schrijver Erik Parker spreken met Nas, zijn vader, de jazzmuzikant Olu Dara, en zijn broer Jabari. Ze vertellen over het leven in de grootste sociale woningbouw van Amerika, vol armoede en geweld. Producers als DJ Premier, Pete Rock en Q-Tip vertellen hoe de nummers ontstonden. De film eindigt twintig jaar later, terug in de wijk.",
 "duur": 75,
 "imdb": 7.0,
 "rt": 98,
@@ -5470,7 +5470,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "hiphop"
+"muziekgenre": "hiphop",
+"kort": "Hoe de jonge Nas in Queensbridge het album Illmatic maakte, een van de beste hiphopalbums ooit. Over talent en de wijk die hem vormde.",
+"kort_en": "How the young Nas made Illmatic in Queensbridge, one of the greatest hip-hop albums ever. About talent and the neighbourhood that shaped him.",
+"beschrijving_en": "Director One9 and writer Erik Parker talk to Nas, his father, jazz musician Olu Dara, and his brother Jabari. They describe life in America's largest public housing project, full of poverty and violence. Producers such as DJ Premier, Pete Rock and Q-Tip explain how the tracks were made. The film ends twenty years later, back in the neighbourhood.",
+"onderwerp_en": "Nas and Illmatic",
+"taal_en": "English; Spanish subtitles"
 },
 {
 "id": "JMNrPjqP6-w",
@@ -5479,7 +5484,7 @@
 "lijst": "muziek",
 "genre": "Folkrock",
 "onderwerp": "Laurel Canyon",
-"beschrijving": "Jakob Dylan onderzoekt de muziekscene van Laurel Canyon in de jaren zestig.",
+"beschrijving": "Andrew Slater laat Dylan in gesprek gaan met Brian Wilson, Roger McGuinn, David Crosby, Stephen Stills en Michelle Phillips. Ze vertellen hoe folk en rock elkaar daar vonden. Tussendoor speelt Dylan de nummers opnieuw met jongere muzikanten als Beck, Fiona Apple en Cat Power. Het is een van de laatste filmoptredens van Tom Petty.",
 "duur": 86,
 "imdb": 7.0,
 "rt": 89,
@@ -5488,7 +5493,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "folk"
+"muziekgenre": "folk",
+"kort": "Jakob Dylan onderzoekt de muziekscene van Laurel Canyon in Los Angeles halverwege de jaren zestig, met The Byrds, The Beach Boys en The Mamas & the Papas.",
+"kort_en": "Jakob Dylan explores the mid-1960s Laurel Canyon music scene in Los Angeles, with The Byrds, The Beach Boys and The Mamas & the Papas.",
+"beschrijving_en": "Andrew Slater has Dylan talk with Brian Wilson, Roger McGuinn, David Crosby, Stephen Stills and Michelle Phillips. They explain how folk and rock came together there. In between, Dylan replays the songs with younger musicians such as Beck, Fiona Apple and Cat Power. It is one of Tom Petty's last film appearances.",
+"onderwerp_en": "The Laurel Canyon scene",
+"taal_en": "English"
 },
 {
 "id": "eOgNLwRo3vM",
@@ -5497,7 +5507,7 @@
 "lijst": "muziek",
 "genre": "Punk/rock",
 "onderwerp": "Patti Smith",
-"beschrijving": "Persoonlijk portret van Patti Smith, over haar leven, werk en familie.",
+"beschrijving": "Smith vertelt over haar jeugd, haar vriendschap met Robert Mapplethorpe, haar doorbraak met Horses en haar jaren als moeder in Detroit. Na de dood van haar man Fred Smith keerde ze terug naar het podium. Je ziet haar thuis, op tournee, bij haar ouders en met vrienden als Michael Stipe. Een film vol gedichten en herinneringen.",
 "duur": 109,
 "imdb": 7.0,
 "rt": 68,
@@ -5506,7 +5516,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Fotograaf Steven Sebring volgde Patti Smith elf jaar lang. Een poëtisch en persoonlijk portret van de punkdichteres.",
+"kort_en": "Photographer Steven Sebring followed Patti Smith for eleven years. A poetic and personal portrait of the punk poet.",
+"beschrijving_en": "Smith talks about her childhood, her friendship with Robert Mapplethorpe, her breakthrough with Horses and her years as a mother in Detroit. After the death of her husband Fred Smith she returned to the stage. You see her at home, on tour, with her parents and with friends such as Michael Stipe. A film full of poems and memories.",
+"onderwerp_en": "Patti Smith",
+"taal_en": "English"
 },
 {
 "id": "_EDp2oHQaRI",
@@ -5515,7 +5530,7 @@
 "lijst": "muziek",
 "genre": "Rock/radio",
 "onderwerp": "Rodney Bingenheimer",
-"beschrijving": "Over dj Rodney Bingenheimer, die op de Sunset Strip veel bands aan hun doorbraak hielp.",
+"beschrijving": "George Hickenlooper volgt de man die in de jaren zeventig een beroemde club op de Sunset Strip had en daarna jarenlang op radiozender KROQ nieuwe bands draaide. Hij was de eerste in Amerika die de Ramones, Blondie en Nirvana liet horen. David Bowie, Courtney Love en Cher vertellen over hem. Achter de roem schuilt een verlegen man.",
 "duur": 94,
 "imdb": 7.0,
 "rt": 87,
@@ -5524,7 +5539,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Radio-dj Rodney Bingenheimer hielp tientallen bands aan hun doorbraak, maar zelf bleef hij een eenzame figuur. Een grappig en droevig portret.",
+"kort_en": "Radio DJ Rodney Bingenheimer helped dozens of bands break through, yet remained a lonely figure himself. A funny and sad portrait.",
+"beschrijving_en": "George Hickenlooper follows the man who ran a famous club on the Sunset Strip in the 1970s and then spent years playing new bands on radio station KROQ. He was the first in America to play the Ramones, Blondie and Nirvana. David Bowie, Courtney Love and Cher talk about him. Behind the fame hides a shy man.",
+"onderwerp_en": "DJ Rodney Bingenheimer",
+"taal_en": "English"
 },
 {
 "id": "bpGBXELNCRE",
@@ -5533,7 +5553,7 @@
 "lijst": "muziek",
 "genre": "Disco",
 "onderwerp": "Studio 54",
-"beschrijving": "Over de legendarische nachtclub Studio 54 in New York en de makers Ian Schrager en Steve Rubell.",
+"beschrijving": "Matt Tyrnauer laat medeoprichter Ian Schrager voor het eerst uitgebreid vertellen. Hij en Steve Rubell maakten van een oud theater de club waar Andy Warhol, Liza Minnelli en Bianca Jagger kwamen. Maar ze verborgen ook geld voor de fiscus en belandden in de gevangenis. Een levendige film over feest, macht en val.",
 "duur": 99,
 "imdb": 7.0,
 "rt": 90,
@@ -5542,7 +5562,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "dance"
+"muziekgenre": "dance",
+"kort": "Het verhaal van Studio 54, de beroemdste nachtclub van New York eind jaren zeventig. Van glitter en sterren tot een inval van de belastingdienst.",
+"kort_en": "The story of Studio 54, New York's most famous nightclub of the late 1970s. From glitter and stars to a tax raid.",
+"beschrijving_en": "Matt Tyrnauer gets co-founder Ian Schrager to tell the story at length for the first time. He and Steve Rubell turned an old theatre into the club frequented by Andy Warhol, Liza Minnelli and Bianca Jagger. But they also hid money from the taxman and ended up in prison. A lively film about partying, power and downfall.",
+"onderwerp_en": "Studio 54",
+"taal_en": "English"
 },
 {
 "id": "TWPFrWojYQ4",
@@ -5551,7 +5576,7 @@
 "lijst": "muziek",
 "genre": "Techno",
 "onderwerp": "Techno in Duitsland",
-"beschrijving": "Over het ontstaan van de techno- en clubcultuur in Berlijn, Frankfurt en andere Duitse steden begin jaren negentig.",
+"beschrijving": "Maren Sextro en Holger Wick spreken met dj's, clubeigenaren en feestgangers uit de begintijd. Ze vertellen over feesten in leegstaande gebouwen in Oost-Berlijn, clubs als Tresor en de eerste Love Parades. Ook de rol van de muziek uit Detroit komt aan bod. Met veel beelden uit die tijd.",
 "duur": 102,
 "imdb": 7.0,
 "rt": null,
@@ -5560,7 +5585,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "dance"
+"muziekgenre": "dance",
+"kort": "Hoe na de val van de Muur in Berlijn, Frankfurt en andere Duitse steden een technoscene ontstond. Verteld door de mensen die erbij waren.",
+"kort_en": "How a techno scene emerged in Berlin, Frankfurt and other German cities after the fall of the Wall. Told by the people who were there.",
+"beschrijving_en": "Maren Sextro and Holger Wick talk to DJs, club owners and partygoers from the early days. They describe parties in empty buildings in East Berlin, clubs such as Tresor and the first Love Parades. The role of music from Detroit is also covered. With lots of footage from the time.",
+"onderwerp_en": "Techno in Germany",
+"taal_en": "German and English"
 },
 {
 "id": "YL18g4yHVYY",
@@ -5569,7 +5599,7 @@
 "lijst": "muziek",
 "genre": "Hiphop",
 "onderwerp": "Hiphop",
-"beschrijving": "Over de hiphopcultuur midden jaren negentig, met interviews met grote namen uit de scene.",
+"beschrijving": "Brian Robbins filmde concerten en sprak met rappers als The Notorious B.I.G., Dr. Dre, Snoop Dogg, Wu-Tang Clan en Run-DMC. Ze praten over het leven op straat, de muziekindustrie en de spanningen in de scene. Russell Simmons was producent. Een tijdsdocument van een gouden periode in de hiphop.",
 "duur": 93,
 "imdb": 6.8,
 "rt": null,
@@ -5578,7 +5608,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "hiphop"
+"muziekgenre": "hiphop",
+"kort": "Een momentopname van de hiphop halverwege de jaren negentig, met optredens en interviews met de grootste namen. Van Biggie tot Snoop Dogg.",
+"kort_en": "A snapshot of mid-1990s hip-hop, with performances and interviews featuring the biggest names. From Biggie to Snoop Dogg.",
+"beschrijving_en": "Brian Robbins filmed concerts and talked to rappers such as The Notorious B.I.G., Dr. Dre, Snoop Dogg, Wu-Tang Clan and Run-DMC. They talk about street life, the music industry and tensions in the scene. Russell Simmons produced. A snapshot of a golden era in hip-hop.",
+"onderwerp_en": "Hip-hop in the mid-1990s",
+"taal_en": "English"
 },
 {
 "id": "0Jtojm3jwMs",
@@ -5587,7 +5622,7 @@
 "lijst": "muziek",
 "genre": "Rock/punk",
 "onderwerp": "Danny Fields",
-"beschrijving": "Portret van Danny Fields, manager en ontdekker van onder meer The Stooges, Ramones en MC5.",
+"beschrijving": "Brendan Toller laat Fields vertellen over zijn tijd in de Factory van Andy Warhol, zijn werk bij platenmaatschappij Elektra en zijn rol bij het beroemde citaat van John Lennon over Jezus. Hij vertelt met humor en droogheid. Iggy Pop, Alice Cooper en anderen vullen aan. Met animaties van zijn verhalen.",
 "duur": 103,
 "imdb": 6.7,
 "rt": 74,
@@ -5596,7 +5631,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Danny Fields ontdekte en managede The Stooges, MC5 en de Ramones. Een portret van een man die overal bij was, maar zelf nooit op het podium stond.",
+"kort_en": "Danny Fields discovered and managed The Stooges, MC5 and the Ramones. A portrait of a man who was everywhere but never on stage.",
+"beschrijving_en": "Brendan Toller lets Fields talk about his time at Andy Warhol's Factory, his job at Elektra Records and his role in John Lennon's famous remark about Jesus. He tells it with dry humour. Iggy Pop, Alice Cooper and others add their stories. With animations of his anecdotes.",
+"onderwerp_en": "Music manager Danny Fields",
+"taal_en": "English"
 },
 {
 "id": "xtP_gMDq91Y",
@@ -5605,7 +5645,7 @@
 "lijst": "muziek",
 "genre": "Alternatieve rock",
 "onderwerp": "The Replacements",
-"beschrijving": "Over The Replacements, verteld door fans, journalisten en muzikanten, zonder de band zelf in beeld.",
+"beschrijving": "Gorman Bechard kreeg geen rechten op de muziek en geen medewerking van de band. Hij maakte er een kracht van: meer dan honderdveertig mensen vertellen wat de band uit Minneapolis voor hen betekende. Je hoort over chaotische concerten, dronken optredens en prachtige liedjes van Paul Westerberg. Ook leden van Hüsker Dü en Goo Goo Dolls komen aan het woord.",
 "duur": 123,
 "imdb": 6.8,
 "rt": null,
@@ -5614,7 +5654,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Het verhaal van The Replacements, verteld door fans, journalisten en muzikanten, zonder de band zelf of hun muziek. Een eigenzinnig eerbetoon.",
+"kort_en": "The story of The Replacements, told by fans, journalists and musicians, without the band themselves or their music. An unusual tribute.",
+"beschrijving_en": "Gorman Bechard got no rights to the music and no cooperation from the band. He turned that into a strength: more than 140 people talk about what the Minneapolis band meant to them. You hear about chaotic concerts, drunken shows and Paul Westerberg's beautiful songs. Members of Hüsker Dü and the Goo Goo Dolls also speak.",
+"onderwerp_en": "The Replacements",
+"taal_en": "English"
 },
 {
 "id": "aBJvSJVkHvY",
@@ -5623,7 +5668,7 @@
 "lijst": "muziek",
 "genre": "Hiphop",
 "onderwerp": "Biggie Smalls / Tupac",
-"beschrijving": "Nick Broomfield onderzoekt de moorden op Tupac Shakur en Notorious B.I.G.",
+"beschrijving": "Broomfield spreekt met familie, vrienden en een oud-rechercheur van de politie van Los Angeles, die stelt dat corrupte agenten betrokken waren. Hij zoekt ook platenbaas Suge Knight op in de gevangenis. De film is net zo vaak over Broomfield zelf als over de zaak. Zijn theorieën zijn niet bewezen, maar wel spannend.",
 "duur": 108,
 "imdb": 6.7,
 "rt": 80,
@@ -5632,7 +5677,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "hiphop"
+"muziekgenre": "hiphop",
+"kort": "Nick Broomfield onderzoekt de moorden op Tupac Shakur en The Notorious B.I.G. en stuit op een spoor naar de politie. Met zijn bekende brutale stijl.",
+"kort_en": "Nick Broomfield investigates the murders of Tupac Shakur and The Notorious B.I.G. and finds a trail leading to the police. In his familiar brash style.",
+"beschrijving_en": "Broomfield talks to family, friends and a former LAPD detective who claims corrupt officers were involved. He also visits record boss Suge Knight in prison. The film is as much about Broomfield himself as about the case. His theories are unproven, but gripping.",
+"onderwerp_en": "The murders of Tupac and Biggie",
+"taal_en": "English"
 },
 {
 "id": "eURsF_3Rmis",
@@ -5641,7 +5691,7 @@
 "lijst": "docu",
 "genre": "natuur/maatschappij",
 "onderwerp": "Dolfijnenjacht in Taiji, Japan",
-"beschrijving": "Activisten rond voormalig dolfijntrainer Ric O'Barry filmen met verborgen camera's de jaarlijkse dolfijnenslachting in een afgesloten baai in Japan.",
+"beschrijving": "Voormalig dolfijntrainer Ric O'Barry, die in de jaren zestig werkte voor de tv-serie Flipper, voelt zich schuldig over de dolfijnenshows. Met Louie Psihoyos en een team van duikers en technici smokkelt hij camera's in nepstenen naar de afgesloten baai bij Taiji. De beelden zijn schokkend. De film zette de jacht wereldwijd op de agenda.",
 "duur": 82,
 "imdb": null,
 "rt": null,
@@ -5651,7 +5701,12 @@
 "onderwerpen": [
 "natuur",
 "maatschappij"
-]
+],
+"kort": "Activisten filmen met verborgen camera's de jaarlijkse dolfijnenjacht in een Japanse baai. Een Oscarwinnaar die werkt als een spionagethriller.",
+"kort_en": "Activists use hidden cameras to film the annual dolphin hunt in a Japanese cove. An Oscar winner that plays like a spy thriller.",
+"beschrijving_en": "Former dolphin trainer Ric O'Barry, who worked on the 1960s TV series Flipper, feels guilty about dolphin shows. With Louie Psihoyos and a team of divers and technicians he smuggles cameras disguised as rocks into the closed-off cove near Taiji. The footage is shocking. The film put the hunt on the world's agenda.",
+"onderwerp_en": "Dolphin hunting in Taiji",
+"taal_en": "English"
 },
 {
 "id": "m0m573MxXXw",
@@ -5660,7 +5715,7 @@
 "lijst": "docu",
 "genre": "Nederlands/oorlog/geschiedenis",
 "onderwerp": "Vietnamoorlog",
-"beschrijving": "Coco Schrijber spreekt met oorlogsverslaggever Michael Herr en Vietnamveteranen over de aantrekkingskracht van geweld en wat de oorlog met hen deed.",
+"beschrijving": "Herr schreef het beroemde boek Dispatches en werkte mee aan Apocalypse Now en Full Metal Jacket. Samen met oud-soldaten praat hij openhartig over de opwinding van het doden en wat dat met hen deed. Schrijber combineert de gesprekken met beelden uit het hedendaagse Vietnam, waar toeristen nu met wapens schieten. Een Nederlandse documentaire, gesproken in het Engels.",
 "duur": 73,
 "imdb": null,
 "rt": null,
@@ -5669,7 +5724,12 @@
 "playlist": null,
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "Coco Schrijber vraagt oorlogsverslaggever Michael Herr en Vietnamveteranen naar de aantrekkingskracht van geweld. Een ongemakkelijke en sterke film.",
+"kort_en": "Coco Schrijber asks war correspondent Michael Herr and Vietnam veterans about the allure of violence. An uncomfortable and powerful film.",
+"beschrijving_en": "Herr wrote the famous book Dispatches and worked on Apocalypse Now and Full Metal Jacket. Together with former soldiers he talks openly about the thrill of killing and what it did to them. Schrijber combines the conversations with images of present-day Vietnam, where tourists now fire guns. A Dutch documentary, spoken in English.",
+"onderwerp_en": "The Vietnam War",
+"taal_en": "English"
 },
 {
 "id": "12C14gx4PMs",
@@ -5678,7 +5738,7 @@
 "lijst": "docu",
 "genre": "Nederlands/geschiedenis",
 "onderwerp": "Scheveningse haringvissers",
-"beschrijving": "Korte, beeldende film van Herman van der Horst over het werk van Scheveningse vissers op de Doggersbank, gemaakt in het kader van het Marshallplan.",
+"beschrijving": "Van der Horst maakte de film in opdracht van het Marshallplan, maar maakte er een kunstwerk van. Je ziet de vissers werken in storm en golven, de netten binnenhalen en de vangst verwerken. Montage en muziek geven de beelden ritme. De film won een prijs in Cannes en is een hoogtepunt van de Hollandse documentaireschool.",
 "duur": 19,
 "imdb": null,
 "rt": null,
@@ -5687,7 +5747,12 @@
 "playlist": null,
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "Herman van der Horst filmt Scheveningse haringvissers op de Doggersbank, zonder één woord tekst. Een korte, beeldende klassieker van de Nederlandse documentaire.",
+"kort_en": "Herman van der Horst films Scheveningen herring fishermen on the Dogger Bank, without a single word. A short, visual classic of Dutch documentary.",
+"beschrijving_en": "Van der Horst made the film for the Marshall Plan but turned it into a work of art. You see the fishermen working in storms and waves, hauling in the nets and processing the catch. Editing and music give the images rhythm. The film won a prize at Cannes and is a highlight of the Dutch documentary school.",
+"onderwerp_en": "Scheveningen herring fishermen",
+"taal_en": "No dialogue"
 },
 {
 "id": "MPJcnW2LlN8",
@@ -5696,7 +5761,7 @@
 "lijst": "docu",
 "genre": "Nederlands/maatschappij",
 "onderwerp": "Schoonheidsideaal en cosmetische ingrepen",
-"beschrijving": "Sunny Bergman onderzoekt waarom vrouwen zich onder druk gezet voelen om jong en perfect te blijven, en wie daar aan verdient.",
+"beschrijving": "Bergman kijkt naar reclame, gefotoshopte foto's en cosmetische ingrepen. Ze spreekt met chirurgen, modellen en gewone vrouwen, en laat zien hoe het schoonheidsideaal wordt gemaakt. Met humor en zelfspot neemt ze ook haar eigen onzekerheid onder de loep. Een film die veel discussie opleverde in Nederland.",
 "duur": 60,
 "imdb": null,
 "rt": null,
@@ -5705,7 +5770,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Sunny Bergman onderzoekt waarom vrouwen zich onder druk voelen om jong en perfect te blijven. En wie daar geld aan verdient.",
+"kort_en": "Sunny Bergman investigates why women feel pressured to stay young and perfect. And who profits from it.",
+"beschrijving_en": "Bergman looks at advertising, photoshopped images and cosmetic surgery. She talks to surgeons, models and ordinary women and shows how the beauty ideal is manufactured. With humour and self-mockery she also examines her own insecurity. A film that sparked a lot of debate in the Netherlands.",
+"onderwerp_en": "Beauty ideals and cosmetic surgery",
+"taal_en": "Dutch"
 },
 {
 "id": "0EOg7a_k10g",
@@ -5714,7 +5784,7 @@
 "lijst": "docu",
 "genre": "Nederlands/maatschappij",
 "onderwerp": "Blinde kinderen",
-"beschrijving": "Johan van der Keuken filmt kinderen in een instituut voor blinden en probeert te tonen hoe zij de wereld ervaren.",
+"beschrijving": "Van der Keuken kijkt geduldig naar de kinderen terwijl ze spelen, leren en de wereld aftasten met hun handen en oren. Hij zoekt naar een filmtaal voor iets wat je niet kunt zien. Het werd een van zijn eerste belangrijke films. Later maakte hij een vervolg, Herman Slobbe, over een van de jongens.",
 "duur": 25,
 "imdb": null,
 "rt": null,
@@ -5723,7 +5793,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Johan van der Keuken filmt kinderen in een instituut voor blinden en probeert te laten zien hoe zij de wereld ervaren. Kort en indringend.",
+"kort_en": "Johan van der Keuken films children at an institute for the blind and tries to show how they experience the world. Short and penetrating.",
+"beschrijving_en": "Van der Keuken patiently watches the children as they play, learn and explore the world with their hands and ears. He searches for a film language for something you cannot see. It became one of his first important films. He later made a sequel, Herman Slobbe, about one of the boys.",
+"onderwerp_en": "Blind children",
+"taal_en": "Dutch"
 },
 {
 "id": "Sm88-N6Rnts",
@@ -5732,7 +5807,7 @@
 "lijst": "docu",
 "genre": "Nederlands/kunst/biografie",
 "onderwerp": "Russische dichter Boris Ryzhy",
-"beschrijving": "Aliona van der Horst zoekt in Jekaterinenburg uit waarom de veelbelovende Russische dichter Boris Ryzhy op zijn 26e een einde aan zijn leven maakte.",
+"beschrijving": "Ryzhy groeide op in een ruwe arbeiderswijk in de Oeral, in de chaotische jaren na de val van de Sovjet-Unie. Van der Horst spreekt met zijn vrouw, ouders en vrienden en laat zijn gedichten voorlezen. Zo ontstaat een beeld van de dichter en van een generatie die zijn houvast verloor. Een Nederlandse film in het Russisch.",
 "duur": 60,
 "imdb": null,
 "rt": null,
@@ -5742,7 +5817,12 @@
 "onderwerpen": [
 "kunst",
 "mensen"
-]
+],
+"kort": "Aliona van der Horst zoekt in Jekaterinenburg uit waarom de veelbelovende dichter Boris Ryzhy op zijn 26e een einde aan zijn leven maakte. Poëtisch en melancholiek.",
+"kort_en": "Aliona van der Horst goes to Yekaterinburg to find out why promising poet Boris Ryzhy took his own life at 26. Poetic and melancholy.",
+"beschrijving_en": "Ryzhy grew up in a rough working-class district in the Urals in the chaotic years after the fall of the Soviet Union. Van der Horst talks to his wife, parents and friends and has his poems read aloud. A picture emerges of the poet and of a generation that lost its footing. A Dutch film in Russian.",
+"onderwerp_en": "Russian poet Boris Ryzhy",
+"taal_en": "Russian; English subtitles"
 },
 {
 "id": "BJYtuLbUv8w",
@@ -5751,7 +5831,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Dierenrechten en bio-industrie",
-"beschrijving": "Met verborgen camera's laat de film zien hoe dieren worden gebruikt voor voedsel, kleding, vermaak en onderzoek. Verteld door Joaquin Phoenix.",
+"beschrijving": "Shaun Monson verzamelde beelden uit slachthuizen, bontfarms, dierenwinkels en laboratoria. Joaquin Phoenix vertelt, met muziek van Moby. De film vergelijkt de behandeling van dieren met racisme en seksisme, en pleit voor een veganistisch leven. Vanwege de schokkende beelden niet geschikt voor iedereen.",
 "duur": 96,
 "imdb": null,
 "rt": null,
@@ -5760,7 +5840,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Met verborgen camera's laat de film zien hoe dieren worden gebruikt voor voedsel, kleding, vermaak en wetenschap. Zeer heftig om te zien.",
+"kort_en": "Using hidden cameras, the film shows how animals are used for food, clothing, entertainment and science. Very hard to watch.",
+"beschrijving_en": "Shaun Monson gathered footage from slaughterhouses, fur farms, pet shops and laboratories. Joaquin Phoenix narrates, with music by Moby. The film compares the treatment of animals to racism and sexism and argues for a vegan life. Because of the shocking images, not suitable for everyone.",
+"onderwerp_en": "Animal use by humans",
+"taal_en": "English"
 },
 {
 "id": "dS2ab9VISSI",
@@ -5769,7 +5854,7 @@
 "lijst": "docu",
 "genre": "natuur",
 "onderwerp": "Antarctica",
-"beschrijving": "Werner Herzog reist naar het McMurdo-station op Antarctica en ontmoet de eigenzinnige mensen die daar leven en werken.",
+"beschrijving": "Herzog verblijft op het Amerikaanse McMurdo-station en praat met wetenschappers, technici en avonturiers. Hij filmt duikers onder het ijs, een vulkaan en een pinguïn die de verkeerde kant op loopt, het binnenland in. Zoals altijd stelt hij grote vragen over de natuur en de mens. Genomineerd voor een Oscar. Deze upload is mogelijk Duits nagesynchroniseerd.",
 "duur": 111,
 "imdb": null,
 "rt": null,
@@ -5778,7 +5863,12 @@
 "playlist": null,
 "onderwerpen": [
 "natuur"
-]
+],
+"kort": "Werner Herzog reist naar Antarctica en ontmoet de eigenzinnige mensen die daar wonen en werken. Over ijs, pinguïns en dromers.",
+"kort_en": "Werner Herzog travels to Antarctica and meets the eccentric people who live and work there. About ice, penguins and dreamers.",
+"beschrijving_en": "Herzog stays at the American McMurdo Station and talks to scientists, technicians and adventurers. He films divers under the ice, a volcano and a penguin heading the wrong way, inland. As always he asks big questions about nature and humanity. Nominated for an Oscar. This upload may be dubbed into German.",
+"onderwerp_en": "Life in Antarctica",
+"taal_en": "English (upload may be dubbed into German)"
 },
 {
 "id": "1Y1MjBpjURE",
@@ -5787,7 +5877,7 @@
 "lijst": "muziek",
 "genre": "Filmmuziek",
 "onderwerp": "Componist Ennio Morricone",
-"beschrijving": "Giuseppe Tornatore portretteert Ennio Morricone, met de componist zelf en onder anderen Clint Eastwood, Quentin Tarantino en Bruce Springsteen.",
+"beschrijving": "Morricone vertelt over zijn jeugd als trompettist, zijn experimentele werk en de muziek voor Sergio Leone, met The Good, the Bad and the Ugly en Once Upon a Time in the West. Lang voelde hij zich niet serieus genomen door klassieke componisten. Clint Eastwood, Quentin Tarantino en Bruce Springsteen vertellen over zijn invloed. Lang, maar vol prachtige muziek.",
 "duur": 156,
 "imdb": null,
 "rt": null,
@@ -5797,7 +5887,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "wereld"
+"muziekgenre": "wereld",
+"kort": "Giuseppe Tornatore maakt een groot portret van componist Ennio Morricone, met de maestro zelf. Van spaghettiwesterns tot Cinema Paradiso.",
+"kort_en": "Giuseppe Tornatore makes a grand portrait of composer Ennio Morricone, with the maestro himself. From spaghetti westerns to Cinema Paradiso.",
+"beschrijving_en": "Morricone talks about his youth as a trumpeter, his experimental work and his music for Sergio Leone, including The Good, the Bad and the Ugly and Once Upon a Time in the West. For a long time he felt classical composers didn't take him seriously. Clint Eastwood, Quentin Tarantino and Bruce Springsteen talk about his influence. Long, but full of wonderful music.",
+"onderwerp_en": "Composer Ennio Morricone",
+"taal_en": "Italian"
 },
 {
 "id": "G3rH8TyOjTU",
@@ -5806,7 +5901,7 @@
 "lijst": "docu",
 "genre": "oorlog/politiek",
 "onderwerp": "Vietnamoorlog",
-"beschrijving": "Oscarwinnende film over de Vietnamoorlog, met interviews met beleidsmakers, soldaten en Vietnamese burgers.",
+"beschrijving": "Peter Davis zet de woorden van Amerikaanse politici en generaals naast de ervaringen van soldaten en Vietnamese slachtoffers. Beroemd is de uitspraak van generaal Westmoreland dat het leven in het Oosten minder waard zou zijn, gemonteerd naast een rouwende Vietnamese familie. De film werd in 1974 uitgebracht, toen de oorlog nog niet voorbij was. Krachtig en schokkend.",
 "duur": 112,
 "imdb": null,
 "rt": null,
@@ -5816,7 +5911,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "Een Oscarwinnaar over de Vietnamoorlog, met beleidsmakers, soldaten en Vietnamese burgers. Een van de belangrijkste films over die oorlog.",
+"kort_en": "An Oscar winner about the Vietnam War, with policymakers, soldiers and Vietnamese civilians. One of the most important films about that war.",
+"beschrijving_en": "Peter Davis sets the words of American politicians and generals against the experiences of soldiers and Vietnamese victims. General Westmoreland's remark that life is cheaper in the Orient, edited next to a grieving Vietnamese family, is famous. The film came out in 1974, when the war was not yet over. Powerful and shocking.",
+"onderwerp_en": "The Vietnam War",
+"taal_en": "English"
 },
 {
 "id": "MgP4mh4vt34",
@@ -5825,7 +5925,7 @@
 "lijst": "muziek",
 "genre": "Postrock",
 "onderwerp": "Sigur Rós",
-"beschrijving": "Sigur Rós speelt in 2006 een reeks gratis, onaangekondigde concerten op afgelegen plekken in IJsland.",
+"beschrijving": "Na een wereldtournee keerde de band terug naar huis en speelde in dorpshuizen, een verlaten fabriek, een grot en buiten in de natuur. Dean DeBlois filmde de optredens en de mensen die kwamen kijken. Een van de concerten was een protest tegen een stuwdam. Meer een sfeerbeeld dan een verhaal, maar wel prachtig.",
 "duur": 97,
 "imdb": null,
 "rt": null,
@@ -5835,7 +5935,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Sigur Rós speelt in 2006 gratis, onaangekondigde concerten op afgelegen plekken in IJsland. Een betoverende film vol landschappen en muziek.",
+"kort_en": "Sigur Rós play free, unannounced concerts in remote corners of Iceland in 2006. An enchanting film full of landscapes and music.",
+"beschrijving_en": "After a world tour the band returned home and played in village halls, an abandoned factory, a cave and outdoors in nature. Dean DeBlois filmed the performances and the people who came to watch. One of the concerts was a protest against a dam. More a mood piece than a story, but beautiful.",
+"onderwerp_en": "Sigur Rós in Iceland",
+"taal_en": "Icelandic and English"
 },
 {
 "id": "goJ2DTpTsXU",
@@ -5844,7 +5949,7 @@
 "lijst": "docu",
 "genre": "natuur",
 "onderwerp": "Straatkatten van Istanbul",
-"beschrijving": "De film volgt zeven straatkatten in Istanbul en de mensen die voor ze zorgen.",
+"beschrijving": "Ceyda Torun filmde vanaf kathoogte, met camera's die door de straten glijden. Je leert katten kennen als de dievegge Sarı, de jager Psikopat en de netjes Bengü. Bewoners vertellen wat de katten voor hen betekenen en hoe ze helpen om om te gaan met eenzaamheid en verlies. Ook de veranderende stad komt in beeld.",
 "duur": 79,
 "imdb": null,
 "rt": null,
@@ -5853,7 +5958,12 @@
 "playlist": null,
 "onderwerpen": [
 "natuur"
-]
+],
+"kort": "Zeven straatkatten in Istanbul en de mensen die voor ze zorgen. Een lieve en verrassend filosofische film over een stad en haar dieren.",
+"kort_en": "Seven street cats in Istanbul and the people who look after them. A sweet and surprisingly philosophical film about a city and its animals.",
+"beschrijving_en": "Ceyda Torun filmed at cat height, with cameras gliding through the streets. You get to know cats such as the thief Sarı, the hunter Psikopat and the tidy Bengü. Residents talk about what the cats mean to them and how they help them cope with loneliness and loss. The changing city also comes into view.",
+"onderwerp_en": "Street cats of Istanbul",
+"taal_en": "Turkish (subtitles unknown)"
 },
 {
 "id": "tLjKf-cEncw",
@@ -5862,7 +5972,7 @@
 "lijst": "docu",
 "genre": "oorlog",
 "onderwerp": "Brandende olievelden in Koeweit",
-"beschrijving": "Werner Herzog filmt de brandende olievelden in Koeweit na de Golfoorlog als een apocalyptisch landschap van een andere planeet.",
+"beschrijving": "Vanuit een helikopter zie je zwarte rook, meren van olie en brandweerlieden die de branden proberen te doven. Herzog spreekt nauwelijks over politiek of oorzaken en laat de beelden voor zich spreken, met muziek van Wagner en Mahler. Twee vrouwen vertellen kort over het geweld dat ze meemaakten. Een beangstigend, bijna religieus beeld van verwoesting.",
 "duur": 54,
 "imdb": null,
 "rt": null,
@@ -5871,7 +5981,12 @@
 "playlist": null,
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "Werner Herzog filmt de brandende olievelden van Koeweit na de Golfoorlog als een buitenaards landschap. Zonder uitleg, met grote muziek.",
+"kort_en": "Werner Herzog films the burning oil fields of Kuwait after the Gulf War like an alien landscape. Without explanation, with grand music.",
+"beschrijving_en": "From a helicopter you see black smoke, lakes of oil and firefighters trying to put out the blazes. Herzog barely discusses politics or causes and lets the images speak, with music by Wagner and Mahler. Two women briefly describe the violence they experienced. A frightening, almost religious vision of destruction.",
+"onderwerp_en": "Kuwait's burning oil fields",
+"taal_en": "English"
 },
 {
 "id": "pzq_THA3hVc",
@@ -5880,7 +5995,7 @@
 "lijst": "muziek",
 "genre": "Filmmuziek",
 "onderwerp": "Componist John Williams",
-"beschrijving": "Portret van John Williams, de componist van de muziek bij Star Wars, Jaws, E.T. en Indiana Jones.",
+"beschrijving": "Laurent Bouzereau volgt Williams van zijn jeugd als zoon van een jazzdrummer tot zijn jaren als dirigent van de Boston Pops. Je ziet hoe hij werkt aan de piano en met het orkest. Regisseurs en muzikanten vertellen over zijn invloed op de film. Een warm portret van een van de bekendste componisten ter wereld.",
 "duur": 92,
 "imdb": null,
 "rt": null,
@@ -5890,7 +6005,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "wereld"
+"muziekgenre": "wereld",
+"kort": "Een portret van John Williams, de componist van Star Wars, Jaws, E.T. en Indiana Jones. Met Steven Spielberg, George Lucas en Williams zelf.",
+"kort_en": "A portrait of John Williams, composer of Star Wars, Jaws, E.T. and Indiana Jones. With Steven Spielberg, George Lucas and Williams himself.",
+"beschrijving_en": "Laurent Bouzereau follows Williams from his childhood as the son of a jazz drummer to his years as conductor of the Boston Pops. You see him working at the piano and with the orchestra. Directors and musicians talk about his influence on film. A warm portrait of one of the world's best-known composers.",
+"onderwerp_en": "Composer John Williams",
+"taal_en": "English"
 },
 {
 "id": "ugJB5haR0SE",
@@ -5899,7 +6019,7 @@
 "lijst": "docu",
 "genre": "natuur",
 "onderwerp": "Oceanen",
-"beschrijving": "David Attenborough laat zien hoe de oceanen het leven op aarde dragen, hoe ze worden bedreigd en hoe ze zich kunnen herstellen.",
+"beschrijving": "Attenborough kijkt terug op een leven lang ontdekkingen in de zee, van koraalriffen tot kelpwouden. De film toont spectaculaire onderwaterbeelden, maar ook de verwoesting door bodemtrawlers. Daarna laat hij zien hoe beschermde zeegebieden zich snel herstellen. Uitgebracht rond zijn 99e verjaardag.",
 "duur": 84,
 "imdb": null,
 "rt": null,
@@ -5908,7 +6028,12 @@
 "playlist": null,
 "onderwerpen": [
 "natuur"
-]
+],
+"kort": "David Attenborough laat zien hoe de oceanen het leven op aarde dragen, hoe ze worden bedreigd en hoe ze kunnen herstellen. Prachtig en urgent.",
+"kort_en": "David Attenborough shows how the oceans sustain life on Earth, how they are threatened and how they can recover. Beautiful and urgent.",
+"beschrijving_en": "Attenborough looks back on a lifetime of discoveries in the sea, from coral reefs to kelp forests. The film shows spectacular underwater footage, but also the destruction caused by bottom trawlers. He then shows how protected marine areas recover quickly. Released around his 99th birthday.",
+"onderwerp_en": "The oceans",
+"taal_en": "English"
 },
 {
 "id": "NnpnRLiacZY",
@@ -5917,7 +6042,7 @@
 "lijst": "muziek",
 "genre": "Rock/concertfilm",
 "onderwerp": "Pink Floyd",
-"beschrijving": "Pink Floyd speelt zonder publiek in het Romeinse amfitheater van Pompeii.",
+"beschrijving": "Adrian Maben filmde de band in de lege ruïne, met hun apparatuur tussen de oude stenen. Ze spelen lange nummers als Echoes en A Saucerful of Secrets. Tussendoor zie je ook opnames in een studio in Parijs, waar ze aan The Dark Side of the Moon werken. Een unieke combinatie van muziek en plek.",
 "duur": 60,
 "imdb": null,
 "rt": null,
@@ -5927,7 +6052,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Pink Floyd speelt zonder publiek in het Romeinse amfitheater van Pompeii. Een hypnotiserende concertfilm uit 1972.",
+"kort_en": "Pink Floyd play without an audience in the Roman amphitheatre at Pompeii. A hypnotic concert film from 1972.",
+"beschrijving_en": "Adrian Maben filmed the band in the empty ruin, their equipment among the ancient stones. They play long pieces such as Echoes and A Saucerful of Secrets. In between you also see footage from a Paris studio, where they work on The Dark Side of the Moon. A unique combination of music and place.",
+"onderwerp_en": "Pink Floyd at Pompeii",
+"taal_en": "English"
 },
 {
 "id": "icYvr39VB5Q",
@@ -5936,7 +6066,7 @@
 "lijst": "muziek",
 "genre": "Rock",
 "onderwerp": "Rush",
-"beschrijving": "De geschiedenis van de Canadese rockband Rush, van de beginjaren in Toronto tot de late erkenning.",
+"beschrijving": "Sam Dunn en Scot McFadyen spreken met Geddy Lee, Alex Lifeson en Neil Peart, en met hun families en bewonderaars. Muzikanten als Trent Reznor, Billy Corgan en Jack Black vertellen waarom ze van de band houden. Ook de tragedie in Pearts leven, toen hij zijn dochter en vrouw verloor, komt aan bod. Een warm portret van een trouw trio.",
 "duur": 107,
 "imdb": null,
 "rt": null,
@@ -5946,7 +6076,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "De geschiedenis van de Canadese rockband Rush, van de beginjaren in Toronto tot de late erkenning. Voor fans en nieuwsgierigen.",
+"kort_en": "The history of Canadian rock band Rush, from their early years in Toronto to belated recognition. For fans and the curious.",
+"beschrijving_en": "Sam Dunn and Scot McFadyen talk to Geddy Lee, Alex Lifeson and Neil Peart, and to their families and admirers. Musicians such as Trent Reznor, Billy Corgan and Jack Black explain why they love the band. The tragedy in Peart's life, when he lost his daughter and wife, is also covered. A warm portrait of a loyal trio.",
+"onderwerp_en": "Rush",
+"taal_en": "English; English subtitles"
 },
 {
 "id": "wSZWxjeua3g",
@@ -5955,7 +6090,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Fastfood",
-"beschrijving": "Morgan Spurlock eet een maand lang alleen bij McDonald's en laat zien wat dat met zijn lichaam doet.",
+"beschrijving": "Spurlock wilde weten waarom zo veel Amerikanen overgewicht hebben. Onder toezicht van artsen eet hij drie keer per dag fastfood en neemt hij elke keer het grootste formaat als dat wordt aangeboden. Hij komt flink aan en zijn gezondheid gaat hard achteruit. McDonald's stopte kort na de film met de supersize-porties, al zei het bedrijf dat dat er niets mee te maken had.",
 "duur": 99,
 "imdb": null,
 "rt": null,
@@ -5964,7 +6099,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Morgan Spurlock eet een maand lang alleen bij McDonald's en laat zien wat dat met zijn lichaam doet. Grappig en verontrustend.",
+"kort_en": "Morgan Spurlock eats only McDonald's for a month and shows what it does to his body. Funny and disturbing.",
+"beschrijving_en": "Spurlock wanted to know why so many Americans are overweight. Under medical supervision he eats fast food three times a day and supersizes whenever offered. He gains a lot of weight and his health declines sharply. McDonald's dropped supersize portions soon after the film, although the company said that was unrelated.",
+"onderwerp_en": "Fast food and health",
+"taal_en": "English; Swedish subtitles"
 },
 {
 "id": "M4oxipESPtk",
@@ -5973,7 +6113,7 @@
 "lijst": "docu",
 "genre": "maatschappij/economie",
 "onderwerp": "Industriegebied in Shenyang, China",
-"beschrijving": "Wang Bing volgt jarenlang arbeiders en bewoners van een verpauperend industriedistrict in Noordoost-China. Ruim negen uur lang.",
+"beschrijving": "In de stad Shenyang staan enorme staatsfabrieken op het punt te sluiten. Wang filmde met een kleine digitale camera de arbeiders, hun families en de mensen in de arbeiderswijk. Het eerste deel gaat over de fabrieken, het tweede over de jongeren in de wijk en het derde over een vader en zoon die bij het spoor wonen. Traag, maar indrukwekkend.",
 "duur": 555,
 "imdb": null,
 "rt": null,
@@ -5983,7 +6123,12 @@
 "onderwerpen": [
 "maatschappij",
 "politiek"
-]
+],
+"kort": "Wang Bing filmde jarenlang arbeiders in een stervend industriegebied in China. Een monumentale film van ruim negen uur.",
+"kort_en": "Wang Bing spent years filming workers in a dying industrial district in China. A monumental film of over nine hours.",
+"beschrijving_en": "In the city of Shenyang, huge state-owned factories are about to close. Wang filmed the workers, their families and the people in the workers' district with a small digital camera. The first part is about the factories, the second about the young people in the district and the third about a father and son living by the railway. Slow, but impressive.",
+"onderwerp_en": "The decline of an industrial district in China",
+"taal_en": "Mandarin; English subtitles"
 },
 {
 "id": "_UvoPGqi8uM",
@@ -5992,7 +6137,7 @@
 "lijst": "docu",
 "genre": "Nederlands/maatschappij",
 "onderwerp": "Amsterdamse penoze",
-"beschrijving": "Roy Dames volgt vijf maanden lang drie oude gabbers uit het criminele milieu van Amsterdam-Oost: Jantje de Sloper, Dikke Bob en Rooie Jos. Deel 1 van de Foute Vrienden-reeks.",
+"beschrijving": "Jantje de Sloper, Dikke Bob en Rooie Jos zijn mannen met een lang strafblad en weinig toekomst. Dames, die hen kent uit de buurt, filmt hun dagen tussen kroeg, ruzies en kleine handeltjes. Hij oordeelt niet en laat ze zelf vertellen. Rauw, grappig en treurig tegelijk. Deel 1 van de reeks.",
 "duur": 53,
 "imdb": null,
 "rt": null,
@@ -6001,7 +6146,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Roy Dames volgt vijf maanden lang drie oude gabbers uit het criminele milieu van Amsterdam-Oost. Het begin van de Foute Vrienden-reeks.",
+"kort_en": "Roy Dames spends five months following three old-timers from the criminal underworld of Amsterdam-Oost. The start of the Foute Vrienden series.",
+"beschrijving_en": "Jantje de Sloper, Dikke Bob and Rooie Jos are men with long criminal records and little future. Dames, who knows them from the neighbourhood, films their days between the pub, fights and small-time dealing. He doesn't judge and lets them speak for themselves. Raw, funny and sad at once. Part 1 of the series.",
+"onderwerp_en": "Amsterdam's old underworld",
+"taal_en": "Dutch"
 },
 {
 "id": "vJ9qHCSAgDE",
@@ -6010,7 +6160,7 @@
 "lijst": "docu",
 "genre": "Nederlands/maatschappij",
 "onderwerp": "Amsterdamse penoze",
-"beschrijving": "Roy Dames en Jacco Groen zoeken Jantje de Sloper, Verbrande Herman en Rooie Jos opnieuw op, die hun leven op de rails proberen te krijgen en daar meestal in falen. Deel 2 van de Foute Vrienden-reeks.",
+"beschrijving": "Zes jaar na Ik ben Jantje keren de makers terug in Amsterdam-Oost. De mannen worden ouder, maar hun gewoontes veranderen weinig. Er zijn nieuwe plannen, terugvallen en momenten van grote vriendschap. Dames laat met humor en liefde zien hoe moeilijk het is om uit je oude leven te stappen. Deel 2 van de Foute Vrienden-reeks.",
 "duur": 59,
 "imdb": null,
 "rt": null,
@@ -6019,7 +6169,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Roy Dames en Jacco Groen zoeken Jantje de Sloper, Verbrande Herman en Rooie Jos opnieuw op. Ze proberen hun leven op de rails te krijgen, en dat lukt meestal niet.",
+"kort_en": "Roy Dames and Jacco Groen look up Jantje de Sloper, Verbrande Herman and Rooie Jos again. They try to get their lives back on track, and mostly fail.",
+"beschrijving_en": "Six years after Ik ben Jantje, the filmmakers return to Amsterdam-Oost. The men are getting older, but their habits barely change. There are new plans, relapses and moments of deep friendship. With humour and affection, Dames shows how hard it is to leave your old life behind. Part 2 of the Foute Vrienden series.",
+"onderwerp_en": "Amsterdam's old underworld",
+"taal_en": "Dutch"
 },
 {
 "id": "bpea6SrqoxI",
@@ -6028,7 +6183,7 @@
 "lijst": "docu",
 "genre": "Nederlands/maatschappij",
 "onderwerp": "Amsterdamse penoze",
-"beschrijving": "Na zestien jaar filmen maakt Roy Dames de balans op van het leven van zijn Amsterdamse bloedgabbers. Deel 3 van de reeks en winnaar van de Beeld en Geluid Award.",
+"beschrijving": "De mannen uit Ik ben Jantje en Vrienden voor het leven zijn ouder en zieker geworden, en sommigen zijn er niet meer. Dames combineert nieuwe beelden met materiaal uit de eerdere films. Zo ontstaat een portret van een verdwijnende Amsterdamse onderwereld en van een vriendschap die jaren meegaat. Deel 3 van de reeks.",
 "duur": 87,
 "imdb": null,
 "rt": null,
@@ -6037,7 +6192,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Na zestien jaar filmen maakt Roy Dames de balans op van het leven van zijn Amsterdamse bloedgabbers. Bekroond met de Beeld en Geluid Award.",
+"kort_en": "After sixteen years of filming, Roy Dames takes stock of the lives of his Amsterdam mates. Winner of the Beeld en Geluid Award.",
+"beschrijving_en": "The men from Ik ben Jantje and Vrienden voor het leven have grown older and sicker, and some are no longer alive. Dames combines new footage with material from the earlier films. The result is a portrait of a vanishing Amsterdam underworld and of a friendship that has lasted for years. Part 3 of the series.",
+"onderwerp_en": "Amsterdam's old underworld",
+"taal_en": "Dutch"
 },
 {
 "id": "yPhlcxP8GqY",
@@ -6046,7 +6206,7 @@
 "lijst": "docu",
 "genre": "Nederlands/maatschappij",
 "onderwerp": "Amsterdamse penoze",
-"beschrijving": "Roy Dames zoekt Verbrande Herman, Rooie Jos, Dikke Bobbie en Jantje van Amsterdam opnieuw op, inmiddels getekend door het leven. Aflevering 1 van 3, via het officiële kanaal.",
+"beschrijving": "Na 25 jaar kijkt Dames terug op de mannen die hij sinds de jaren negentig volgt. Hij laat oude fragmenten zien en praat met de mannen over wat er van hun leven is geworden. In de eerste aflevering staat het begin van de reeks centraal. Via het officiële kanaal van Foute Vrienden.",
 "duur": 51,
 "imdb": null,
 "rt": null,
@@ -6055,7 +6215,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Roy Dames zoekt Verbrande Herman, Rooie Jos, Dikke Bobbie en Jantje van Amsterdam opnieuw op, inmiddels getekend door het leven. Aflevering 1 van 3.",
+"kort_en": "Roy Dames looks up Verbrande Herman, Rooie Jos, Dikke Bobbie and Jantje van Amsterdam again, now marked by life. Episode 1 of 3.",
+"beschrijving_en": "After 25 years, Dames looks back on the men he has followed since the 1990s. He shows old clips and talks to the men about what has become of their lives. The first episode focuses on the beginning of the series. Via the official Foute Vrienden channel.",
+"onderwerp_en": "Amsterdam's old underworld",
+"taal_en": "Dutch"
 },
 {
 "id": "B6jbHUmerqw",
@@ -6064,7 +6229,7 @@
 "lijst": "docu",
 "genre": "Nederlands/maatschappij",
 "onderwerp": "Amsterdamse penoze",
-"beschrijving": "Vervolg van de terugblik op het wilde leven van de Amsterdamse bloedgabbers en de teloorgang van de oude penoze. Aflevering 2 van 3.",
+"beschrijving": "In de tweede aflevering gaat Dames verder met de verhalen van de mannen. Oude beelden en nieuwe gesprekken laten zien hoe de buurt en de onderwereld zijn veranderd. Er is ruimte voor humor, maar ook voor verlies. Via het officiële kanaal van Foute Vrienden.",
 "duur": 53,
 "imdb": null,
 "rt": null,
@@ -6073,7 +6238,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Vervolg van de terugblik op het wilde leven van de Amsterdamse bloedgabbers en de teloorgang van de oude penoze. Aflevering 2 van 3.",
+"kort_en": "The look back at the wild lives of the Amsterdam mates and the decline of the old underworld continues. Episode 2 of 3.",
+"beschrijving_en": "In the second episode Dames continues with the men's stories. Old footage and new conversations show how the neighbourhood and the underworld have changed. There is room for humour, but also for loss. Via the official Foute Vrienden channel.",
+"onderwerp_en": "Amsterdam's old underworld",
+"taal_en": "Dutch"
 },
 {
 "id": "7Pg8i9Vw40A",
@@ -6082,7 +6252,7 @@
 "lijst": "docu",
 "genre": "Nederlands/maatschappij",
 "onderwerp": "Amsterdamse penoze",
-"beschrijving": "Slot van de reeks waarin Roy Dames na 25 jaar terugkeert bij de mannen uit Foute vrienden. Aflevering 3 van 3.",
+"beschrijving": "In de laatste aflevering maakt Dames de balans op. Wie is er nog, en wat hebben al die jaren opgeleverd? Een afscheid van een groep mannen die hij een groot deel van zijn leven volgde. Via het officiële kanaal van Foute Vrienden.",
 "duur": 53,
 "imdb": null,
 "rt": null,
@@ -6091,7 +6261,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Slot van de reeks waarin Roy Dames na 25 jaar terugkeert bij de mannen uit Foute vrienden. Aflevering 3 van 3.",
+"kort_en": "The finale of the series in which Roy Dames returns to the men of Foute Vrienden after 25 years. Episode 3 of 3.",
+"beschrijving_en": "In the final episode Dames takes stock. Who is still around, and what have all those years amounted to? A farewell to a group of men he has followed for much of his life. Via the official Foute Vrienden channel.",
+"onderwerp_en": "Amsterdam's old underworld",
+"taal_en": "Dutch"
 },
 {
 "id": "rSJMhAhCkI8",
@@ -6100,7 +6275,7 @@
 "lijst": "docu",
 "genre": "Nederlands/maatschappij",
 "onderwerp": "Alcoholisme",
-"beschrijving": "Roy Dames portretteert drie vrienden die ieder in een ander stadium van alcoholisme verkeren. Beide delen in één video.",
+"beschrijving": "Zoals in zijn andere films komt Dames dicht bij zijn hoofdpersonen. Je ziet hoe drank hun dagen, hun relaties en hun gezondheid bepaalt. Dames oordeelt niet en laat ook de humor en vriendschap zien. Beide delen van de film staan in één video.",
 "duur": 86,
 "imdb": null,
 "rt": null,
@@ -6109,7 +6284,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Roy Dames portretteert drie vrienden die ieder in een ander stadium van alcoholisme verkeren. Eerlijk, grappig en pijnlijk.",
+"kort_en": "Roy Dames portrays three friends, each at a different stage of alcoholism. Honest, funny and painful.",
+"beschrijving_en": "As in his other films, Dames gets close to his subjects. You see how drink shapes their days, relationships and health. Dames doesn't judge and also shows the humour and friendship. Both parts of the film are in one video.",
+"onderwerp_en": "Alcoholism",
+"taal_en": "Dutch"
 },
 {
 "id": "JbImAxOuPhI",
