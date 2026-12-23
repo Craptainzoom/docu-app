@@ -978,7 +978,7 @@
    "jaar": 2014,
    "genre": "Nederlands/sport",
    "onderwerp": "Nederlandse expeditie naar de Cho Oyu",
-   "beschrijving": "Een groep Nederlandse klimmers wil de achtste hoogste berg ter wereld bedwingen. Lassche laat zien wat hen drijft en wat de tocht van hun lichaam en hun relaties vraagt. Op grote hoogte wordt elke beslissing een kwestie van leven of dood. Een Nederlandse film over ambitie en grenzen.",
+   "beschrijving": "Een groep Nederlandse klimmers wil de zesde hoogste berg ter wereld bedwingen. Lassche laat zien wat hen drijft en wat de tocht van hun lichaam en hun relaties vraagt. Op grote hoogte wordt elke beslissing een kwestie van leven of dood. Een Nederlandse film over ambitie en grenzen.",
    "duur": 90,
    "taal": "Nederlands",
    "kort": "Geertjan Lassche volgt een Nederlandse expeditie naar de Cho Oyu in de Himalaya, een berg waarop eerder klimmers omkwamen. Spannend en persoonlijk.",
@@ -1010,9 +1010,14 @@
    "jaar": 2011,
    "genre": "true crime",
    "onderwerp": "Een drievoudige moord in Texas en de doodstraf",
-   "beschrijving": "Werner Herzog spreekt met twee veroordeelden voor een drievoudige moord in Texas, van wie er een kort daarna wordt geëxecuteerd, en met nabestaanden en betrokkenen.",
+   "beschrijving": "Michael Perry en Jason Burkett doodden in 2001 drie mensen voor een auto. Herzog spreekt met hen, met nabestaanden van de slachtoffers, met politie en met een voormalig beul. Hij verbergt niet dat hij tegen de doodstraf is, maar toont ook begrip voor de families. Een stille, indringende film over geweld en de waarde van een leven.",
    "duur": 107,
-   "taal": "Engels (Spaanse ondertitels)"
+   "taal": "Engels (Spaanse ondertitels)",
+   "kort": "Werner Herzog spreekt met twee mannen die zijn veroordeeld voor een drievoudige moord in Texas. Een van hen wordt kort daarna geëxecuteerd.",
+   "kort_en": "Werner Herzog talks to two men convicted of a triple murder in Texas. One of them is executed shortly afterwards.",
+   "beschrijving_en": "In 2001 Michael Perry and Jason Burkett killed three people for a car. Herzog talks to them, to the victims' relatives, to police and to a former executioner. He makes no secret of his opposition to the death penalty but also shows sympathy for the families. A quiet, penetrating film about violence and the value of a life.",
+   "onderwerp_en": "A triple murder and the death penalty",
+   "taal_en": "English; Spanish subtitles"
   },
   {
    "id": "PJAxZcaofxs",
@@ -1021,9 +1026,14 @@
    "lijst": "muziek",
    "genre": "Metal/concertfilm",
    "onderwerp": "Iron Maiden op wereldtournee",
-   "beschrijving": "Iron Maiden vliegt in een eigen Boeing, met zanger Bruce Dickinson als piloot, de wereld rond voor de Somewhere Back in Time-tour.",
+   "beschrijving": "Sam Dunn en Scot McFadyen volgen de band tijdens de Somewhere Back in Time-tour van 2008, met concerten in India, Japan, Australië en Latijns-Amerika. Je ziet enorme menigtes en fans die huilen van blijdschap. Achter de schermen gaat het over de logistiek van vliegtuig vol apparatuur. Ook leuk voor wie niet van metal houdt.",
    "duur": 112,
-   "taal": "Engels (Portugese ondertitels)"
+   "taal": "Engels (Portugese ondertitels)",
+   "kort": "Iron Maiden vliegt in een eigen Boeing de wereld rond, met zanger Bruce Dickinson als piloot. Een tourfilm vol fans en vliegtuigromantiek.",
+   "kort_en": "Iron Maiden fly around the world in their own Boeing, with singer Bruce Dickinson as pilot. A tour film full of fans and aviation romance.",
+   "beschrijving_en": "Sam Dunn and Scot McFadyen follow the band on the 2008 Somewhere Back in Time tour, with concerts in India, Japan, Australia and Latin America. You see huge crowds and fans weeping with joy. Behind the scenes it's about the logistics of a plane full of gear. Fun even if you don't like metal.",
+   "onderwerp_en": "Iron Maiden on tour",
+   "taal_en": "English; Portuguese subtitles"
   },
   {
    "lijst": "docu",
@@ -1032,9 +1042,14 @@
    "jaar": 1974,
    "genre": "familie",
    "onderwerp": "Martin Scorsese's ouders",
-   "beschrijving": "Martin Scorsese interviewt zijn ouders aan de keukentafel in Little Italy over hun leven als Italiaanse immigranten, inclusief het recept voor de saus van zijn moeder.",
+   "beschrijving": "Catherine en Charles Scorsese vertellen over hun ouders, het leven in New York en hun jeugd. Catherine kookt ondertussen en geeft aanwijzingen aan haar zoon. Het is grappig, warm en persoonlijk. Scorsese noemde het later een van zijn favoriete films. Het recept staat in de aftiteling.",
    "duur": 50,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Martin Scorsese interviewt zijn ouders aan de keukentafel in Little Italy over hun leven als Italiaanse immigranten. Met het recept voor de saus.",
+   "kort_en": "Martin Scorsese interviews his parents at the kitchen table in Little Italy about their lives as Italian immigrants. With the recipe for the sauce.",
+   "beschrijving_en": "Catherine and Charles Scorsese talk about their parents, life in New York and their childhood. Meanwhile Catherine cooks and gives her son directions. It is funny, warm and personal. Scorsese later called it one of his favourite films. The recipe appears in the end credits.",
+   "onderwerp_en": "Scorsese's parents",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1043,9 +1058,14 @@
    "jaar": 2010,
    "genre": "biografie/humor",
    "onderwerp": "Comédienne Joan Rivers",
-   "beschrijving": "Een jaar uit het leven van de 75-jarige comédienne Joan Rivers, die blijft knokken voor optredens en erkenning.",
+   "beschrijving": "Ricki Stern en Anne Sundberg volgen Rivers op weg naar kleine clubs, een theaterstuk in Londen en de tv-show The Celebrity Apprentice. Ze is bang voor een lege agenda en neemt bijna elk optreden aan. Ook haar band met dochter Melissa en de zelfmoord van haar man komen aan bod. Een portret van een werkpaard.",
    "duur": 84,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Een jaar uit het leven van de 75-jarige comédienne Joan Rivers, die blijft knokken voor optredens en erkenning. Grappig en verrassend kwetsbaar.",
+   "kort_en": "A year in the life of 75-year-old comedian Joan Rivers, who keeps fighting for gigs and recognition. Funny and surprisingly vulnerable.",
+   "beschrijving_en": "Ricki Stern and Anne Sundberg follow Rivers to small clubs, a play in London and the TV show The Celebrity Apprentice. She is terrified of an empty diary and accepts almost every gig. Her bond with daughter Melissa and her husband's suicide are also covered. A portrait of a workhorse.",
+   "onderwerp_en": "Comedian Joan Rivers",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1054,9 +1074,14 @@
    "jaar": 2004,
    "genre": "Nederlands/sport",
    "onderwerp": "Johan Cruijff en Barcelona",
-   "beschrijving": "Ramón Gieling onderzoekt wat Johan Cruijff betekent voor Barcelona en Catalonië, van zijn jaren als speler tot het Dream Team. Via het kanaal van de regisseur.",
+   "beschrijving": "Gieling spreekt met fans, ober, schoenpoetsers, oud-spelers en een zoon die naar Cruijff werd vernoemd. Ze vertellen hoe de Nederlander in de jaren zeventig hoop bracht in het Spanje van Franco en later als trainer de club veranderde. Cruijff zelf komt nauwelijks in beeld. Een speels portret van een legende, gezien door de ogen van anderen.",
    "duur": 93,
-   "taal": "Spaans, Catalaans en Nederlands"
+   "taal": "Spaans, Catalaans en Nederlands",
+   "kort": "Ramón Gieling onderzoekt wat Johan Cruijff betekent voor Barcelona en Catalonië. Van zijn jaren als speler tot het Dream Team.",
+   "kort_en": "Ramón Gieling explores what Johan Cruijff means to Barcelona and Catalonia. From his years as a player to the Dream Team.",
+   "beschrijving_en": "Gieling talks to fans, waiters, shoeshiners, former players and a son named after Cruijff. They describe how the Dutchman brought hope to Franco's Spain in the 1970s and later transformed the club as coach. Cruijff himself barely appears. A playful portrait of a legend, seen through the eyes of others.",
+   "onderwerp_en": "Johan Cruijff and Barcelona",
+   "taal_en": "Spanish, Catalan and Dutch"
   },
   {
    "id": "OM-ovhtt4nM",
@@ -1065,9 +1090,14 @@
    "lijst": "muziek",
    "genre": "Pop/concertfilm",
    "onderwerp": "Justin Bieber op tournee",
-   "beschrijving": "Concertfilm en portret van Justin Bieber tijdens zijn Believe-tour, met interviews met onder anderen Usher en Scooter Braun.",
+   "beschrijving": "Jon M. Chu combineert concertbeelden met interviews met Bieber, zijn manager Scooter Braun en mentor Usher. Er is aandacht voor de druk van roem en zijn fans. De film werd door de makers zelf gemaakt, dus kritische vragen blijven grotendeels uit. Geschikt als je de muziek en de show wilt zien.",
    "duur": 92,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Een concertfilm en portret van Justin Bieber tijdens zijn Believe-tour. Voor fans, met veel show en weinig scherpe randjes.",
+   "kort_en": "A concert film and portrait of Justin Bieber on his Believe tour. For fans, with lots of show and few sharp edges.",
+   "beschrijving_en": "Jon M. Chu combines concert footage with interviews with Bieber, his manager Scooter Braun and mentor Usher. There is attention for the pressure of fame and his fans. The film was made by his own camp, so critical questions are mostly absent. Suitable if you want to see the music and the show.",
+   "onderwerp_en": "Justin Bieber's Believe tour",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1076,9 +1106,14 @@
    "jaar": 1964,
    "genre": "Nederlands/maatschappij",
    "onderwerp": "Jongeren in 1964",
-   "beschrijving": "Kees Brusse interviewt jongeren van heel verschillende komaf, onder wie een prostituee, een ongehuwde moeder en een monteur, over hun ideeën en idealen.",
+   "beschrijving": "Acteur Brusse sprak met onder anderen een prostituee, een ongehuwde moeder, een monteur en een student. Ze praten openhartig over liefde, geloof, werk en de toekomst. Voor die tijd was dat ongewoon direct. De film was een groot succes in de bioscoop. Een fascinerend document van een generatie.",
    "duur": 92,
-   "taal": "Nederlands"
+   "taal": "Nederlands",
+   "kort": "Kees Brusse interviewt in 1964 jongeren van heel verschillende komaf over hun ideeën en idealen. Een tijdsbeeld van Nederland vlak voor de jaren zestig losbarsten.",
+   "kort_en": "In 1964 Kees Brusse interviews young people from very different backgrounds about their ideas and ideals. A snapshot of the Netherlands just before the sixties took off.",
+   "beschrijving_en": "Actor Brusse spoke with, among others, a prostitute, an unmarried mother, a mechanic and a student. They talk openly about love, faith, work and the future. For the time this was unusually frank. The film was a big success in cinemas. A fascinating document of a generation.",
+   "onderwerp_en": "Dutch youth in 1964",
+   "taal_en": "Dutch"
   },
   {
    "lijst": "docu",
@@ -1087,9 +1122,14 @@
    "jaar": 1996,
    "genre": "natuur",
    "onderwerp": "Insecten van dichtbij",
-   "beschrijving": "Claude Nuridsany en Marie Pérennou filmen met macrocamera's een zomerdag in een Franse wei, vanuit het perspectief van insecten. Vrijwel zonder gesproken tekst.",
+   "beschrijving": "Claude Nuridsany en Marie Pérennou werkten jaren aan speciale macrocamera's. Je ziet mieren, lieveheersbeestjes, een mestkever met zijn bal, rupsen en een regenbui die voor insecten een storm is. Muziek van Bruno Coulais ondersteunt de beelden. Een film die de kleine wereld groot maakt.",
    "duur": 75,
-   "taal": "Vrijwel geen gesproken tekst"
+   "taal": "Vrijwel geen gesproken tekst",
+   "kort": "Een zomerdag in een Franse wei, vanuit het perspectief van insecten. Vrijwel zonder woorden en adembenemend mooi.",
+   "kort_en": "A summer's day in a French meadow, from the perspective of insects. Almost wordless and breathtakingly beautiful.",
+   "beschrijving_en": "Claude Nuridsany and Marie Pérennou spent years developing special macro cameras. You see ants, ladybirds, a dung beetle with its ball, caterpillars and a rain shower that is a storm for insects. Bruno Coulais's music supports the images. A film that makes the small world big.",
+   "onderwerp_en": "Insects in a meadow",
+   "taal_en": "Almost no dialogue"
   },
   {
    "lijst": "docu",
@@ -1098,9 +1138,14 @@
    "jaar": 1958,
    "genre": "maatschappij",
    "onderwerp": "Jonge migranten in Abidjan",
-   "beschrijving": "Jean Rouch laat jonge Nigerese migranten in Abidjan hun eigen dagelijks leven naspelen en becommentariëren. Een mijlpaal van de etnografische film.",
+   "beschrijving": "De hoofdpersonen noemen zichzelf naar filmhelden, zoals Edward G. Robinson en Eddie Constantine. Ze werken als sjouwer of dagloner en dromen van een beter leven. Achteraf spraken ze zelf commentaar in over de beelden. Zo vermengt de film fictie en werkelijkheid, wat later invloed had op de Franse Nouvelle Vague.",
    "duur": 70,
-   "taal": "Frans (Spaanse ondertitels)"
+   "taal": "Frans (Spaanse ondertitels)",
+   "kort": "Jean Rouch laat jonge Nigerese migranten in Abidjan hun eigen leven naspelen en becommentariëren. Een mijlpaal van de etnografische film.",
+   "kort_en": "Jean Rouch has young Nigerien migrants in Abidjan act out and comment on their own lives. A milestone of ethnographic film.",
+   "beschrijving_en": "The main characters name themselves after film heroes such as Edward G. Robinson and Eddie Constantine. They work as porters or day labourers and dream of a better life. Afterwards they recorded their own commentary over the footage. The film thus blends fiction and reality, which later influenced the French New Wave.",
+   "onderwerp_en": "Migrants in Abidjan",
+   "taal_en": "French; Spanish subtitles"
   },
   {
    "lijst": "docu",
@@ -1109,9 +1154,14 @@
    "jaar": 1996,
    "genre": "Nederlands/kunst",
    "onderwerp": "Erotische gedichten van Drummond de Andrade",
-   "beschrijving": "Heddy Honigmann laat oudere inwoners van Rio de Janeiro de erotische gedichten van Carlos Drummond de Andrade voorlezen, en praat met hen over liefde en verlangen.",
+   "beschrijving": "De gedichten werden pas na de dood van de beroemde Braziliaanse dichter uitgegeven. Honigmann vraagt mensen op straat, in een bus en thuis om ze voor te lezen. Hun reacties zijn verlegen, grappig en ontroerend. Ze vertellen over hun eigen liefdesleven, ook op hoge leeftijd. Een warme en intieme film.",
    "duur": 76,
-   "taal": "Portugees"
+   "taal": "Portugees",
+   "kort": "Heddy Honigmann laat oudere inwoners van Rio de Janeiro erotische gedichten van Carlos Drummond de Andrade voorlezen. Daarna praten ze over liefde en seks.",
+   "kort_en": "Heddy Honigmann has elderly residents of Rio de Janeiro read erotic poems by Carlos Drummond de Andrade. Then they talk about love and sex.",
+   "beschrijving_en": "The poems were only published after the famous Brazilian poet's death. Honigmann asks people in the street, on a bus and at home to read them aloud. Their reactions are shy, funny and moving. They talk about their own love lives, even in old age. A warm and intimate film.",
+   "onderwerp_en": "Erotic poetry and older people in Rio",
+   "taal_en": "Portuguese"
   },
   {
    "lijst": "muziek",
@@ -1120,9 +1170,14 @@
    "jaar": 1988,
    "genre": "Pop/concertfilm",
    "onderwerp": "Prince in Dortmund",
-   "beschrijving": "Registratie van Egbert van Hees van het Lovesexy-concert van Prince in de Westfalenhalle in Dortmund, in het rond opgevoerd.",
+   "beschrijving": "De Nederlandse regisseur Egbert van Hees filmde de show in de Westfalenhalle. Prince speelt met zijn band nummers als Purple Rain, Kiss en Alphabet St., met dansers, een basketbalveld en een auto op het podium. De show is theatraal en vol energie. Een van de beste concertregistraties van Prince.",
    "duur": 117,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Een registratie van het Lovesexy-concert van Prince in Dortmund in 1988, op een rond podium. Prince op het hoogtepunt van zijn kunnen.",
+   "kort_en": "A recording of Prince's 1988 Lovesexy concert in Dortmund, on a circular stage. Prince at the peak of his powers.",
+   "beschrijving_en": "Dutch director Egbert van Hees filmed the show at the Westfalenhalle. Prince and his band play songs such as Purple Rain, Kiss and Alphabet St., with dancers, a basketball court and a car on stage. The show is theatrical and full of energy. One of the best concert recordings of Prince.",
+   "onderwerp_en": "Prince live in 1988",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1131,9 +1186,14 @@
    "jaar": 2011,
    "genre": "wetenschap/natuur",
    "onderwerp": "Chimpansee die als mensenkind werd opgevoed",
-   "beschrijving": "James Marsh vertelt het verhaal van chimpansee Nim, die in de jaren zeventig in een menselijk gezin opgroeide om te bewijzen dat apen gebarentaal kunnen leren.",
+   "beschrijving": "James Marsh, die ook Man on Wire maakte, spreekt met de mensen die voor Nim zorgden. Ze vertellen hoe hij als baby bij een gezin in New York woonde, en later van verzorger naar verzorger ging. Toen het onderzoek stopte, belandde Nim in een laboratorium. Een ontroerend en kritisch verhaal over hoe wij met dieren omgaan.",
    "duur": 100,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "In de jaren zeventig groeide chimpansee Nim op in een menselijk gezin, om te bewijzen dat apen gebarentaal kunnen leren. Het experiment liep slecht af.",
+   "kort_en": "In the 1970s chimpanzee Nim was raised by a human family to prove that apes could learn sign language. The experiment ended badly.",
+   "beschrijving_en": "James Marsh, who also made Man on Wire, talks to the people who cared for Nim. They describe how he lived as a baby with a family in New York and was later passed from carer to carer. When the research stopped, Nim ended up in a laboratory. A moving and critical story about how we treat animals.",
+   "onderwerp_en": "Chimpanzee Nim",
+   "taal_en": "English"
   },
   {
    "lijst": "muziek",
@@ -1142,9 +1202,14 @@
    "jaar": 1988,
    "genre": "Rock",
    "onderwerp": "Red Hot Chili Peppers op Europese tournee",
-   "beschrijving": "Bram van Splunteren volgt de jonge Red Hot Chili Peppers tijdens hun Europese tournee van 1988, kort voor de dood van gitarist Hillel Slovak.",
+   "beschrijving": "De Nederlandse VPRO-maker reisde met de band mee voor een tv-documentaire. Anthony Kiedis, Flea, Hillel Slovak en Jack Irons zijn dan nog een wilde, onbekende funkrockband. Je ziet hun optredens, grappen en de chaos van toeren. Slovak stierf een paar maanden later aan een overdosis, wat de film extra bijzonder maakt.",
    "duur": 45,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Bram van Splunteren volgt de jonge Red Hot Chili Peppers tijdens hun Europese tournee van 1988. Kort daarna overleed gitarist Hillel Slovak.",
+   "kort_en": "Bram van Splunteren follows the young Red Hot Chili Peppers on their 1988 European tour. Shortly afterwards guitarist Hillel Slovak died.",
+   "beschrijving_en": "The Dutch VPRO filmmaker travelled with the band for a TV documentary. Anthony Kiedis, Flea, Hillel Slovak and Jack Irons were still a wild, little-known funk-rock band. You see their shows, jokes and the chaos of touring. Slovak died of an overdose a few months later, which makes the film all the more special.",
+   "onderwerp_en": "Red Hot Chili Peppers in 1988",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1153,9 +1218,14 @@
    "jaar": 1929,
    "genre": "Nederlands/kunst",
    "onderwerp": "Een regenbui in Amsterdam",
-   "beschrijving": "Joris Ivens en Mannus Franken vangen een regenbui in Amsterdam in poëtische beelden: een klassieker van de Nederlandse avant-garde.",
+   "beschrijving": "De film duurt maar een kwartier, maar Ivens filmde er maanden aan. Je ziet de zon boven de grachten, de eerste druppels, paraplu's die opengaan en plassen op straat. Daarna komt de zon weer terug. Een stomme film die het ritme van de stad en het weer vastlegt.",
    "duur": 15,
-   "taal": "Stom"
+   "taal": "Stom",
+   "kort": "Joris Ivens en Mannus Franken vangen een regenbui in Amsterdam in poëtische beelden. Een klassieker van de Nederlandse avant-garde.",
+   "kort_en": "Joris Ivens and Mannus Franken capture a rain shower in Amsterdam in poetic images. A classic of the Dutch avant-garde.",
+   "beschrijving_en": "The film lasts only fifteen minutes, but Ivens spent months shooting it. You see the sun over the canals, the first drops, umbrellas opening and puddles in the street. Then the sun returns. A silent film that captures the rhythm of the city and the weather.",
+   "onderwerp_en": "Rain in Amsterdam",
+   "taal_en": "Silent"
   },
   {
    "lijst": "docu",
@@ -1164,9 +1234,14 @@
    "jaar": 1956,
    "genre": "reizen",
    "onderwerp": "Een vliegreis langs wereldwonderen",
-   "beschrijving": "Lowell Thomas reist in Cinerama per vliegtuig langs de wonderen van de oude en moderne wereld.",
+   "beschrijving": "Cinerama was een breedbeeldsysteem met drie projectoren, bedoeld om het publiek te overweldigen. De film vliegt langs de piramides, de Taj Mahal, de Victoriawatervallen, Rome en vele andere plekken. De toon is die van een ouderwetse reisfilm. Interessant als tijdsdocument en als voorbeeld van bioscoopspektakel.",
    "duur": 119,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Lowell Thomas reist in Cinerama per vliegtuig langs de wonderen van de oude en moderne wereld. Een spektakelfilm uit de jaren vijftig.",
+   "kort_en": "Lowell Thomas travels by plane in Cinerama to the wonders of the ancient and modern world. A 1950s spectacle.",
+   "beschrijving_en": "Cinerama was a widescreen system using three projectors, designed to overwhelm audiences. The film flies past the pyramids, the Taj Mahal, Victoria Falls, Rome and many other places. The tone is that of an old-fashioned travelogue. Interesting as a period piece and as an example of cinema spectacle.",
+   "onderwerp_en": "Wonders of the world",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1175,9 +1250,14 @@
    "jaar": 1995,
    "genre": "maatschappij/LHBTQ",
    "onderwerp": "Transmannen in een Tokiose nachtclub",
-   "beschrijving": "Kim Longinotto en Jano Williams volgen drie onnabes, als man levende hosts in een nachtclub in Tokio, en hun relaties met vrouwen.",
+   "beschrijving": "Kim Longinotto en Jano Williams volgen Gaish, Tatsu en Kazuki van de Marilyn Club. Ze werden geboren als meisje en leven als man, en hun klanten zijn vrouwen. Ze praten over hun families, hun liefdes en hoe de Japanse samenleving op hen reageert. Een van de eerste films over dit onderwerp.",
    "duur": 55,
-   "taal": "Japans (Engelse ondertitels)"
+   "taal": "Japans (Engelse ondertitels)",
+   "kort": "Drie onnabes, als man levende hosts in een nachtclub in Tokio, vertellen over hun leven en hun relaties met vrouwen. Een gevoelig portret.",
+   "kort_en": "Three onnabe, hosts living as men in a Tokyo nightclub, talk about their lives and relationships with women. A sensitive portrait.",
+   "beschrijving_en": "Kim Longinotto and Jano Williams follow Gaish, Tatsu and Kazuki of the Marilyn Club. They were born female and live as men, and their customers are women. They talk about their families, their loves and how Japanese society reacts to them. One of the first films on the subject.",
+   "onderwerp_en": "Onnabe hosts in Tokyo",
+   "taal_en": "Japanese; English subtitles"
   },
   {
    "lijst": "docu",
@@ -1186,9 +1266,14 @@
    "jaar": 2002,
    "genre": "wetenschap/ruimtevaart",
    "onderwerp": "Het internationale ruimtestation ISS",
-   "beschrijving": "IMAX-film over de bouw van en het leven aan boord van het internationale ruimtestation, gefilmd door astronauten. Deze upload bevat ook 3D-versies.",
+   "beschrijving": "Je ziet lanceringen, ruimtewandelingen en het dagelijks leven in gewichtloosheid: eten, slapen en werken. Astronauten uit Amerika en Rusland werken samen aan het station. De beelden van de aarde vanuit de ruimte zijn indrukwekkend. Deze upload bevat ook 3D-versies.",
    "duur": 47,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Een IMAX-film over de bouw van en het leven aan boord van het internationale ruimtestation, gefilmd door astronauten zelf. Verteld door Tom Cruise.",
+   "kort_en": "An IMAX film about building and living aboard the International Space Station, filmed by the astronauts themselves. Narrated by Tom Cruise.",
+   "beschrijving_en": "You see launches, spacewalks and everyday life in weightlessness: eating, sleeping and working. Astronauts from America and Russia work together on the station. The images of Earth from space are impressive. This upload also includes 3D versions.",
+   "onderwerp_en": "The International Space Station",
+   "taal_en": "English"
   },
   {
    "lijst": "muziek",
@@ -1197,9 +1282,14 @@
    "jaar": 1971,
    "genre": "Rock/festival",
    "onderwerp": "Holland Pop Festival in Kralingen",
-   "beschrijving": "George Sluizer en Hans Jürgen Pohland filmden het Holland Pop Festival van 1970 in Kralingen, met onder anderen Pink Floyd, Jefferson Airplane en Santana. Deze versie is korter dan de bioscoopversie.",
+   "beschrijving": "Tienduizenden jongeren kwamen naar het Kralingse Bos in Rotterdam. Naast optredens van onder anderen Pink Floyd, Canned Heat, T. Rex en Jefferson Airplane zie je het publiek, de tenten en de sfeer van vrijheid. Er is ook aandacht voor drugs en reacties van buurtbewoners. Een uniek stukje Nederlandse popgeschiedenis.",
    "duur": 86,
-   "taal": "Engels en Nederlands"
+   "taal": "Engels en Nederlands",
+   "kort": "George Sluizer en Hans Jürgen Pohland filmden het Holland Pop Festival van 1970 in Kralingen, met Pink Floyd, Jefferson Airplane en Santana. Het Nederlandse Woodstock.",
+   "kort_en": "George Sluizer and Hans Jürgen Pohland filmed the 1970 Holland Pop Festival in Kralingen, with Pink Floyd, Jefferson Airplane and Santana. The Dutch Woodstock.",
+   "beschrijving_en": "Tens of thousands of young people came to the Kralingse Bos in Rotterdam. Besides performances by Pink Floyd, Canned Heat, T. Rex and Jefferson Airplane, among others, you see the crowd, the tents and the atmosphere of freedom. There is also attention for drugs and local residents' reactions. A unique piece of Dutch pop history.",
+   "onderwerp_en": "The 1970 Holland Pop Festival",
+   "taal_en": "English and Dutch"
   },
   {
    "lijst": "docu",
@@ -1208,9 +1298,14 @@
    "jaar": 2003,
    "genre": "familie",
    "onderwerp": "Een moeilijke jeugd en een zieke moeder",
-   "beschrijving": "Jonathan Caouette monteert twintig jaar aan homevideo's, foto's en opnames tot een portret van zijn jeugd en zijn psychisch zieke moeder.",
+   "beschrijving": "Caouette filmde zichzelf al als kind. Zijn moeder Renee kreeg als jonge vrouw elektroshocks en raakte daarna nooit meer echt hersteld. Hij groeide op bij pleeggezinnen en grootouders in Texas. Met goedkope software monteerde hij er een duizelingwekkende film van. Een persoonlijk en hartverscheurend werk.",
    "duur": 91,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Jonathan Caouette monteert twintig jaar homevideo's en foto's tot een portret van zijn jeugd en zijn psychisch zieke moeder. Rauw en uniek.",
+   "kort_en": "Jonathan Caouette edits twenty years of home videos and photos into a portrait of his childhood and his mentally ill mother. Raw and unique.",
+   "beschrijving_en": "Caouette filmed himself even as a child. His mother Renee received electroshock treatment as a young woman and never fully recovered. He grew up with foster families and grandparents in Texas. Using cheap software he edited it all into a dizzying film. A personal and heartbreaking work.",
+   "onderwerp_en": "A son and his mother",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1219,9 +1314,14 @@
    "jaar": 2005,
    "genre": "maatschappij/LHBTQ",
    "onderwerp": "Masculiene vrouwen in New York",
-   "beschrijving": "Daniel Peddle volgde zeven jaar lang zes masculiene lesbische vrouwen en transmannen in New York.",
+   "beschrijving": "De hoofdpersonen noemen zichzelf aggressives, een term uit de zwarte en Latijns-Amerikaanse queer scene. Ze vertellen over hun jeugd, familie, liefde, de ballroomscene en geweld. Een van hen zit in de gevangenis, een ander wordt model. Een vroeg en eerlijk portret van genderidentiteit buiten de gebaande paden.",
    "duur": 73,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Daniel Peddle volgde zeven jaar lang zes masculiene lesbische vrouwen en transmannen in New York. Over identiteit en overleven.",
+   "kort_en": "Daniel Peddle followed six masculine lesbian women and trans men in New York for seven years. About identity and survival.",
+   "beschrijving_en": "The subjects call themselves aggressives, a term from the Black and Latino queer scene. They talk about their childhood, family, love, the ballroom scene and violence. One of them is in prison, another becomes a model. An early and honest portrait of gender identity off the beaten track.",
+   "onderwerp_en": "Aggressives in New York",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1230,9 +1330,14 @@
    "jaar": 2011,
    "genre": "geschiedenis/politiek",
    "onderwerp": "De Black Power-beweging",
-   "beschrijving": "Göran Olsson monteert teruggevonden opnames van Zweedse journalisten over de Black Power-beweging, met onder anderen Angela Davis en Stokely Carmichael.",
+   "beschrijving": "Zweedse tv-makers reisden tussen 1967 en 1975 naar de VS en filmden leiders en gewone mensen. Olsson vond het materiaal terug in een archief. Hedendaagse stemmen als Erykah Badu, Questlove en Talib Kweli geven commentaar. Je ziet een beweging die strijdt tegen racisme en armoede. Een frisse kijk op een bekende geschiedenis.",
    "duur": 91,
-   "taal": "Engels en Zweeds"
+   "taal": "Engels en Zweeds",
+   "kort": "Göran Olsson monteert teruggevonden opnames van Zweedse journalisten over de Black Power-beweging in Amerika. Met Angela Davis en Stokely Carmichael.",
+   "kort_en": "Göran Olsson edits rediscovered footage by Swedish journalists about the Black Power movement in America. With Angela Davis and Stokely Carmichael.",
+   "beschrijving_en": "Swedish TV crews travelled to the US between 1967 and 1975 and filmed leaders and ordinary people. Olsson rediscovered the material in an archive. Contemporary voices such as Erykah Badu, Questlove and Talib Kweli provide commentary. You see a movement fighting racism and poverty. A fresh look at a familiar history.",
+   "onderwerp_en": "The Black Power movement",
+   "taal_en": "English and Swedish"
   },
   {
    "lijst": "docu",
@@ -1241,9 +1346,14 @@
    "jaar": 2022,
    "genre": "natuur/wetenschap",
    "onderwerp": "Vulkanologen Katia en Maurice Krafft",
-   "beschrijving": "Werner Herzog bouwt uit de spectaculaire beelden van het Franse vulkanologenechtpaar Krafft een eerbetoon aan hun leven en werk.",
+   "beschrijving": "Katia en Maurice Krafft reisden de wereld rond om vulkanen zo dicht mogelijk te filmen. Herzog gebruikt hun beelden van lavastromen en aswolken, en vooral hun films over de slachtoffers van vulkaanrampen. Zij wilden overheden overtuigen om mensen op tijd te evacueren. Herzog vertelt zelf, met muziek die het spektakel nog groter maakt.",
    "duur": 84,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Werner Herzog bouwt uit de spectaculaire beelden van het Franse vulkanologenechtpaar Krafft een eerbetoon aan hun leven. Zij stierven in 1991 bij een uitbarsting.",
+   "kort_en": "Werner Herzog builds a tribute to the French volcanologist couple Krafft from their spectacular footage. They died in an eruption in 1991.",
+   "beschrijving_en": "Katia and Maurice Krafft travelled the world filming volcanoes as close as possible. Herzog uses their footage of lava flows and ash clouds, and especially their films about the victims of volcanic disasters. They wanted to persuade governments to evacuate people in time. Herzog narrates, with music that makes the spectacle even grander.",
+   "onderwerp_en": "Volcanologists Katia and Maurice Krafft",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1252,9 +1362,14 @@
    "jaar": 1978,
    "genre": "natuur",
    "onderwerp": "Een vossenfamilie op Hokkaido",
-   "beschrijving": "Japanse natuurfilm over een jaar uit het leven van een familie roodvossen op het noordelijke eiland Hokkaido. Bevat harde natuurbeelden.",
+   "beschrijving": "Koreyoshi Kurahara volgt de vossen door de seizoenen, van de geboorte van de jongen tot hun eerste winter alleen. De natuur is mooi, maar ook wreed. Sommige jongen overleven het niet. De film was in Japan een groot bioscoopsucces. Gesproken in het Japans.",
    "duur": 90,
-   "taal": "Japans"
+   "taal": "Japans",
+   "kort": "Een jaar uit het leven van een familie roodvossen op het Japanse eiland Hokkaido. Een klassieke natuurfilm met harde beelden.",
+   "kort_en": "A year in the life of a family of red foxes on the Japanese island of Hokkaido. A classic nature film with harsh scenes.",
+   "beschrijving_en": "Koreyoshi Kurahara follows the foxes through the seasons, from the birth of the cubs to their first winter alone. Nature is beautiful but also cruel. Some of the cubs do not survive. The film was a huge box-office hit in Japan. In Japanese.",
+   "onderwerp_en": "Red foxes on Hokkaido",
+   "taal_en": "Japanese"
   },
   {
    "lijst": "docu",
@@ -1263,9 +1378,14 @@
    "jaar": 2003,
    "genre": "natuur/cultuur",
    "onderwerp": "Nomaden in de Gobiwoestijn",
-   "beschrijving": "Een nomadenfamilie in de Mongoolse Gobi haalt een muzikant erbij voor een ritueel, om een kameelmoeder haar verstoten jong te laten accepteren.",
+   "beschrijving": "Byambasuren Davaa en Luigi Falorni filmden een familie tijdens het kalfseizoen. Na een zware geboorte wil een kameel haar witte jong niet laten drinken. De familie stuurt twee jongens naar de stad om een vioolspeler te halen voor een oud ritueel. Half documentaire, half verhaal. Genomineerd voor een Oscar.",
    "duur": 87,
-   "taal": "Mongools"
+   "taal": "Mongools",
+   "kort": "Een nomadenfamilie in de Mongoolse Gobi haalt een muzikant erbij om een kameelmoeder haar verstoten jong te laten accepteren. Mooi en ontroerend.",
+   "kort_en": "A nomadic family in the Mongolian Gobi brings in a musician so a mother camel will accept her rejected calf. Beautiful and moving.",
+   "beschrijving_en": "Byambasuren Davaa and Luigi Falorni filmed a family during the calving season. After a difficult birth a camel refuses to let her white calf drink. The family sends two boys to town to fetch a violinist for an ancient ritual. Half documentary, half story. Nominated for an Oscar.",
+   "onderwerp_en": "A camel ritual in Mongolia",
+   "taal_en": "Mongolian"
   },
   {
    "lijst": "docu",
@@ -1274,9 +1394,14 @@
    "jaar": 2007,
    "genre": "maatschappij/economie",
    "onderwerp": "De cannabisindustrie",
-   "beschrijving": "Brett Harvey onderzoekt de illegale wietindustrie in Canada en de VS, en de economie en politiek rond het verbod.",
+   "beschrijving": "Journalist Adam Scorgie interviewt telers, politieagenten, artsen en economen. Hij laat zien hoe groot de wietmarkt in British Columbia is en wie er profiteert van het verbod. De film gaat ook in op de geschiedenis van het verbod in de VS. Duidelijk van standpunt, maar met veel informatie.",
    "duur": 104,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Brett Harvey onderzoekt de illegale wietindustrie in Canada en de VS, en de economie en politiek rond het verbod. Uitgesproken voor legalisering.",
+   "kort_en": "Brett Harvey investigates the illegal cannabis industry in Canada and the US, and the economics and politics around prohibition. Openly pro-legalisation.",
+   "beschrijving_en": "Journalist Adam Scorgie interviews growers, police officers, doctors and economists. He shows how big the cannabis market in British Columbia is and who profits from prohibition. The film also looks at the history of the ban in the US. Clear in its stance, but full of information.",
+   "onderwerp_en": "The cannabis industry",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1285,9 +1410,14 @@
    "jaar": 2004,
    "genre": "natuur/wetenschap",
    "onderwerp": "Een luchtschip boven het regenwoud van Guyana",
-   "beschrijving": "Werner Herzog reist mee met ingenieur Graham Dorrington, die met een zelfgebouwd heliumluchtschip over het oerwoud van Guyana wil zweven.",
+   "beschrijving": "Dorrington ontwierp een klein luchtschip om de boomtoppen te onderzoeken. Jaren eerder kwam bij een eerdere poging een cameraman om, iets wat hem blijft achtervolgen. Bij de Kaieteurwatervallen filmt Herzog ook gierzwaluwen die achter het water nestelen. Een rustige, mooie film over dromen en verlies.",
    "duur": 88,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Werner Herzog reist mee met ingenieur Graham Dorrington, die met een zelfgebouwd heliumluchtschip over het oerwoud van Guyana wil zweven. Dromerig en tragisch.",
+   "kort_en": "Werner Herzog travels with engineer Graham Dorrington, who wants to float over the Guyana rainforest in a home-built helium airship. Dreamy and tragic.",
+   "beschrijving_en": "Dorrington designed a small airship to explore the treetops. Years earlier a cameraman died during a previous attempt, which still haunts him. At the Kaieteur Falls Herzog also films swifts that nest behind the water. A quiet, beautiful film about dreams and loss.",
+   "onderwerp_en": "An airship over the Guyana rainforest",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1296,9 +1426,14 @@
    "jaar": 2015,
    "genre": "familie",
    "onderwerp": "Broers die opgroeiden in een flat in Manhattan",
-   "beschrijving": "Zes broers die door hun vader jarenlang in een New Yorkse flat werden gehouden, leren de wereld kennen via films die ze naspelen.",
+   "beschrijving": "De gebroeders Angulo mochten bijna nooit naar buiten. Ze keken duizenden films en speelden ze na met zelfgemaakte kostuums, van Reservoir Dogs tot The Dark Knight. Crystal Moselle ontmoette ze toen ze net voor het eerst de straat op gingen. Een bijzonder verhaal over isolatie, verbeelding en vrijheid.",
    "duur": 90,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Zes broers werden door hun vader jarenlang in een New Yorkse flat gehouden. Ze leerden de wereld kennen via films die ze naspeelden.",
+   "kort_en": "Six brothers were kept in a New York flat by their father for years. They learned about the world through films they re-enacted.",
+   "beschrijving_en": "The Angulo brothers were almost never allowed outside. They watched thousands of films and re-enacted them with home-made costumes, from Reservoir Dogs to The Dark Knight. Crystal Moselle met them just as they started going out into the street. A remarkable story about isolation, imagination and freedom.",
+   "onderwerp_en": "The Angulo brothers",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1307,9 +1442,14 @@
    "jaar": 1997,
    "genre": "wetenschap",
    "onderwerp": "Achtbanen en attracties",
-   "beschrijving": "IMAX-film over het ontwerp en de techniek achter achtbanen en andere attracties, plus beelden achter de schermen. Een VHS-opname.",
+   "beschrijving": "Ben Stassen laat zien hoe achtbanen worden ontworpen en hoe ze werken, van de oude houten banen tot de snelste van de jaren negentig. Je ziet ook simulatoren en filmattracties achter de schermen. Deze upload is een VHS-opname, dus de kwaliteit is beperkt. Leuk voor liefhebbers van pretparken.",
    "duur": 45,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Een IMAX-film over de techniek achter achtbanen en andere attracties. Met veel ritjes vanaf de voorste rij.",
+   "kort_en": "An IMAX film about the engineering behind roller coasters and other rides. With lots of front-row rides.",
+   "beschrijving_en": "Ben Stassen shows how roller coasters are designed and how they work, from old wooden coasters to the fastest of the 1990s. You also see simulators and film rides behind the scenes. This upload is a VHS recording, so quality is limited. Fun for theme park fans.",
+   "onderwerp_en": "Roller coasters",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1318,9 +1458,14 @@
    "jaar": 2016,
    "genre": "true crime/geschiedenis",
    "onderwerp": "De schietpartij op de Universiteit van Texas in 1966",
-   "beschrijving": "Keith Maitland reconstrueert met animatie en archiefbeelden de schietpartij vanaf de toren van de universiteit van Austin in 1966, vanuit de ogen van overlevenden.",
+   "beschrijving": "Keith Maitland laat acteurs de woorden van overlevenden inspreken in geanimeerde scènes, die geleidelijk overgaan in echte beelden. Je volgt een zwangere studente die werd geraakt, een student die haar hielp en agenten die de toren op gingen. De dader krijgt bewust weinig aandacht. Een aangrijpende film over moed en trauma.",
    "duur": 82,
-   "taal": "Engels (Portugese ondertitels)"
+   "taal": "Engels (Portugese ondertitels)",
+   "kort": "Een reconstructie van de schietpartij vanaf de toren van de universiteit van Austin in 1966, met animatie en archiefbeelden. Gezien door de ogen van ooggetuigen.",
+   "kort_en": "A reconstruction of the 1966 shooting from the University of Texas tower in Austin, using animation and archive footage. Seen through the eyes of witnesses.",
+   "beschrijving_en": "Keith Maitland has actors voice survivors' words in animated scenes that gradually give way to real footage. You follow a pregnant student who was shot, a student who helped her and police officers who went up the tower. The gunman is deliberately given little attention. A moving film about courage and trauma.",
+   "onderwerp_en": "The 1966 Austin tower shooting",
+   "taal_en": "English; Portuguese subtitles"
   },
   {
    "lijst": "docu",
@@ -1329,9 +1474,14 @@
    "jaar": 2020,
    "genre": "politiek",
    "onderwerp": "Zwarte conservatieven in de VS",
-   "beschrijving": "Zwarte Amerikaanse conservatieven vertellen waarom zij afwijken van de politieke voorkeur van de meeste zwarte Amerikanen. Een uitgesproken rechtse film.",
+   "beschrijving": "Gemaakt door radiopresentator Larry Elder en regisseur Justin Malone. Bekende conservatieven als Candace Owens en Allen West vertellen over hun ervaringen en hun kritiek op de Democratische partij. De titel verwijst naar het scheldwoord dat ze vaak naar hun hoofd krijgen. De film is eenzijdig en laat tegenstanders nauwelijks aan het woord.",
    "duur": 111,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Zwarte Amerikaanse conservatieven vertellen waarom zij afwijken van de politieke voorkeur van de meeste zwarte Amerikanen. Een uitgesproken rechtse film.",
+   "kort_en": "Black American conservatives explain why they differ from the political preferences of most Black Americans. An outspokenly right-wing film.",
+   "beschrijving_en": "Made by radio host Larry Elder and director Justin Malone. Well-known conservatives such as Candace Owens and Allen West talk about their experiences and their criticism of the Democratic Party. The title refers to the insult often hurled at them. The film is one-sided and gives opponents little say.",
+   "onderwerp_en": "Black conservatives",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1340,9 +1490,14 @@
    "jaar": 2014,
    "genre": "sport",
    "onderwerp": "Klimmers in Yosemite",
-   "beschrijving": "De geschiedenis van de rotsklimcultuur in Yosemite, van de pioniers in de jaren vijftig tot de vrije klimmers van nu.",
+   "beschrijving": "Nick Rosen, Peter Mortimer en Josh Lowell vertellen over generaties klimmers die in Camp 4 woonden en de grote wanden beklommen. Van Royal Robbins en Warren Harding tot de Stonemasters en Alex Honnold. Ze leefden arm, rebelleerden tegen de parkwachters en zochten steeds grotere risico's. Vol archiefbeelden en duizelingwekkende shots.",
    "duur": 85,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "De geschiedenis van de rotsklimcultuur in Yosemite, van de pioniers in de jaren vijftig tot de vrije klimmers van nu. Spectaculair en grappig.",
+   "kort_en": "The history of rock climbing culture in Yosemite, from the 1950s pioneers to today's free climbers. Spectacular and funny.",
+   "beschrijving_en": "Nick Rosen, Peter Mortimer and Josh Lowell tell the story of generations of climbers who lived in Camp 4 and scaled the big walls. From Royal Robbins and Warren Harding to the Stonemasters and Alex Honnold. They lived poor, rebelled against the park rangers and sought ever bigger risks. Full of archive footage and dizzying shots.",
+   "onderwerp_en": "Climbing in Yosemite",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1351,9 +1506,14 @@
    "jaar": 2024,
    "genre": "maatschappij/gezondheid",
    "onderwerp": "Heksen, vrouwen en postnatale psychose",
-   "beschrijving": "Elizabeth Sankey verbindt haar eigen postnatale psychose met de geschiedenis van vrouwen die als heks werden vervolgd en de manier waarop film heksen verbeeldt.",
+   "beschrijving": "Na de geboorte van haar zoon raakte Sankey in een zware psychose. Ze laat zien hoe vrouwen met zulke klachten vroeger als heks werden gezien, en hoe filmheksen vaak moeders zijn die tekortschieten. Ze praat met andere moeders en artsen. Een film die een taboe doorbreekt en tegelijk filmgeschiedenis is.",
    "duur": 90,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Elizabeth Sankey verbindt haar eigen postnatale psychose met de geschiedenis van heksenvervolging en hoe films heksen tonen. Persoonlijk en scherp.",
+   "kort_en": "Elizabeth Sankey links her own postpartum psychosis with the history of witch persecution and how films portray witches. Personal and sharp.",
+   "beschrijving_en": "After her son's birth Sankey fell into severe psychosis. She shows how women with such symptoms were once seen as witches, and how film witches are often mothers who fall short. She talks to other mothers and doctors. A film that breaks a taboo and is film history at the same time.",
+   "onderwerp_en": "Postpartum psychosis and witches",
+   "taal_en": "English"
   },
   {
    "id": "6wgFliyJ4Bk",
@@ -1362,9 +1522,14 @@
    "lijst": "muziek",
    "genre": "Hiphop",
    "onderwerp": "Rapper Yung Lean",
-   "beschrijving": "Portret van de Zweedse rapper Yung Lean, die als tiener wereldberoemd werd en worstelde met roem, drugs en zijn mentale gezondheid. Via Noisey.",
+   "beschrijving": "Henrik Burman volgt Jonatan Leandoer Håstad van zijn eerste nummers in Stockholm tot tournees in Amerika. Na een psychose en de dood van een bekende rond zijn team moest hij opnieuw beginnen. Zijn ouders en vrienden vertellen openhartig mee. Via het kanaal van Noisey.",
    "duur": 123,
-   "taal": "Zweeds en Engels"
+   "taal": "Zweeds en Engels",
+   "kort": "De Zweedse rapper Yung Lean werd als tiener wereldberoemd via internet en worstelde daarna met roem, drugs en zijn mentale gezondheid. Eerlijk en duister.",
+   "kort_en": "Swedish rapper Yung Lean became world-famous online as a teenager and then struggled with fame, drugs and his mental health. Honest and dark.",
+   "beschrijving_en": "Henrik Burman follows Jonatan Leandoer Håstad from his first tracks in Stockholm to tours in America. After a psychosis and a death in his circle he had to start over. His parents and friends talk openly. Via Noisey's channel.",
+   "onderwerp_en": "Rapper Yung Lean",
+   "taal_en": "Swedish and English"
   },
   {
    "lijst": "docu",
@@ -1373,9 +1538,14 @@
    "jaar": 2019,
    "genre": "Nederlands/geschiedenis",
    "onderwerp": "Een Indonesische kindermeid in Nederland",
-   "beschrijving": "Sandra Beerends vertelt met alleen archiefbeelden het verhaal van Alima, een Indonesische baboe die met haar Nederlandse familie naar Nederland reist.",
+   "beschrijving": "Alima is een verzonnen personage, gebaseerd op echte verhalen van baboes. Haar stem leidt je door beelden van Nederlands-Indië en Nederland in de jaren twintig en dertig. Zo krijg je de koloniale tijd te zien vanuit iemand die zelden aan het woord kwam. Mooi gemonteerd en sterk verteld, in het Nederlands en Indonesisch.",
    "duur": 78,
-   "taal": "Nederlands en Indonesisch"
+   "taal": "Nederlands en Indonesisch",
+   "kort": "Sandra Beerends vertelt met alleen archiefbeelden het verhaal van Alima, een Indonesische baboe die met haar Nederlandse familie naar Nederland reist. Over koloniale verhoudingen.",
+   "kort_en": "Using only archive footage, Sandra Beerends tells the story of Alima, an Indonesian nanny who travels to the Netherlands with her Dutch family. About colonial relationships.",
+   "beschrijving_en": "Alima is a fictional character based on real accounts of baboes. Her voice guides you through footage of the Dutch East Indies and the Netherlands in the 1920s and 1930s. You see the colonial era from the perspective of someone who rarely had a voice. Beautifully edited and powerfully told, in Dutch and Indonesian.",
+   "onderwerp_en": "An Indonesian nanny in the colonial era",
+   "taal_en": "Dutch and Indonesian"
   },
   {
    "lijst": "docu",
