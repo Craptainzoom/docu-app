@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-23 12:36",
+"versie": "2026-12-23 12:39",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -4656,7 +4656,7 @@
 "lijst": "muziek",
 "genre": "Indie/Madchester",
 "onderwerp": "The Stone Roses",
-"beschrijving": "Shane Meadows volgt de reünie van The Stone Roses.",
+"beschrijving": "Meadows mixt de repetities en het gratis concert in Warrington met archief van de band in hun gloriejaren eind jaren tachtig in Manchester. Ian Brown, John Squire, Mani en Reni spelen na zestien jaar weer samen. Fans vertellen wat de muziek voor hen betekent. Het hoogtepunt is het grote concert in Heaton Park.",
 "duur": 96,
 "imdb": 7.2,
 "rt": 77,
@@ -4665,7 +4665,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Regisseur en superfan Shane Meadows volgt de reünie van The Stone Roses in 2012. Een liefdesverklaring aan een band die een generatie vormde.",
+"kort_en": "Director and superfan Shane Meadows follows The Stone Roses' 2012 reunion. A love letter to a band that shaped a generation.",
+"beschrijving_en": "Meadows mixes the rehearsals and the free show in Warrington with archive footage of the band in their late-1980s heyday in Manchester. Ian Brown, John Squire, Mani and Reni play together again after sixteen years. Fans talk about what the music means to them. The highlight is the huge concert in Heaton Park.",
+"onderwerp_en": "The Stone Roses reunion",
+"taal_en": "English"
 },
 {
 "id": "UtfXA6yg0MQ",
@@ -4674,7 +4679,7 @@
 "lijst": "muziek",
 "genre": "Britpop/rock",
 "onderwerp": "Liam Gallagher",
-"beschrijving": "Liam Gallagher tijdens zijn solocarrière en de aanloop naar zijn comebackconcert.",
+"beschrijving": "Charlie Lightening en Gavin Fitzgerald volgen Liam terwijl hij aan zijn eerste soloalbum werkt en weer de podia op gaat. Hij praat openhartig over zijn scheiding, het failliet van zijn kledingmerk en de ruzie met zijn broer Noel. Zijn zoons en zijn partner Debbie Gwyther komen ook in beeld. Grappig en eerlijker dan je zou verwachten.",
 "duur": 85,
 "imdb": 7.0,
 "rt": 63,
@@ -4683,7 +4688,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Na het einde van Oasis zit Liam Gallagher aan de grond. De film volgt zijn terugkeer als soloartiest.",
+"kort_en": "After Oasis split, Liam Gallagher hits rock bottom. The film follows his comeback as a solo artist.",
+"beschrijving_en": "Charlie Lightening and Gavin Fitzgerald follow Liam as he works on his first solo album and returns to the stage. He talks frankly about his divorce, the collapse of his clothing brand and the feud with his brother Noel. His sons and his partner Debbie Gwyther also appear. Funny and more honest than you'd expect.",
+"onderwerp_en": "Liam Gallagher",
+"taal_en": "English"
 },
 {
 "id": "6LB8j7ndOsA",
@@ -4692,7 +4702,7 @@
 "lijst": "muziek",
 "genre": "Punk",
 "onderwerp": "The Damned",
-"beschrijving": "Wes Orshoski over The Damned, een van de eerste Britse punkbands.",
+"beschrijving": "Wes Orshoski, die ook Lemmy maakte, volgt de band op tournee en spreekt met oud-leden die al jaren niet met elkaar praten. Captain Sensible en Dave Vanian vertellen over de begintijd in Londen en hun veranderende stijl. Muzikanten als Chrissie Hynde en Mick Jones vertellen over hun invloed. Een eerbetoon aan een ondergewaardeerde band.",
 "duur": 110,
 "imdb": 7.1,
 "rt": 100,
@@ -4701,7 +4711,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "The Damned bracht de eerste Britse punksingle uit, maar bleef altijd in de schaduw van de Sex Pistols en The Clash. Over een band vol ruzie en humor.",
+"kort_en": "The Damned released the first British punk single but always stayed in the shadow of the Sex Pistols and The Clash. About a band full of fights and humour.",
+"beschrijving_en": "Wes Orshoski, who also made Lemmy, follows the band on tour and talks to former members who haven't spoken to each other in years. Captain Sensible and Dave Vanian talk about the early days in London and their changing style. Musicians such as Chrissie Hynde and Mick Jones talk about their influence. A tribute to an underrated band.",
+"onderwerp_en": "The Damned",
+"taal_en": "English"
 },
 {
 "id": "98JbY3oO1Fc",
@@ -4710,7 +4725,7 @@
 "lijst": "muziek",
 "genre": "Punk/grunge",
 "onderwerp": "L7",
-"beschrijving": "De opkomst, val en terugkeer van de punkband L7.",
+"beschrijving": "Sarah Price gebruikt honderden uren aan beelden die de band zelf opnam. L7 stond bekend om hun stunts, zoals een tampon die het publiek in vloog op het festival in Reading. Ze richtten ook Rock for Choice op, voor abortusrechten. De film laat zien hoe ze werden genegeerd door de industrie en uiteindelijk terugkwamen.",
 "duur": 87,
 "imdb": 7.4,
 "rt": null,
@@ -4719,7 +4734,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "De rise, fall en terugkeer van L7, de vrouwenband die in de jaren negentig grunge en punk een stuk wilder maakte. Vol eigen archiefbeelden.",
+"kort_en": "The rise, fall and return of L7, the women's band that made 1990s grunge and punk a whole lot wilder. Full of their own archive footage.",
+"beschrijving_en": "Sarah Price uses hundreds of hours of footage the band shot themselves. L7 were known for their stunts, such as a tampon thrown into the crowd at the Reading festival. They also founded Rock for Choice, for abortion rights. The film shows how the industry ignored them and how they eventually came back.",
+"onderwerp_en": "L7",
+"taal_en": "English"
 },
 {
 "id": "dHnWUXGC2WQ",
@@ -4728,7 +4748,7 @@
 "lijst": "muziek",
 "genre": "Rock (Mexico)",
 "onderwerp": "Molotov",
-"beschrijving": "De Mexicaanse rockband Molotov en de politieke en sociale lading van hun muziek.",
+"beschrijving": "Olallo Rubio combineert interviews met de band met archief over de Mexicaanse politiek, van het bloedbad van Tlatelolco in 1968 tot de verkiezingsfraude. Molotov werd bekend met het album Dónde jugarán las niñas? en nummers vol vloeken en kritiek. De film is net zo brutaal als de band. Gesproken in het Spaans.",
 "duur": 104,
 "imdb": 7.7,
 "rt": null,
@@ -4737,7 +4757,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "De Mexicaanse band Molotov maakte rock met harde politieke teksten. De film laat zien hoe hun muziek samenhangt met de geschiedenis van Mexico.",
+"kort_en": "Mexican band Molotov made rock with harsh political lyrics. The film shows how their music is tied to Mexico's history.",
+"beschrijving_en": "Olallo Rubio combines interviews with the band with archive footage of Mexican politics, from the 1968 Tlatelolco massacre to election fraud. Molotov became famous with the album Dónde jugarán las niñas? and songs full of swearing and criticism. The film is as brash as the band. In Spanish.",
+"onderwerp_en": "Mexican band Molotov",
+"taal_en": "Spanish"
 },
 {
 "id": "7N6zWFeXpOM",
@@ -4746,7 +4771,7 @@
 "lijst": "muziek",
 "genre": "Punk",
 "onderwerp": "Rock Against Racism",
-"beschrijving": "Hoe punk en reggae samenkwamen in Rock Against Racism in Groot-Brittannië eind jaren zeventig.",
+"beschrijving": "Na racistische uitspraken van Eric Clapton richtten activisten Rock Against Racism op. Rubika Shah laat oprichter Red Saunders en anderen vertellen hoe ze een fanzine maakten en concerten organiseerden tegen het opkomende National Front. Het hoogtepunt is het concert in Victoria Park in 1978 met The Clash, Steel Pulse en X-Ray Spex. Actueel en energiek.",
 "duur": 80,
 "imdb": 7.2,
 "rt": 100,
@@ -4755,7 +4780,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Eind jaren zeventig bundelden punk- en reggaemuzikanten de krachten tegen racisme in Groot-Brittannië. Het verhaal van Rock Against Racism.",
+"kort_en": "In the late 1970s punk and reggae musicians joined forces against racism in Britain. The story of Rock Against Racism.",
+"beschrijving_en": "After racist remarks by Eric Clapton, activists founded Rock Against Racism. Rubika Shah lets founder Red Saunders and others describe how they made a fanzine and organised concerts against the rising National Front. The highlight is the 1978 concert in Victoria Park with The Clash, Steel Pulse and X-Ray Spex. Timely and energetic.",
+"onderwerp_en": "Rock Against Racism",
+"taal_en": "English"
 },
 {
 "id": "R14BYfwjEIY",
@@ -4764,7 +4794,7 @@
 "lijst": "muziek",
 "genre": "Techno",
 "onderwerp": "Iraanse dj's",
-"beschrijving": "Twee dj's in Teheran proberen techno te draaien onder het Iraanse regime.",
+"beschrijving": "Anoosh en Arash, samen Blade & Beard, werken in een land waar dansmuziek verboden is. Susanne Regina Meures filmde deels heimelijk met verborgen camera's. Je ziet hoe ze een feest in de woestijn houden en vergeefs toestemming vragen bij het ministerie. Als ze naar Zürich mogen, moeten ze beslissen of ze terugkeren. Spannend en ontroerend.",
 "duur": 84,
 "imdb": 7.2,
 "rt": null,
@@ -4773,7 +4803,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "dance"
+"muziekgenre": "dance",
+"kort": "Twee dj's in Teheran organiseren illegale technofeesten en proberen een album uit te brengen. Dan krijgen ze een uitnodiging voor een festival in Zwitserland.",
+"kort_en": "Two DJs in Tehran organise illegal techno parties and try to release an album. Then they are invited to a festival in Switzerland.",
+"beschrijving_en": "Anoosh and Arash, together Blade & Beard, work in a country where dance music is banned. Susanne Regina Meures filmed partly in secret with hidden cameras. You see them throw a party in the desert and fruitlessly seek permission at the ministry. When they get to go to Zurich, they have to decide whether to return. Gripping and moving.",
+"onderwerp_en": "Techno DJs in Iran",
+"taal_en": "Persian and English"
 },
 {
 "id": "HZf13NUKdmQ",
@@ -4782,7 +4817,7 @@
 "lijst": "muziek",
 "genre": "Metal",
 "onderwerp": "Wacken",
-"beschrijving": "De inwoners van het dorpje Wacken en het jaarlijkse metalfestival Wacken Open Air.",
+"beschrijving": "Sung-Hyung Cho, een Koreaanse regisseur die in Duitsland woont, filmde het dagelijks leven in Wacken in de weken voor het festival. Boeren, kerkgangers en een jonge vrouw met grote dromen vertellen over hun dorp. Als de fans komen, blijkt iedereen er zijn eigen kijk op te hebben. Grappig en liefdevol, met een prachtig contrast tussen rust en herrie.",
 "duur": 91,
 "imdb": 7.1,
 "rt": null,
@@ -4791,7 +4826,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "metal"
+"muziekgenre": "metal",
+"kort": "Elk jaar komen tienduizenden metalfans naar het Duitse dorpje Wacken. Hoe vinden de boeren en dorpsbewoners dat?",
+"kort_en": "Every year tens of thousands of metal fans descend on the German village of Wacken. What do the farmers and villagers think of it?",
+"beschrijving_en": "Sung-Hyung Cho, a Korean director living in Germany, filmed everyday life in Wacken in the weeks before the festival. Farmers, churchgoers and a young woman with big dreams talk about their village. When the fans arrive, everyone turns out to have their own view of it. Funny and affectionate, with a lovely contrast between calm and noise.",
+"onderwerp_en": "The village of Wacken",
+"taal_en": "German"
 },
 {
 "id": "5vTNx7-bM1A",
@@ -4800,7 +4840,7 @@
 "lijst": "muziek",
 "genre": "Wereldmuziek",
 "onderwerp": "Jonny Greenwood / Rajasthan",
-"beschrijving": "Paul Thomas Anderson filmt Jonny Greenwood tijdens opnames met Shye Ben Tzur en muzikanten in Rajasthan.",
+"beschrijving": "Greenwood werkte met de Israëlische componist Shye Ben Tzur en het Rajasthan Express-ensemble aan het album Junun. Anderson filmde de sessies in het Mehrangarh-fort in Jodhpur, met een drone boven de stad en duiven die door de ramen vliegen. Er is nauwelijks gesproken tekst, alleen muziek. Een sfeervolle film voor wie van wereldmuziek houdt.",
 "duur": 54,
 "imdb": 7.3,
 "rt": 100,
@@ -4809,7 +4849,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "wereld"
+"muziekgenre": "wereld",
+"kort": "Paul Thomas Anderson filmt Radiohead-gitarist Jonny Greenwood bij opnames met Indiase muzikanten in een fort in Rajasthan. Een kort, betoverend werk.",
+"kort_en": "Paul Thomas Anderson films Radiohead guitarist Jonny Greenwood recording with Indian musicians in a fort in Rajasthan. A short, enchanting work.",
+"beschrijving_en": "Greenwood worked with Israeli composer Shye Ben Tzur and the Rajasthan Express ensemble on the album Junun. Anderson filmed the sessions in the Mehrangarh Fort in Jodhpur, with a drone above the city and pigeons flying through the windows. There is hardly any speech, just music. An atmospheric film for lovers of world music.",
+"onderwerp_en": "Recording Junun in Rajasthan",
+"taal_en": "English"
 },
 {
 "id": "Lsrv14yJMOs",
@@ -4818,7 +4863,7 @@
 "lijst": "muziek",
 "genre": "Rock/concertfilm",
 "onderwerp": "The Band",
-"beschrijving": "Martin Scorsese filmt het afscheidsconcert van The Band in 1976, met veel gasten.",
+"beschrijving": "Op Thanksgiving speelde The Band hun laatste concert in Winterland in San Francisco. Scorsese filmde met zeven 35mm-camera's, wat toen ongebruikelijk was. Tussen de nummers vertellen de bandleden over hun zestien jaar op de weg. Gasten als Muddy Waters, Eric Clapton en Neil Diamond doen mee. Een feestelijke en weemoedige film.",
 "duur": 119,
 "imdb": 8.1,
 "rt": 98,
@@ -4827,7 +4872,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Martin Scorsese filmt het afscheidsconcert van The Band in 1976, met Bob Dylan, Joni Mitchell, Neil Young en Van Morrison. Een van de mooiste concertfilms ooit.",
+"kort_en": "Martin Scorsese films The Band's 1976 farewell concert, with Bob Dylan, Joni Mitchell, Neil Young and Van Morrison. One of the finest concert films ever.",
+"beschrijving_en": "On Thanksgiving, The Band played their final concert at Winterland in San Francisco. Scorsese filmed it with seven 35mm cameras, unusual at the time. Between songs the band members talk about their sixteen years on the road. Guests such as Muddy Waters, Eric Clapton and Neil Diamond join in. A festive and wistful film.",
+"onderwerp_en": "The Band's farewell concert",
+"taal_en": "English"
 },
 {
 "id": "DgwVigwNojE",
@@ -4836,7 +4886,7 @@
 "lijst": "muziek",
 "genre": "Soul/pop",
 "onderwerp": "Achtergrondzangers",
-"beschrijving": "Morgan Neville over achtergrondzangers die vlak bij de roem stonden maar zelf zelden doorbraken.",
+"beschrijving": "Morgan Neville spreekt met Darlene Love, Merry Clayton, Lisa Fischer en anderen die zongen voor de Rolling Stones, David Bowie en Ray Charles. Clayton vertelt hoe ze midden in de nacht Gimme Shelter inzong. Sommigen probeerden een eigen carrière, met wisselend succes. Ook Mick Jagger, Bruce Springsteen en Sting komen aan het woord.",
 "duur": 91,
 "imdb": 7.4,
 "rt": 99,
@@ -4845,7 +4895,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "soul"
+"muziekgenre": "soul",
+"kort": "Achtergrondzangeressen zongen op de grootste hits, maar stonden zelden zelf in de schijnwerpers. Een Oscarwinnaar vol prachtige stemmen.",
+"kort_en": "Backing singers sang on the biggest hits but rarely stood in the spotlight themselves. An Oscar winner full of wonderful voices.",
+"beschrijving_en": "Morgan Neville talks to Darlene Love, Merry Clayton, Lisa Fischer and others who sang for the Rolling Stones, David Bowie and Ray Charles. Clayton describes recording Gimme Shelter in the middle of the night. Some tried a solo career, with mixed success. Mick Jagger, Bruce Springsteen and Sting also speak.",
+"onderwerp_en": "Backing singers",
+"taal_en": "English"
 },
 {
 "id": "4VXvAQEZlPc",
@@ -4854,7 +4909,7 @@
 "lijst": "docu",
 "genre": "kunst/biografie",
 "onderwerp": "R. Crumb",
-"beschrijving": "Terry Zwigoff over striptekenaar Robert Crumb en zijn familie; Crumb is ook een groot liefhebber van oude blues en jazz.",
+"beschrijving": "Crumb werd in de jaren zestig bekend met Fritz the Cat en Keep on Truckin'. Zwigoff laat zijn tekeningen zien, die vaak seksueel en controversieel zijn, en laat critici en ex-vriendinnen aan het woord. Het meest indrukwekkend zijn de broers Charles en Max, die met grote psychische problemen leven. Crumb is ook een verzamelaar van oude blues- en jazzplaten.",
 "duur": 120,
 "imdb": 8.0,
 "rt": 95,
@@ -4863,7 +4918,12 @@
 "onderwerpen": [
 "kunst",
 "mensen"
-]
+],
+"kort": "Striptekenaar Robert Crumb en zijn zeer bijzondere familie, gefilmd door zijn vriend Terry Zwigoff. Grappig, schokkend en diep triest.",
+"kort_en": "Cartoonist Robert Crumb and his very peculiar family, filmed by his friend Terry Zwigoff. Funny, shocking and deeply sad.",
+"beschrijving_en": "Crumb became famous in the 1960s with Fritz the Cat and Keep on Truckin'. Zwigoff shows his drawings, often sexual and controversial, and lets critics and ex-girlfriends speak. Most striking are his brothers Charles and Max, who live with serious mental illness. Crumb is also a collector of old blues and jazz records.",
+"onderwerp_en": "Cartoonist Robert Crumb",
+"taal_en": "English"
 },
 {
 "id": "ycAJZzKVvIw",
@@ -4872,7 +4932,7 @@
 "lijst": "muziek",
 "genre": "Pop/soul",
 "onderwerp": "Whitney Houston",
-"beschrijving": "Kevin Macdonald over het leven en de dood van Whitney Houston.",
+"beschrijving": "Kevin Macdonald volgt Houston van het gospelkoor in New Jersey tot wereldster met The Bodyguard. Hij spreekt met haar familie, haar ex-man Bobby Brown en medewerkers. Haar verslaving en de druk van haar omgeving komen uitgebreid aan bod. De film onthult dat ze als kind werd misbruikt door een familielid. Pijnlijk en eerlijk.",
 "duur": 105,
 "imdb": 7.3,
 "rt": 88,
@@ -4881,7 +4941,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "pop"
+"muziekgenre": "pop",
+"kort": "Het leven en de dood van Whitney Houston, met een onthulling over haar jeugd die veel verklaart. Gemaakt met medewerking van haar familie.",
+"kort_en": "The life and death of Whitney Houston, with a revelation about her childhood that explains a lot. Made with her family's cooperation.",
+"beschrijving_en": "Kevin Macdonald follows Houston from the gospel choir in New Jersey to global stardom with The Bodyguard. He talks to her family, her ex-husband Bobby Brown and colleagues. Her addiction and the pressure from those around her are covered in depth. The film reveals that she was abused as a child by a relative. Painful and honest.",
+"onderwerp_en": "Whitney Houston",
+"taal_en": "English"
 },
 {
 "id": "SXsfLUQ8QhM",
@@ -4890,7 +4955,7 @@
 "lijst": "muziek",
 "genre": "Singer-songwriter",
 "onderwerp": "Leonard Cohen",
-"beschrijving": "Tony Palmer volgt Leonard Cohen op zijn Europese tournee in 1972.",
+"beschrijving": "Je ziet Cohen in hotels, achter de schermen en op het podium, waar het geluid soms faalt en het publiek boos wordt. In Jeruzalem stopt hij midden in een concert in tranen. Cohen was niet tevreden met Palmers versie en liet de film opnieuw monteren. Pas in 2010 werd de oorspronkelijke film teruggevonden en hersteld.",
 "duur": 106,
 "imdb": 7.6,
 "rt": null,
@@ -4899,7 +4964,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "folk"
+"muziekgenre": "folk",
+"kort": "Tony Palmer volgt Leonard Cohen op zijn Europese tournee van 1972, vol rommelige concerten, twijfel en emotie. Lang verloren gewaand.",
+"kort_en": "Tony Palmer follows Leonard Cohen on his 1972 European tour, full of chaotic shows, doubt and emotion. Long thought lost.",
+"beschrijving_en": "You see Cohen in hotels, backstage and on stage, where the sound sometimes fails and the audience gets angry. In Jerusalem he stops a concert in tears. Cohen was unhappy with Palmer's version and had the film re-edited. Only in 2010 was the original film rediscovered and restored.",
+"onderwerp_en": "Leonard Cohen on tour",
+"taal_en": "English"
 },
 {
 "id": "BUoz27K4Pqs",
@@ -4908,7 +4978,7 @@
 "lijst": "muziek",
 "genre": "Volksmuziek (Turkije)",
 "onderwerp": "Anatolische volksmuziek",
-"beschrijving": "Muzikale reis door Anatolië, met traditionele muzikanten die op locatie spelen.",
+"beschrijving": "Nezih Ünen reisde jarenlang door Turkije en filmde muzikanten van verschillende volkeren en religies, onder wie Koerden, Alevieten en Armeniërs. Ze spelen op instrumenten als de saz en de kemençe, vaak buiten in het landschap. Tussendoor vertellen ze over hun leven en tradities. Een rijk portret van een muzikale cultuur die verdwijnt.",
 "duur": 97,
 "imdb": 8.1,
 "rt": null,
@@ -4917,7 +4987,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "wereld"
+"muziekgenre": "wereld",
+"kort": "Een muzikale reis door Anatolië, langs volksmuzikanten die hun oude liederen spelen in hun eigen dorpen. Een rustige en mooie film.",
+"kort_en": "A musical journey through Anatolia, visiting folk musicians who play their old songs in their own villages. A calm and beautiful film.",
+"beschrijving_en": "Nezih Ünen travelled through Turkey for years, filming musicians from different peoples and faiths, including Kurds, Alevis and Armenians. They play instruments such as the saz and kemençe, often outdoors in the landscape. In between they talk about their lives and traditions. A rich portrait of a disappearing musical culture.",
+"onderwerp_en": "Anatolian folk music",
+"taal_en": "Turkish; English subtitles"
 },
 {
 "id": "1XkbggLC5l0",
@@ -4926,7 +5001,7 @@
 "lijst": "muziek",
 "genre": "Soul/funk",
 "onderwerp": "Wattstax-festival",
-"beschrijving": "Concertregistratie uit 1972 in Los Angeles, georganiseerd door Stax, met onder meer Isaac Hayes en interviews op straat.",
+"beschrijving": "Meer dan honderdduizend mensen kwamen naar het Coliseum voor een kaartje van een dollar. Mel Stuart filmde de optredens en het publiek, en sprak met bewoners van Watts over racisme, geloof en liefde. Komiek Richard Pryor praat tussendoor. Hoogtepunt is Isaac Hayes in zijn gouden kettingenpak. Een prachtig document van zwarte trots.",
 "duur": 109,
 "imdb": 7.7,
 "rt": 90,
@@ -4935,7 +5010,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "soul"
+"muziekgenre": "soul",
+"kort": "In 1972 organiseerde soullabel Stax een groot concert in Los Angeles, zeven jaar na de rellen in Watts. Met Isaac Hayes, The Staple Singers en Richard Pryor.",
+"kort_en": "In 1972 soul label Stax staged a huge concert in Los Angeles, seven years after the Watts riots. With Isaac Hayes, The Staple Singers and Richard Pryor.",
+"beschrijving_en": "More than a hundred thousand people came to the Coliseum for a one-dollar ticket. Mel Stuart filmed the performances and the crowd, and talked to Watts residents about racism, faith and love. Comedian Richard Pryor chats in between. The highlight is Isaac Hayes in his golden chain outfit. A wonderful record of Black pride.",
+"onderwerp_en": "The Wattstax concert",
+"taal_en": "English"
 },
 {
 "id": "hsUNXxxzK1U",
@@ -4944,7 +5024,7 @@
 "lijst": "muziek",
 "genre": "Rock",
 "onderwerp": "The Beatles",
-"beschrijving": "De Beatles tijdens de repetities en opnames begin 1969, eindigend met het dakconcert.",
+"beschrijving": "Michael Lindsay-Hogg filmde de sessies eerst in een koude filmstudio in Twickenham en daarna in hun eigen Apple-studio. Je ziet spanningen tussen Paul en George, en Yoko Ono altijd naast John. Billy Preston komt meespelen en brengt nieuwe energie. De film eindigt met het concert op het dak, het laatste openbare optreden van de band. Won een Oscar voor de muziek.",
 "duur": 80,
 "imdb": 7.6,
 "rt": 81,
@@ -4953,7 +5033,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "De Beatles repeteren en nemen op in januari 1969, terwijl de band uit elkaar begint te vallen. Met het beroemde concert op het dak in Londen.",
+"kort_en": "The Beatles rehearse and record in January 1969 as the band begins to fall apart. With the famous rooftop concert in London.",
+"beschrijving_en": "Michael Lindsay-Hogg filmed the sessions first in a cold film studio in Twickenham and then at their own Apple studio. You see tensions between Paul and George, and Yoko Ono always beside John. Billy Preston joins in and brings new energy. The film ends with the rooftop concert, the band's last public performance. It won an Oscar for its music.",
+"onderwerp_en": "The Beatles in 1969",
+"taal_en": "English"
 },
 {
 "id": "QDKTccPDDTw",
@@ -4962,7 +5047,7 @@
 "lijst": "muziek",
 "genre": "Rock",
 "onderwerp": "Tom Petty and the Heartbreakers",
-"beschrijving": "Peter Bogdanovich over de geschiedenis van Tom Petty and the Heartbreakers.",
+"beschrijving": "Petty en zijn bandleden vertellen over hun begin in Florida, de verhuizing naar Los Angeles en de strijd met platenmaatschappijen over geld en rechten. Ook de Traveling Wilburys met Bob Dylan, George Harrison en Roy Orbison komen aan bod. Stevie Nicks, Johnny Cash en Dave Grohl vertellen over hun samenwerking. Een uitgebreid portret voor fans.",
 "duur": 238,
 "imdb": 8.6,
 "rt": 100,
@@ -4971,7 +5056,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Peter Bogdanovich vertelt in vier uur het complete verhaal van Tom Petty and the Heartbreakers. Van Gainesville tot de grote stadions.",
+"kort_en": "Peter Bogdanovich tells the complete story of Tom Petty and the Heartbreakers in four hours. From Gainesville to the big stadiums.",
+"beschrijving_en": "Petty and his bandmates talk about their beginnings in Florida, the move to Los Angeles and their fights with record companies over money and rights. The Traveling Wilburys with Bob Dylan, George Harrison and Roy Orbison also feature. Stevie Nicks, Johnny Cash and Dave Grohl talk about working with them. An extensive portrait for fans.",
+"onderwerp_en": "Tom Petty and the Heartbreakers",
+"taal_en": "English"
 },
 {
 "id": "6LaAgpV5UAM",
@@ -4980,7 +5070,7 @@
 "lijst": "muziek",
 "genre": "Alternatieve rock",
 "onderwerp": "They Might Be Giants",
-"beschrijving": "De geschiedenis en fancultuur van They Might Be Giants.",
+"beschrijving": "AJ Schnack volgt het duo van hun begin in Brooklyn, waar ze liedjes via een telefoonservice deelden, tot hun hit Birdhouse in Your Soul en de themamuziek voor Malcolm in the Middle. Fans en bekende bewonderaars als Dave Eggers en Sarah Vowell vertellen waarom ze van de band houden. De film is net zo eigenaardig als hun muziek.",
 "duur": 103,
 "imdb": 7.6,
 "rt": 81,
@@ -4989,7 +5079,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "De geschiedenis van They Might Be Giants, het eigenzinnige popduo van John Flansburgh en John Linnell. Speels en vol humor.",
+"kort_en": "The history of They Might Be Giants, the quirky pop duo of John Flansburgh and John Linnell. Playful and full of humour.",
+"beschrijving_en": "AJ Schnack follows the duo from their beginnings in Brooklyn, where they shared songs through a telephone service, to their hit Birdhouse in Your Soul and the theme for Malcolm in the Middle. Fans and famous admirers such as Dave Eggers and Sarah Vowell explain why they love the band. The film is as quirky as their music.",
+"onderwerp_en": "They Might Be Giants",
+"taal_en": "English"
 },
 {
 "id": "U76I_YGmBKw",
@@ -4998,7 +5093,7 @@
 "lijst": "muziek",
 "genre": "Filmmuziek",
 "onderwerp": "Filmmuziekcomponisten",
-"beschrijving": "Over het componeren van filmmuziek, met onder meer Hans Zimmer, Quincy Jones en Danny Elfman.",
+"beschrijving": "Matt Schrader neemt je mee in studio's en opnamezalen in Londen en Los Angeles. Componisten vertellen hoe ze een thema vinden en hoe muziek emoties stuurt. Je hoort over de muziek van Star Wars, Jaws, Pirates of the Caribbean en James Bond. Ook wetenschappers leggen uit wat muziek met ons brein doet.",
 "duur": 93,
 "imdb": 7.5,
 "rt": 93,
@@ -5007,7 +5102,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "wereld"
+"muziekgenre": "wereld",
+"kort": "Hoe wordt filmmuziek gemaakt? Componisten als Hans Zimmer, John Williams en Danny Elfman laten het zien. Een feest voor filmliefhebbers.",
+"kort_en": "How is film music made? Composers such as Hans Zimmer, John Williams and Danny Elfman show you. A treat for film lovers.",
+"beschrijving_en": "Matt Schrader takes you into studios and recording halls in London and Los Angeles. Composers explain how they find a theme and how music steers emotions. You hear about the music of Star Wars, Jaws, Pirates of the Caribbean and James Bond. Scientists also explain what music does to our brain.",
+"onderwerp_en": "Film music composers",
+"taal_en": "English"
 },
 {
 "id": "ucef4HuHKbM",
@@ -5016,7 +5116,7 @@
 "lijst": "muziek",
 "genre": "Rock",
 "onderwerp": "The Tragically Hip",
-"beschrijving": "Over de afscheidstournee van The Tragically Hip in 2016, nadat zanger Gord Downie te horen had gekregen dat hij ongeneeslijk ziek was.",
+"beschrijving": "Jennifer Baichwal en Nicholas de Pencier volgen de band tijdens de tournee van 2016. Downie had een hersentumor en moest teksten van schermen aflezen. Het laatste concert in Kingston werd live uitgezonden en door een derde van Canada bekeken, ook door premier Trudeau. Ontroerend, ook als je de band niet kent.",
 "duur": 96,
 "imdb": 8.1,
 "rt": 88,
@@ -5025,7 +5125,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "De Canadese band The Tragically Hip gaat op afscheidstournee nadat zanger Gord Downie hoort dat hij ongeneeslijk ziek is. Een heel land kijkt mee.",
+"kort_en": "Canadian band The Tragically Hip go on a farewell tour after singer Gord Downie learns he is terminally ill. A whole nation watches.",
+"beschrijving_en": "Jennifer Baichwal and Nicholas de Pencier follow the band on the 2016 tour. Downie had a brain tumour and had to read lyrics from screens. The final concert in Kingston was broadcast live and watched by a third of Canada, including Prime Minister Trudeau. Moving, even if you don't know the band.",
+"onderwerp_en": "The Tragically Hip's farewell tour",
+"taal_en": "English"
 },
 {
 "id": "XiW3oPv1vZc",
@@ -5034,7 +5139,7 @@
 "lijst": "muziek",
 "genre": "Blues",
 "onderwerp": "Hill country blues",
-"beschrijving": "Portret van de laatste bluesmannen uit de hill country van Mississippi, onder wie R.L. Burnside en Junior Kimbrough.",
+"beschrijving": "Mandy Stein volgt de muzikanten van het label Fat Possum, dat oude bluesmannen in de jaren negentig opnieuw platen liet maken. Ze spelen in kroegen en thuis, en vertellen over hun harde leven. Ook bewonderaars als Iggy Pop en Bono komen aan het woord. Een rauw document van een muziekstijl die bijna verdwenen is.",
 "duur": 77,
 "imdb": 8.1,
 "rt": null,
@@ -5043,7 +5148,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "jazz"
+"muziekgenre": "jazz",
+"kort": "Een portret van de laatste bluesmannen uit de heuvels van Mississippi, onder wie R.L. Burnside en Junior Kimbrough. Ruig en echt.",
+"kort_en": "A portrait of the last bluesmen of the Mississippi hill country, including R.L. Burnside and Junior Kimbrough. Raw and real.",
+"beschrijving_en": "Mandy Stein follows the musicians of the Fat Possum label, which got old bluesmen making records again in the 1990s. They play in juke joints and at home and talk about their hard lives. Admirers such as Iggy Pop and Bono also speak. A raw record of a music style that has nearly vanished.",
+"onderwerp_en": "Hill country blues",
+"taal_en": "English"
 },
 {
 "id": "tWsG2dEoUsA",
@@ -5052,7 +5162,7 @@
 "lijst": "muziek",
 "genre": "Musical/documentaire",
 "onderwerp": "Sondheim / Broadway",
-"beschrijving": "D.A. Pennebaker volgt in 1970 de opnames van het originele castalbum van Stephen Sondheims musical Company, inclusief een nachtelijke worsteling met het nummer Ladies Who Lunch.",
+"beschrijving": "In 1970 werd het castalbum in één lange nacht in een studio in New York opgenomen. Sondheim en producer Thomas Z. Shepard zoeken naar de perfecte versie van elk nummer. Uitgeput probeert Elaine Stritch keer op keer The Ladies Who Lunch te zingen. Een kort, intens en invloedrijk document.",
 "duur": 53,
 "imdb": 8.0,
 "rt": null,
@@ -5061,7 +5171,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "pop"
+"muziekgenre": "pop",
+"kort": "D.A. Pennebaker filmt de marathonsessie waarin de cast van Stephen Sondheims musical Company het album opneemt. Met de beroemde scène van Elaine Stritch.",
+"kort_en": "D.A. Pennebaker films the marathon session in which the cast of Stephen Sondheim's musical Company record the album. With Elaine Stritch's famous scene.",
+"beschrijving_en": "In 1970 the cast album was recorded in one long night in a New York studio. Sondheim and producer Thomas Z. Shepard search for the perfect take of every song. An exhausted Elaine Stritch tries again and again to sing The Ladies Who Lunch. A short, intense and influential document.",
+"onderwerp_en": "Recording the Company cast album",
+"taal_en": "English"
 },
 {
 "id": "c5D4rUH6mFQ",
@@ -5070,7 +5185,7 @@
 "lijst": "muziek",
 "genre": "Punk",
 "onderwerp": "X",
-"beschrijving": "Over de punkband X uit Los Angeles, met optredens en interviews.",
+"beschrijving": "W.T. Morgan combineert optredens, interviews en experimentele beelden. De band vertelt over hun begin, hun liefde voor poëzie en rockabilly, en de strijd met platenmaatschappijen. Ook de relatie tussen Cervenka en Doe komt aan bod. Een eigenzinnig document van een van de beste Amerikaanse punkbands.",
 "duur": 84,
 "imdb": 8.0,
 "rt": null,
@@ -5079,7 +5194,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Een portret van de punkband X uit Los Angeles, met zangers Exene Cervenka en John Doe. Over muziek, poëzie en de punkscene.",
+"kort_en": "A portrait of Los Angeles punk band X, with singers Exene Cervenka and John Doe. About music, poetry and the punk scene.",
+"beschrijving_en": "W.T. Morgan combines performances, interviews and experimental images. The band talk about their beginnings, their love of poetry and rockabilly, and their struggles with record companies. The relationship between Cervenka and Doe is also covered. A quirky record of one of the best American punk bands.",
+"onderwerp_en": "Punk band X",
+"taal_en": "English"
 },
 {
 "id": "skS5o4d_bDk",
@@ -5088,7 +5208,7 @@
 "lijst": "muziek",
 "genre": "Pop",
 "onderwerp": "Michael Jackson",
-"beschrijving": "Spike Lee over het ontstaan en de invloed van Michael Jacksons album Bad, 25 jaar na verschijning.",
+"beschrijving": "Lee spreekt met producers, muzikanten, dansers en artiesten als Kanye West en Justin Bieber. Ze vertellen nummer voor nummer hoe het album werd gemaakt, met Quincy Jones als producer. Je ziet ook de opnames van de clip van Bad, geregisseerd door Martin Scorsese. Een film vol bewondering, voor fans.",
 "duur": 131,
 "imdb": 7.9,
 "rt": 92,
@@ -5097,7 +5217,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "pop"
+"muziekgenre": "pop",
+"kort": "Spike Lee duikt in het ontstaan van Michael Jacksons album Bad, 25 jaar na verschijning. Met veel beelden uit de studio.",
+"kort_en": "Spike Lee dives into the making of Michael Jackson's album Bad, 25 years after its release. With lots of studio footage.",
+"beschrijving_en": "Lee talks to producers, musicians, dancers and artists such as Kanye West and Justin Bieber. They explain song by song how the album was made, with Quincy Jones producing. You also see the making of the Bad video, directed by Martin Scorsese. A film full of admiration, for fans.",
+"onderwerp_en": "Michael Jackson's album Bad",
+"taal_en": "English"
 },
 {
 "id": "OWMGQ-9jSrU",
@@ -5106,7 +5231,7 @@
 "lijst": "muziek",
 "genre": "Jazz",
 "onderwerp": "Ron Carter",
-"beschrijving": "Portret van jazzbassist Ron Carter, de meest opgenomen bassist uit de geschiedenis, met optredens en collega's als Herbie Hancock.",
+"beschrijving": "Peter Schnall volgt Carter, die op meer dan tweeduizend albums speelde. Hij vertelt over zijn jeugd, het racisme dat hem uit de klassieke muziek hield en zijn jaren in het kwintet van Miles Davis. Muzikanten als Herbie Hancock, Sonny Rollins en Q-Tip praten over zijn invloed. Bill Cosby is ook te zien. Met veel optredens.",
 "duur": 112,
 "imdb": 7.9,
 "rt": null,
@@ -5115,7 +5240,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "jazz"
+"muziekgenre": "jazz",
+"kort": "Een portret van jazzbassist Ron Carter, de meest opgenomen bassist in de geschiedenis. Van Miles Davis tot A Tribe Called Quest.",
+"kort_en": "A portrait of jazz bassist Ron Carter, the most-recorded bassist in history. From Miles Davis to A Tribe Called Quest.",
+"beschrijving_en": "Peter Schnall follows Carter, who played on more than two thousand albums. He talks about his childhood, the racism that kept him out of classical music and his years in Miles Davis's quintet. Musicians such as Herbie Hancock, Sonny Rollins and Q-Tip talk about his influence. Bill Cosby also appears. With lots of performances.",
+"onderwerp_en": "Bassist Ron Carter",
+"taal_en": "English (multiple audio tracks)"
 },
 {
 "id": "VUDAROweZiI",
@@ -5124,7 +5254,7 @@
 "lijst": "muziek",
 "genre": "Indie/alternatieve rock",
 "onderwerp": "The Flaming Lips",
-"beschrijving": "Over de lange weg van The Flaming Lips van Oklahoma naar succes, met veel archiefmateriaal.",
+"beschrijving": "Bradley Beesley, een vriend van de band, filmde ze jarenlang. Je ziet Wayne Coyne en zijn vrienden opgroeien, gekke shows bouwen en experimentele platen maken. Ook de heroïneverslaving van multi-instrumentalist Steven Drozd komt eerlijk in beeld. Een warme film over vriendschap, familie en eigenwijs doorgaan.",
 "duur": 101,
 "imdb": 7.8,
 "rt": 100,
@@ -5133,7 +5263,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "De lange, rare weg van The Flaming Lips van Oklahoma City naar succes. Met huisvideo's van twintig jaar.",
+"kort_en": "The Flaming Lips' long, strange road from Oklahoma City to success. With twenty years of home videos.",
+"beschrijving_en": "Bradley Beesley, a friend of the band, filmed them for years. You see Wayne Coyne and his friends grow up, build crazy shows and make experimental records. The heroin addiction of multi-instrumentalist Steven Drozd is also shown honestly. A warm film about friendship, family and stubborn perseverance.",
+"onderwerp_en": "The Flaming Lips",
+"taal_en": "English"
 },
 {
 "id": "HvZn9C_z6Y0",
@@ -5142,7 +5277,7 @@
 "lijst": "muziek",
 "genre": "Folk/protest",
 "onderwerp": "Phil Ochs",
-"beschrijving": "Het leven van protestzanger Phil Ochs, van de burgerrechtenbeweging tot zijn tragische einde.",
+"beschrijving": "Kenneth Bowser laat zien hoe Ochs in de jaren zestig een van de belangrijkste stemmen van de protestbeweging werd, naast Bob Dylan. Na de mislukking van de politieke idealen en een aanval in Afrika raakte hij depressief en verslaafd. Hij overleed in 1976. Joan Baez, Pete Seeger en zijn familie vertellen over hem.",
 "duur": 97,
 "imdb": 7.8,
 "rt": 100,
@@ -5151,7 +5286,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "folk"
+"muziekgenre": "folk",
+"kort": "Protestzanger Phil Ochs zong over Vietnam en burgerrechten, maar raakte zelf steeds meer de weg kwijt. Een ontroerend portret.",
+"kort_en": "Protest singer Phil Ochs sang about Vietnam and civil rights but gradually lost his own way. A moving portrait.",
+"beschrijving_en": "Kenneth Bowser shows how Ochs became one of the key voices of the 1960s protest movement, alongside Bob Dylan. After the collapse of political ideals and an assault in Africa, he became depressed and addicted. He died in 1976. Joan Baez, Pete Seeger and his family talk about him.",
+"onderwerp_en": "Phil Ochs",
+"taal_en": "English"
 },
 {
 "id": "6umveGlXdas",
@@ -5160,7 +5300,7 @@
 "lijst": "muziek",
 "genre": "Rock/concertfilm",
 "onderwerp": "David Bowie",
-"beschrijving": "D.A. Pennebaker filmde het afscheidsconcert van David Bowie als Ziggy Stardust in 1973.",
+"beschrijving": "In het Hammersmith Odeon speelt Bowie met zijn band The Spiders from Mars nummers als Ziggy Stardust, Space Oddity en Suffragette City. Aan het eind zegt hij dat dit hun laatste concert is, tot verrassing van zijn eigen band. Pennebaker filmde ook backstage en het gillende publiek. Pas in 1979 kwam de film uit.",
 "duur": 103,
 "imdb": 7.5,
 "rt": 73,
@@ -5169,7 +5309,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "D.A. Pennebaker filmde in 1973 het concert in Londen waarop David Bowie aankondigde dat Ziggy Stardust stopte. Een legendarische avond.",
+"kort_en": "In 1973 D.A. Pennebaker filmed the London concert at which David Bowie announced Ziggy Stardust's retirement. A legendary night.",
+"beschrijving_en": "At the Hammersmith Odeon Bowie plays songs such as Ziggy Stardust, Space Oddity and Suffragette City with his band The Spiders from Mars. At the end he says this is their last show, to the surprise of his own band. Pennebaker also filmed backstage and the screaming crowd. The film was only released in 1979.",
+"onderwerp_en": "David Bowie's last Ziggy Stardust show",
+"taal_en": "English; Spanish subtitles"
 },
 {
 "id": "NraBOpz_mTg",
@@ -5178,7 +5323,7 @@
 "lijst": "muziek",
 "genre": "Pop/calypso/activisme",
 "onderwerp": "Harry Belafonte",
-"beschrijving": "Harry Belafonte over zijn leven als zanger, acteur en activist voor burgerrechten.",
+"beschrijving": "Susanne Rostock volgt Belafonte van zijn jeugd in Harlem en Jamaica tot zijn doorbraak met calypso en Day-O. Hij gebruikte zijn roem voor de burgerrechtenbeweging, financierde acties en steunde later Nelson Mandela. Ook het racisme dat hij zelf ondervond komt aan bod. Een warm portret met veel archief.",
 "duur": 105,
 "imdb": 7.5,
 "rt": 95,
@@ -5187,7 +5332,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "pop"
+"muziekgenre": "pop",
+"kort": "Harry Belafonte vertelt over zijn leven als zanger, acteur en activist naast Martin Luther King. Een indrukwekkend leven.",
+"kort_en": "Harry Belafonte talks about his life as a singer, actor and activist alongside Martin Luther King. An impressive life.",
+"beschrijving_en": "Susanne Rostock follows Belafonte from his childhood in Harlem and Jamaica to his breakthrough with calypso and Day-O. He used his fame for the civil rights movement, funded campaigns and later supported Nelson Mandela. The racism he faced himself is also covered. A warm portrait with lots of archive footage.",
+"onderwerp_en": "Harry Belafonte",
+"taal_en": "English"
 },
 {
 "id": "gzlz88oVctc",
@@ -5196,7 +5346,7 @@
 "lijst": "muziek",
 "genre": "Gospel/soul",
 "onderwerp": "Aretha Franklin",
-"beschrijving": "Registratie van Aretha Franklins gospeloptredens in een kerk in Los Angeles in 1972, decennialang niet uitgebracht.",
+"beschrijving": "Sydney Pollack filmde de twee avonden in de New Temple Missionary Baptist Church, maar vergat klappers te gebruiken, waardoor beeld en geluid niet synchroon liepen. Pas met moderne technieken lukte het om de film af te maken. Je ziet Franklin zingen met dominee James Cleveland en een koor, en een publiek in extase. Mick Jagger zit ook in de kerk.",
 "duur": 89,
 "imdb": 7.5,
 "rt": 99,
@@ -5205,7 +5355,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "soul"
+"muziekgenre": "soul",
+"kort": "Aretha Franklin neemt in 1972 een gospelalbum op in een kerk in Los Angeles. De beelden bleven bijna vijftig jaar op de plank.",
+"kort_en": "Aretha Franklin records a gospel album in a Los Angeles church in 1972. The footage sat on the shelf for almost fifty years.",
+"beschrijving_en": "Sydney Pollack filmed the two nights at the New Temple Missionary Baptist Church but forgot to use clapperboards, so picture and sound didn't sync. Only modern technology made it possible to finish the film. You see Franklin singing with Reverend James Cleveland and a choir, and an audience in ecstasy. Mick Jagger is in the church too.",
+"onderwerp_en": "Aretha Franklin's gospel recording",
+"taal_en": "English"
 },
 {
 "id": "vEKDwT5L67Q",
@@ -5214,7 +5369,7 @@
 "lijst": "muziek",
 "genre": "Jazz",
 "onderwerp": "John Coltrane",
-"beschrijving": "Over het leven en de muzikale ontwikkeling van John Coltrane.",
+"beschrijving": "John Scheinfeld volgt Coltrane van zijn jeugd in North Carolina via zijn tijd bij Miles Davis tot zijn spirituele jazz. Hij versloeg zijn heroïneverslaving en zocht in muziek naar iets hogers. Muzikanten als Sonny Rollins, Wynton Marsalis en Carlos Santana, en zelfs Bill Clinton, vertellen over zijn invloed. Vol prachtige muziek.",
 "duur": 99,
 "imdb": 7.3,
 "rt": 74,
@@ -5223,7 +5378,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "jazz"
+"muziekgenre": "jazz",
+"kort": "Het leven en de muzikale zoektocht van saxofonist John Coltrane, van A Love Supreme tot zijn vroege dood. Met Denzel Washington als zijn stem.",
+"kort_en": "The life and musical quest of saxophonist John Coltrane, from A Love Supreme to his early death. With Denzel Washington as his voice.",
+"beschrijving_en": "John Scheinfeld follows Coltrane from his childhood in North Carolina through his time with Miles Davis to his spiritual jazz. He overcame heroin addiction and searched for something higher in music. Musicians such as Sonny Rollins, Wynton Marsalis and Carlos Santana, and even Bill Clinton, talk about his influence. Full of beautiful music.",
+"onderwerp_en": "John Coltrane",
+"taal_en": "English"
 },
 {
 "id": "guvEr6bwkCY",
@@ -5232,7 +5392,7 @@
 "lijst": "muziek",
 "genre": "Soul",
 "onderwerp": "Bill Withers",
-"beschrijving": "Portret van Bill Withers, die op het hoogtepunt van zijn roem stopte met optreden.",
+"beschrijving": "Damani Baker en Alex Vlack volgen Withers thuis in Los Angeles, met zijn vrouw en kinderen. Hij vertelt over zijn jeugd in een mijnstadje in West Virginia, zijn stotteren en zijn late doorbraak toen hij al dertig was. Hij had geen zin in de spelletjes van de muziekindustrie. Een warme film over een man die tevreden is met wie hij is.",
 "duur": 71,
 "imdb": 7.7,
 "rt": 100,
@@ -5241,7 +5401,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "soul"
+"muziekgenre": "soul",
+"kort": "Bill Withers schreef Ain't No Sunshine en Lean on Me, en stopte toen ineens met muziek. Een portret van een bescheiden man.",
+"kort_en": "Bill Withers wrote Ain't No Sunshine and Lean on Me, then suddenly stopped making music. A portrait of a modest man.",
+"beschrijving_en": "Damani Baker and Alex Vlack follow Withers at home in Los Angeles, with his wife and children. He talks about his childhood in a mining town in West Virginia, his stutter and his late breakthrough at thirty. He had no patience for the music industry's games. A warm film about a man at peace with who he is.",
+"onderwerp_en": "Bill Withers",
+"taal_en": "English; Spanish subtitles"
 },
 {
 "id": "C7Rh-0SU9kU",
@@ -5250,7 +5415,7 @@
 "lijst": "muziek",
 "genre": "Folk/rock",
 "onderwerp": "Bob Dylan",
-"beschrijving": "Dylans optredens op het Newport Folk Festival van 1963 tot 1965, waaronder zijn omstreden elektrische set.",
+"beschrijving": "Murray Lerner filmde het festival drie jaar achter elkaar. Je ziet hoe Dylan in 1963 als jonge folkzanger wordt omarmd en twee jaar later met een elektrische band Maggie's Farm speelt. Het publiek reageert met boegeroep. Zonder commentaar of interviews, alleen de optredens, ook met Joan Baez en Johnny Cash.",
 "duur": 109,
 "imdb": 8.1,
 "rt": null,
@@ -5259,7 +5424,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "folk"
+"muziekgenre": "folk",
+"kort": "Bob Dylans optredens op het Newport Folk Festival van 1963 tot 1965, toen hij elektrisch ging spelen en het publiek boos werd. Een historisch moment.",
+"kort_en": "Bob Dylan's performances at the Newport Folk Festival from 1963 to 1965, when he went electric and the crowd turned angry. A historic moment.",
+"beschrijving_en": "Murray Lerner filmed the festival three years running. You see Dylan embraced as a young folk singer in 1963 and, two years later, playing Maggie's Farm with an electric band. The crowd responds with boos. No narration or interviews, just the performances, including Joan Baez and Johnny Cash.",
+"onderwerp_en": "Bob Dylan at Newport",
+"taal_en": "English"
 },
 {
 "id": "T5hFHkMPCqE",
@@ -5268,7 +5438,7 @@
 "lijst": "muziek",
 "genre": "Rock/avant-garde",
 "onderwerp": "Frank Zappa",
-"beschrijving": "Portret van Frank Zappa, vrijwel volledig opgebouwd uit archiefinterviews en tv-fragmenten.",
+"beschrijving": "Thorsten Schütte gebruikt alleen bestaand materiaal, zonder nieuwe interviews. Zappa praat over zijn rockmuziek met The Mothers of Invention, zijn orkestwerken en zijn strijd tegen censuur in het Amerikaanse Congres. Hij is grappig, scherp en soms ongeduldig met journalisten. Een levendig portret van een unieke muzikant.",
 "duur": 119,
 "imdb": 7.5,
 "rt": 92,
@@ -5277,7 +5447,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Frank Zappa vertelt zijn eigen verhaal, volledig met archiefinterviews en tv-fragmenten. Over muziek, censuur en eigenwijsheid.",
+"kort_en": "Frank Zappa tells his own story entirely through archive interviews and TV clips. About music, censorship and stubbornness.",
+"beschrijving_en": "Thorsten Schütte uses only existing material, with no new interviews. Zappa talks about his rock music with The Mothers of Invention, his orchestral works and his fight against censorship in the US Congress. He is funny, sharp and sometimes impatient with journalists. A lively portrait of a unique musician.",
+"onderwerp_en": "Frank Zappa",
+"taal_en": "English"
 },
 {
 "id": "Ibb0xomyXDQ",
