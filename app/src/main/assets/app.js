@@ -1,9 +1,13 @@
 (function(){
 'use strict';
 var BRON='https://raw.githubusercontent.com/Craptainzoom/docu-app/main/data/data.json';
-var LIJSTEN=[['alle','Alles'],['docu',"Documentaires"],['muziek',"Muziekdocu's"],['nl','Nederlands']];
-function inLijst(x){return st.lijst==='alle'||(st.lijst==='nl'?genres(x).indexOf('nederlands')>=0:x.lijst===st.lijst)}
-var st={lijst:'alle',docs:[],versie:''};
+var st={tegel:'alle',muziek:'',docs:[],versie:''};
+/* Taal volgt de taalinstelling van Android: Nederlands als het systeem op Nederlands staat, anders Engels */
+var sys=(window.Android&&Android.language)?Android.language():(navigator.language||'');
+WD.taal=/^nl/i.test(sys)?'nl':'en';
+function t(k){return WD.T[WD.taal][k]}
+function inLijst(x){return WD.past(x,st.tegel,st.muziek)}
+var genres=WD.genres;
 var $=function(id){return document.getElementById(id)};
 
 function laad(){
@@ -19,22 +23,38 @@ function laad(){
     }).catch(function(){});
   }catch(e){}
 }
-function zet(d){st.docs=d.docs;st.versie=d.versie;vulGenres();toon();
+function zet(d){st.docs=d.docs;st.versie=d.versie;tegels();vulGenres();toon();
   var v=(window.Android&&Android.version)?Android.version():'';
-  $('voet').textContent='Lijst van '+d.versie+' · '+d.docs.length+' titels · bron: '+(d.bron||'FMT Documentaires en FMT Muziekdocs (Erwin Blom)')+(v?' · app '+v:'');}
+  $('voet').textContent=t('lijstVan')+d.versie+' · '+d.docs.length+' '+t('titels')+' · '+t('bron')+(d.bron||'FMT Documentaires en FMT Muziekdocs (Erwin Blom)')+(v?' · '+t('app')+v:'');}
+function vertaal(){var T=WD.T[WD.taal];document.documentElement.lang=WD.taal;
+  [].forEach.call(document.querySelectorAll('[data-t]'),function(e){e.textContent=T[e.dataset.t]});
+  [].forEach.call(document.querySelectorAll('[data-tp]'),function(e){e.placeholder=T[e.dataset.tp]});
+  if(WD.taal==='en')$('toevoegen').href+='?taal=en';}
+function telling(k,m){var n=0;st.docs.forEach(function(x){if(WD.past(x,k,m))n++});return n}
+function tegel(k,naam,aan,n,soort){return '<button class="nav tegel t-'+(k||'alle')+(aan?' aan':'')+'" data-'+soort+'="'+k+'"><span>'+esc(naam)+'</span><small>'+n+'</small></button>'}
+function tegels(){
+  var alle=WD.ONDERWERPEN.concat(WD.EXTRA);
+  $('tegels').innerHTML=tegel('alle',t('alles'),st.tegel==='alle',st.docs.length,'k')
+    +alle.map(function(o){return tegel(o[0],WD.label(alle,o[0],WD.taal),st.tegel===o[0],telling(o[0]),'k')}).join('');
+  [].forEach.call($('tegels').children,function(b){b.onclick=function(){var k=b.dataset.k;
+    st.tegel=st.tegel===k&&k!=='alle'?'alle':k;st.muziek='';tegels();vulGenres();toon();
+    var f=$('tegels').querySelector('[data-k="'+k+'"]');if(f)f.focus()}});
+  var m=$('muziektegels');m.hidden=st.tegel!=='muziek';
+  if(!m.hidden){
+    m.innerHTML=tegel('',t('alleMuziek'),!st.muziek,telling('muziek'),'m')
+      +WD.MUZIEKGENRES.map(function(g){return tegel(g[0],WD.label(WD.MUZIEKGENRES,g[0],WD.taal),st.muziek===g[0],telling('muziek',g[0]),'m')}).join('');
+    [].forEach.call(m.children,function(b){b.onclick=function(){var k=b.dataset.m;st.muziek=k;tegels();vulGenres();toon();
+      var f=m.querySelector('[data-m="'+k+'"]');if(f)f.focus()}});
+  }
+}
 
 /* Hoofdgenre = eerste deel van 'genre'; 'labels' geeft extra genres, bijv. 'tip van gebruiker' */
-function genres(x){var g=[(x.genre||'').split('/')[0].trim().toLowerCase()];(x.labels||[]).forEach(function(l){l=String(l).trim().toLowerCase();if(l&&g.indexOf(l)<0)g.push(l)});return g.filter(Boolean)}
 function vulGenres(){
   var s=$('genre'),oud=s.value,set={};
   st.docs.forEach(function(x){if(inLijst(x))genres(x).forEach(function(g){set[g]=1})});
-  var gs=Object.keys(set).sort();
-  s.innerHTML='<option value="">Alle genres</option>'+gs.map(function(g){return '<option value="'+esc(g)+'">'+esc(g.charAt(0).toUpperCase()+g.slice(1))+'</option>'}).join('');
+  var gs=Object.keys(set).sort(function(a,b){return WD.genreNaam(a,WD.taal).localeCompare(WD.genreNaam(b,WD.taal))});
+  s.innerHTML='<option value="">'+esc(t('alleGenres'))+'</option>'+gs.map(function(g){return '<option value="'+esc(g)+'">'+esc(WD.genreNaam(g,WD.taal))+'</option>'}).join('');
   if(set[oud])s.value=oud;
-}
-function chips(){
-  $('lijsten').innerHTML=LIJSTEN.map(function(l){return '<button class="nav chip'+(st.lijst===l[0]?' aan':'')+'" data-l="'+l[0]+'">'+l[1]+'</button>'}).join('');
-  [].forEach.call($('lijsten').children,function(b){b.onclick=function(){st.lijst=b.dataset.l;chips();vulGenres();toon();$('lijsten').querySelector('[data-l="'+st.lijst+'"]').focus()}});
 }
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
@@ -45,26 +65,27 @@ function lijst(){
     if(!inLijst(x))return false;
     if(g&&genres(x).indexOf(g)<0)return false;
     if(min&&!(x.imdb>=min))return false;
-    if(q&&norm([x.titel,x.onderwerp,x.genre,(x.labels||[]).join(' '),x.tip_van,x.beschrijving].join(' ')).indexOf(q)<0)return false;
+    if(q&&norm([x.titel,x.onderwerp,x.onderwerp_en,x.genre,(x.labels||[]).join(' '),x.tip_van,x.kort,x.kort_en,x.beschrijving,x.beschrijving_en].join(' ')).indexOf(q)<0)return false;
     return true});
   var f={imdb:function(a,b){return (b.imdb||0)-(a.imdb||0)},nieuw:function(a,b){return (b.jaar||0)-(a.jaar||0)},
     oud:function(a,b){return (a.jaar||9999)-(b.jaar||9999)},titel:function(a,b){return a.titel.localeCompare(b.titel)},
     kort:function(a,b){return (a.duur||999)-(b.duur||999)}}[so];
   return r.sort(f);
 }
-function meta(x){return [x.jaar,x.imdb?'IMDb '+String(x.imdb).replace('.',','):'',x.rt?'RT '+x.rt+'%':'',x.duur?x.duur+' min':''].filter(Boolean).join(' · ')}
+function meta(x){return [x.jaar,x.imdb?'IMDb '+(WD.taal==='nl'?String(x.imdb).replace('.',','):x.imdb):'',x.rt?'RT '+x.rt+'%':'',x.duur?x.duur+' min':''].filter(Boolean).join(' · ')}
 function thumb(id){return 'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg'}
 function toon(){
-  var r=lijst();$('telling').textContent=r.length+' titels';
-  $('grid').innerHTML=r.map(function(x){return '<div class="kaart" tabindex="0" data-id="'+x.id+'"><img loading="lazy" src="'+thumb(x.id)+'" alt=""><div class="t">'+esc(x.titel)+'</div><div class="m">'+esc(meta(x))+'</div></div>'}).join('');
+  var r=lijst();$('telling').textContent=r.length+' '+t('titels');
+  $('grid').innerHTML=r.length?r.map(function(x){return '<div class="kaart" tabindex="0" data-id="'+x.id+'"><img loading="lazy" src="'+thumb(x.id)+'" alt=""><div class="t">'+esc(x.titel)+'</div><div class="m">'+esc(meta(x))+'</div><p class="k">'+esc(WD.kort(x,WD.taal))+'</p></div>'}).join('')
+    :'<p class="leeg">'+esc(t('niets'))+'</p>';
   [].forEach.call($('grid').children,function(k){k.onclick=function(){open(k.dataset.id,k)}});
 }
 var terugNaar=null;
 function open(id,van){
   var x=st.docs.filter(function(d){return d.id===id})[0];if(!x)return;terugNaar=van;
-  $('d-img').src=thumb(x.id);$('d-titel').textContent=x.titel;$('d-meta').textContent=[meta(x),x.onderwerp].filter(Boolean).join(' · ');
-  $('d-tekst').textContent=x.beschrijving;
-  $('d-extra').textContent=[x.tip_van?'Tip van '+x.tip_van:'',x.taal?'Taal: '+x.taal:'',x.streaming?'Ook te zien via: '+x.streaming:''].filter(Boolean).join(' · ');
+  $('d-img').src=thumb(x.id);$('d-titel').textContent=x.titel;$('d-meta').textContent=[meta(x),WD.veld(x,'onderwerp',WD.taal)].filter(Boolean).join(' · ');
+  $('d-tekst').textContent=WD.veld(x,'beschrijving',WD.taal);
+  $('d-extra').textContent=[x.tip_van?t('tipVan')+x.tip_van:'',x.taal?t('taal')+WD.veld(x,'taal',WD.taal):'',WD.streaming(x,WD.taal)?t('ookVia')+WD.streaming(x,WD.taal):''].filter(Boolean).join(' · ');
   $('d-play').onclick=function(){speel(x.id,x.playlist)};
   $('detail').hidden=false;$('d-play').focus();
 }
@@ -101,6 +122,6 @@ document.addEventListener('keydown',function(e){
     e.preventDefault();stap(k);
   } else if(k==='Enter'&&a&&a.classList.contains('kaart')){e.preventDefault();a.click()}
 });
-chips();laad();
+vertaal();laad();
 setTimeout(function(){var k=document.querySelector('.kaart');(k||$('q')).focus()},50);
 })();

@@ -10,30 +10,32 @@
 <link rel="stylesheet" href="style.css"></head>
 <body class="formpagina">
 <header>
-  <div class="kop"><h1><a href="./" class="thuis">Watch Doc</a></h1><a class="toevoegen grijs" href="./">Terug</a></div>
+  <div class="kop"><h1><a href="./" class="thuis">Watch Doc</a></h1><span class="vlaggen" id="vlaggen"></span><a class="toevoegen grijs" href="./" data-t="terug">Terug</a></div>
 </header>
 <main class="smal">
-  <p class="intro">Heb jij een gouden docu tip en staat de docu op YouTube? Vul dan het formulier in om deze toe te voegen.</p>
+  <p class="intro" data-t="fIntro">Heb jij een gouden docu tip en staat de docu op YouTube? Vul dan het formulier in om deze toe te voegen.</p>
   <form id="tip" novalidate>
-    <label>Jouw naam<input id="f-naam" name="naam" autocomplete="name" required maxlength="80"></label>
-    <label>Titel documentaire<input id="f-titel" name="titel" required maxlength="200"></label>
-    <label>YouTube-link<input id="f-link" name="link" type="url" inputmode="url" placeholder="https://www.youtube.com/watch?v=…" required></label>
+    <label><span data-t="fNaam">Jouw naam</span><input id="f-naam" name="naam" autocomplete="name" required maxlength="80"></label>
+    <label><span data-t="fTitel">Titel documentaire</span><input id="f-titel" name="titel" required maxlength="200"></label>
+    <label><span data-t="fLink">YouTube-link</span><input id="f-link" name="link" type="url" inputmode="url" placeholder="https://www.youtube.com/watch?v=…" required></label>
     <div class="veld">
-      <span class="label">Genre <span class="klein">(meerdere mogelijk)</span></span>
+      <span class="label"><span data-t="fGenre">Genre</span> <span class="klein" data-t="fMeer">(meerdere mogelijk)</span></span>
       <details id="f-genres" class="keuze">
-        <summary id="f-genres-tekst">Kies een of meer genres</summary>
+        <summary id="f-genres-tekst" data-t="fKies">Kies een of meer genres</summary>
         <div id="f-genres-lijst" class="opties"></div>
       </details>
     </div>
     <p id="f-fout" class="fout" role="alert" hidden></p>
-    <button id="f-verstuur" type="submit" class="verstuur">Versturen</button>
+    <button id="f-verstuur" type="submit" class="verstuur" data-t="fVerstuur">Versturen</button>
   </form>
   <div id="bedankt" hidden>
-    <h2>Bedankt voor je tip!</h2>
-    <p>We kijken of de video de juiste en volledige docu is. Daarna verschijnt hij op Watch Doc met het label <b>Tip van gebruiker</b>.</p>
-    <p><a class="knop" href="toevoegen.html">Nog een tip</a> <a class="knop" href="./">Naar de lijst</a></p>
+    <h2 data-t="fBedankt">Bedankt voor je tip!</h2>
+    <p data-t="fUitleg">We kijken of de video de juiste en volledige docu is. Daarna verschijnt hij op Watch Doc met het label Tip van gebruiker.</p>
+    <p><a class="knop" href="toevoegen.html" data-t="fNog">Nog een tip</a> <a class="knop" href="./" data-t="fNaarLijst">Naar de lijst</a></p>
   </div>
 </main>
+<script src="watchdoc.js"></script>
+<script src="vlaggen.js"></script>
 <script src="tips-config.js"></script>
 <script src="toevoegen.js"></script>
 </body></html>

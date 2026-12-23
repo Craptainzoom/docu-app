@@ -12,34 +12,39 @@
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header>
-  <div class="kop"><h1>Watch Doc</h1><span id="telling"></span><a class="toevoegen" href="toevoegen.html">Toevoegen</a></div>
-  <input id="q" type="search" placeholder="Zoek titel, artiest of onderwerp" autocomplete="off" enterkeyhint="search">
-  <div class="row" id="lijsten"></div>
+  <div class="kop"><h1>Watch Doc</h1><span id="telling"></span><span class="vlaggen" id="vlaggen"></span><a class="toevoegen" href="toevoegen.html" data-t="toevoegen">Toevoegen</a></div>
+  <input id="q" type="search" data-tp="zoek" placeholder="Zoek titel, artiest of onderwerp" autocomplete="off" enterkeyhint="search">
   <div class="row filters">
     <select id="genre" aria-label="Genre"></select>
     <select id="minimdb" aria-label="IMDb-score">
-      <option value="0">Alle IMDb-scores</option><option value="7">IMDb 7+</option>
+      <option value="0" data-t="alleScores">Alle IMDb-scores</option><option value="7">IMDb 7+</option>
       <option value="7.5">IMDb 7,5+</option><option value="8">IMDb 8+</option></select>
     <select id="sort" aria-label="Sorteren">
-      <option value="imdb">Beste IMDb eerst</option><option value="nieuw">Nieuwste eerst</option>
-      <option value="oud">Oudste eerst</option><option value="titel">Titel A-Z</option><option value="kort">Kortste eerst</option></select>
+      <option value="imdb" data-t="sortImdb">Beste IMDb eerst</option><option value="nieuw" data-t="sortNieuw">Nieuwste eerst</option>
+      <option value="oud" data-t="sortOud">Oudste eerst</option><option value="titel" data-t="sortTitel">Titel A-Z</option><option value="kort" data-t="sortKort">Kortste eerst</option></select>
   </div>
 </header>
-<main id="grid"><p class="leeg">De lijst wordt geladen…</p></main>
+<section class="tegelbalk">
+  <nav class="tegels" id="tegels" data-ta="onderwerpen" aria-label="Onderwerpen"></nav>
+  <nav class="tegels sub" id="muziektegels" data-ta="muziekgenres" aria-label="Muziekgenres" hidden></nav>
+</section>
+<main id="grid"><p class="leeg" data-t="laden">De lijst wordt geladen…</p></main>
 <div id="detail" hidden role="dialog" aria-modal="true" aria-labelledby="d-titel">
   <div class="paneel">
-    <button id="d-sluit" class="sluit" aria-label="Sluiten">✕</button>
+    <button id="d-sluit" class="sluit" data-ta="sluiten" aria-label="Sluiten">✕</button>
     <div class="speler"><iframe id="d-video" title="YouTube-video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <div class="info">
       <h2 id="d-titel"></h2>
       <p id="d-meta" class="meta"></p>
       <p id="d-tekst"></p>
       <p id="d-extra" class="klein"></p>
-      <p><a id="d-yt" class="knop" target="_blank" rel="noopener">Speelt hij niet? Open op YouTube</a></p>
-      <p class="klein">Dit is een upload op YouTube. Die kan zonder waarschuwing verdwijnen.</p>
+      <p><a id="d-yt" class="knop" target="_blank" rel="noopener" data-t="nietSpelen">Speelt hij niet? Open op YouTube</a></p>
+      <p class="klein" data-t="upload">Dit is een upload op YouTube. Die kan zonder waarschuwing verdwijnen.</p>
     </div>
   </div>
 </div>
 <footer id="voet"></footer>
+<script src="watchdoc.js"></script>
+<script src="vlaggen.js"></script>
 <script src="app.js"></script>
 </body></html>
