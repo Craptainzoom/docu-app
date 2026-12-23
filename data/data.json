@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-23 12:17",
+"versie": "2026-12-23 12:21",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -677,7 +677,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Straatkinderen in Seattle",
-"beschrijving": "Portretten van dakloze en weggelopen tieners die op straat leven in Seattle.",
+"beschrijving": "Martin Bell, fotografe Mary Ellen Mark en journaliste Cheryl McCall volgden een groep jongeren die in het centrum van Seattle overleven met bedelen, kleine diefstallen en prostitutie. Vooral de veertienjarige Tiny maakt indruk, met haar dromen en haar moeizame band met haar moeder. De makers oordelen niet en laten de kinderen zelf vertellen. Hard, menselijk en nog altijd actueel.",
 "duur": 91,
 "imdb": 8.2,
 "rt": 92,
@@ -685,7 +685,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Weggelopen en dakloze tieners in het Seattle van de jaren tachtig vertellen openhartig over hun leven op straat. Een rauwe klassieker die je bijblijft.",
+"kort_en": "Runaway and homeless teenagers in 1980s Seattle talk openly about their lives on the street. A raw classic that stays with you.",
+"beschrijving_en": "Martin Bell, photographer Mary Ellen Mark and journalist Cheryl McCall followed a group of young people surviving in downtown Seattle by begging, petty theft and prostitution. Fourteen-year-old Tiny is especially striking, with her dreams and her difficult relationship with her mother. The filmmakers don't judge and let the kids speak for themselves. Hard, humane and still relevant.",
+"onderwerp_en": "Street kids in Seattle",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "BrUvQ3W3nV4",
@@ -694,7 +699,7 @@
 "lijst": "docu",
 "genre": "true crime/maatschappij",
 "onderwerp": "Seksueel misbruik in de Poolse kerk",
-"beschrijving": "Tomasz Sekielski onderzoekt seksueel misbruik van kinderen door priesters in de katholieke kerk in Polen.",
+"beschrijving": "Sekielski laat slachtoffers, inmiddels volwassen, hun daders opzoeken met een verborgen camera. Hij laat zien hoe de kerk misbruikers verplaatste in plaats van te straffen. De film werd zonder omroep gemaakt, met geld van crowdfunding, en direct op YouTube gezet. In Polen leidde hij tot een groot publiek debat over de kerk.",
 "duur": 122,
 "imdb": 8.2,
 "rt": null,
@@ -703,7 +708,12 @@
 "onderwerpen": [
 "truecrime",
 "maatschappij"
-]
+],
+"kort": "Journalist Tomasz Sekielski confronteert Poolse priesters met het misbruik dat ze jaren geleden pleegden. De film schokte Polen en kreeg miljoenen kijkers.",
+"kort_en": "Journalist Tomasz Sekielski confronts Polish priests with the abuse they committed years ago. The film shook Poland and drew millions of viewers.",
+"beschrijving_en": "Sekielski has victims, now adults, confront their abusers with a hidden camera. He shows how the church moved abusers on instead of punishing them. Made without a broadcaster, funded by crowdfunding, and released straight onto YouTube, the film sparked a huge public debate about the church in Poland.",
+"onderwerp_en": "Sexual abuse in the Polish church",
+"taal_en": "Polish; subtitles in English, Spanish, Italian, Czech and more"
 },
 {
 "id": "iH5nzZU0qCc",
@@ -712,7 +722,7 @@
 "lijst": "docu",
 "genre": "politiek",
 "onderwerp": "Coup in Venezuela 2002",
-"beschrijving": "Ierse filmmakers waren toevallig in het presidentieel paleis tijdens de mislukte staatsgreep tegen Hugo Chávez in 2002.",
+"beschrijving": "Kim Bartley en Donnacha Ó Briain waren in Caracas om een portret van Chávez te maken. Toen hij in april 2002 werd afgezet, filmden ze van binnenuit hoe de staatsgreep verliep en hoe hij twee dagen later terugkeerde. Ze besteden ook aandacht aan de rol van particuliere tv-zenders. De film kiest duidelijk de kant van Chávez; kijk hem met dat in gedachten.",
 "duur": 75,
 "imdb": 8.2,
 "rt": 98,
@@ -720,7 +730,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "politiek"
-]
+],
+"kort": "Twee Ierse filmmakers zitten in het presidentieel paleis van Venezuela als in 2002 een staatsgreep tegen Hugo Chávez begint. Een unieke ooggetuigenfilm.",
+"kort_en": "Two Irish filmmakers are inside Venezuela's presidential palace when a coup against Hugo Chávez begins in 2002. A unique eyewitness film.",
+"beschrijving_en": "Kim Bartley and Donnacha Ó Briain were in Caracas to make a portrait of Chávez. When he was ousted in April 2002, they filmed from the inside how the coup unfolded and how he returned two days later. They also look at the role of private TV stations. The film clearly takes Chávez's side; keep that in mind as you watch.",
+"onderwerp_en": "The 2002 coup in Venezuela",
+"taal_en": "English"
 },
 {
 "id": "65txjRks0SM",
@@ -729,7 +744,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Straatkinderen in Boekarest",
-"beschrijving": "Een jaar uit het leven van kinderen die in de metrotunnels en op straat van Boekarest leven.",
+"beschrijving": "Na de val van Ceaușescu leefden duizenden kinderen op straat in Roemenië. Edet Belzberg filmde een groepje van hen, onder wie de jonge Cristina en de broers Mihai en Ana, terwijl ze lijm snuiven, bedelen en elkaar beschermen. Een maatschappelijk werker probeert sommigen terug naar huis te brengen. De film werd genomineerd voor een Oscar.",
 "duur": 108,
 "imdb": 8.2,
 "rt": 93,
@@ -737,7 +752,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Een jaar lang volgt de film vijf kinderen die in de metro en op straat van Boekarest leven. Hartverscheurend en zonder enige opsmuk.",
+"kort_en": "For a year the film follows five children living in the metro and on the streets of Bucharest. Heartbreaking and completely unvarnished.",
+"beschrijving_en": "After the fall of Ceaușescu, thousands of children lived on the streets of Romania. Edet Belzberg filmed a small group of them as they sniff glue, beg and look after each other. A social worker tries to bring some of them back home. The film was nominated for an Oscar.",
+"onderwerp_en": "Street children in Bucharest",
+"taal_en": "Romanian; automatic Romanian subtitles"
 },
 {
 "id": "dr7TQ-IVplM",
@@ -746,7 +766,7 @@
 "lijst": "docu",
 "genre": "kunst/biografie",
 "onderwerp": "Oorlogsfotograaf Don McCullin",
-"beschrijving": "Portret van oorlogsfotograaf Don McCullin en de conflicten die hij over de hele wereld vastlegde.",
+"beschrijving": "McCullin groeide op in een arm deel van Londen en werd een van de belangrijkste oorlogsfotografen van de twintigste eeuw. In deze film vertelt hij openhartig over de conflicten die hij vastlegde en over het schuldgevoel dat daarbij hoort. Ook collega's en redacteuren van The Sunday Times komen aan het woord. Een indringend portret van een man die veel te veel heeft gezien.",
 "duur": 95,
 "imdb": 8.2,
 "rt": 100,
@@ -755,7 +775,12 @@
 "onderwerpen": [
 "kunst",
 "mensen"
-]
+],
+"kort": "Oorlogsfotograaf Don McCullin vertelt bij zijn beroemde foto's over Vietnam, Biafra en Libanon. Over de prijs van kijken naar ellende.",
+"kort_en": "War photographer Don McCullin talks through his famous images of Vietnam, Biafra and Lebanon. About the price of looking at suffering.",
+"beschrijving_en": "McCullin grew up in a poor part of London and became one of the most important war photographers of the twentieth century. In this film he talks frankly about the conflicts he covered and the guilt that comes with it. Colleagues and editors from The Sunday Times also contribute. A powerful portrait of a man who has seen far too much.",
+"onderwerp_en": "War photographer Don McCullin",
+"taal_en": "English"
 },
 {
 "id": "80CnFPTra40",
@@ -764,7 +789,7 @@
 "lijst": "docu",
 "genre": "natuur/maatschappij",
 "onderwerp": "Orka Tilikum / SeaWorld",
-"beschrijving": "Het verhaal van orka Tilikum en de gevolgen van het gevangen houden van orka's voor shows.",
+"beschrijving": "Gabriela Cowperthwaite vertrekt bij de dood van trainster Dawn Brancheau in 2010. Met oud-trainers, wetenschappers en archiefbeelden reconstrueert ze het leven van Tilikum, van zijn vangst bij IJsland tot zijn jaren in kleine bassins. De film stelt dat gevangenschap orka's agressief maakt. Na de film zakten de bezoekersaantallen van SeaWorld en stopte het park met het fokken van orka's. Deze upload is waarschijnlijk Spaans nagesynchroniseerd.",
 "duur": 82,
 "imdb": 8.1,
 "rt": 98,
@@ -773,7 +798,12 @@
 "onderwerpen": [
 "natuur",
 "maatschappij"
-]
+],
+"kort": "Het verhaal van orka Tilikum, die in gevangenschap meerdere mensen doodde. Een film die de wereld anders naar SeaWorld liet kijken.",
+"kort_en": "The story of Tilikum, a captive orca involved in several deaths. A film that changed how the world looked at SeaWorld.",
+"beschrijving_en": "Gabriela Cowperthwaite starts with the death of trainer Dawn Brancheau in 2010. With former trainers, scientists and archive footage she reconstructs Tilikum's life, from his capture off Iceland to his years in small tanks. The film argues that captivity makes orcas aggressive. After its release SeaWorld's attendance fell and the park stopped breeding orcas. This upload is probably dubbed into Spanish.",
+"onderwerp_en": "Tilikum the orca / SeaWorld",
+"taal_en": "Probably dubbed into Spanish"
 },
 {
 "id": "zbEnOYtsXHA",
@@ -782,7 +812,7 @@
 "lijst": "docu",
 "genre": "natuur/wetenschap",
 "onderwerp": "Klimaatverandering",
-"beschrijving": "Leonardo DiCaprio reist de wereld rond om de gevolgen van klimaatverandering en mogelijke oplossingen te tonen.",
+"beschrijving": "Als VN-klimaatambassadeur spreekt DiCaprio met wetenschappers, politici zoals Barack Obama en paus Franciscus, en mensen die de gevolgen al voelen. Hij ziet smeltend ijs, verdwijnende regenwouden en overstroomde steden. Daarna kijkt de film naar oplossingen, van zonne-energie tot een belasting op CO2. Gemaakt door Fisher Stevens en goed te volgen zonder voorkennis.",
 "duur": 96,
 "imdb": 8.1,
 "rt": 76,
@@ -791,7 +821,12 @@
 "onderwerpen": [
 "natuur",
 "wetenschap"
-]
+],
+"kort": "Leonardo DiCaprio reist van het noordpoolgebied tot Indonesië om de gevolgen van klimaatverandering te zien. Een toegankelijk overzicht met veel bekende stemmen.",
+"kort_en": "Leonardo DiCaprio travels from the Arctic to Indonesia to see the effects of climate change. An accessible overview with many familiar voices.",
+"beschrijving_en": "As UN climate ambassador, DiCaprio talks to scientists, politicians such as Barack Obama and Pope Francis, and people already feeling the effects. He sees melting ice, vanishing rainforests and flooded cities. The film then looks at solutions, from solar power to a carbon tax. Directed by Fisher Stevens and easy to follow without prior knowledge.",
+"onderwerp_en": "Climate change",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "S-XP79o8gqQ",
@@ -800,7 +835,7 @@
 "lijst": "docu",
 "genre": "natuur/maatschappij",
 "onderwerp": "Veeteelt en milieu",
-"beschrijving": "Kip Andersen onderzoekt de impact van de veehouderij op het milieu en waarom milieuorganisaties daar weinig over zeggen.",
+"beschrijving": "Kip Andersen gaat op zoek naar de echte oorzaken van klimaatverandering, ontbossing en watertekort. Hij komt steeds bij de veehouderij uit en vraagt grote milieuorganisaties waarom zij dat niet benadrukken. De film werd gesteund door Leonardo DiCaprio en zette veel mensen aan het denken over vlees. Sommige cijfers in de film worden door wetenschappers betwist.",
 "duur": 90,
 "imdb": 8.1,
 "rt": null,
@@ -809,7 +844,12 @@
 "onderwerpen": [
 "natuur",
 "maatschappij"
-]
+],
+"kort": "Een filmmaker ontdekt dat de veehouderij een van de grootste milieuvervuilers is, en dat milieuorganisaties daar liever over zwijgen. Prikkelend en eenzijdig.",
+"kort_en": "A filmmaker discovers that livestock farming is one of the biggest polluters, and that environmental groups would rather not talk about it. Provocative and one-sided.",
+"beschrijving_en": "Kip Andersen sets out to find the real causes of climate change, deforestation and water scarcity. He keeps arriving at livestock farming and asks major environmental groups why they don't highlight it. Backed by Leonardo DiCaprio, the film made many people think about meat. Some of its figures are disputed by scientists.",
+"onderwerp_en": "Livestock farming and the environment",
+"taal_en": "English"
 },
 {
 "id": "5VJvMXPm4pQ",
@@ -818,7 +858,7 @@
 "lijst": "docu",
 "genre": "sport",
 "onderwerp": "Klimmen / El Capitan",
-"beschrijving": "Tommy Caldwell en Kevin Jorgeson proberen de Dawn Wall op El Capitan vrij te beklimmen.",
+"beschrijving": "In januari 2015 keek de hele wereld mee hoe twee klimmers wekenlang aan een steile granieten wand in Yosemite hingen. De film vertelt ook het leven van Caldwell, die werd gegijzeld in Kirgizië en een vinger verloor. Als Jorgeson vastloopt op één lastige passage, moet Caldwell kiezen tussen doorgaan of wachten op zijn partner. Ook zonder klimervaring adembenemend.",
 "duur": 100,
 "imdb": 8.1,
 "rt": 100,
@@ -826,7 +866,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Tommy Caldwell en Kevin Jorgeson proberen de vrijwel gladde Dawn Wall van El Capitan vrij te beklimmen. Spectaculair en verrassend persoonlijk.",
+"kort_en": "Tommy Caldwell and Kevin Jorgeson try to free-climb the almost blank Dawn Wall of El Capitan. Spectacular and surprisingly personal.",
+"beschrijving_en": "In January 2015 the whole world watched two climbers spend weeks on a sheer granite wall in Yosemite. The film also tells Caldwell's life story, including being taken hostage in Kyrgyzstan and losing a finger. When Jorgeson gets stuck on one brutal pitch, Caldwell has to choose between pressing on or waiting for his partner. Breathtaking even if you've never climbed.",
+"onderwerp_en": "Climbing / El Capitan",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "aslfLVA7Zv4",
@@ -835,7 +880,7 @@
 "lijst": "docu",
 "genre": "natuur",
 "onderwerp": "Uitsterven van diersoorten",
-"beschrijving": "Louie Psihoyos en zijn team leggen met verborgen camera's en lichtprojecties de oorzaken van het uitsterven van soorten bloot.",
+"beschrijving": "Louie Psihoyos en zijn team infiltreren in de illegale handel in walvishaaien, manta's en andere bedreigde dieren in Azië en de VS. Ze laten ook zien hoe uitstoot de oceanen verzuurt. Aan het eind projecteren ze beelden van bedreigde soorten op de gevel van het Empire State Building. Een activistische film die zowel feiten als hoop wil geven.",
 "duur": 95,
 "imdb": 8.1,
 "rt": 82,
@@ -843,7 +888,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "natuur"
-]
+],
+"kort": "Met verborgen camera's en lichtprojecties op gebouwen laat het team achter The Cove zien hoe snel diersoorten uitsterven. Spannend als een actiefilm.",
+"kort_en": "With hidden cameras and light projections on buildings, the team behind The Cove shows how fast species are dying out. As tense as an action film.",
+"beschrijving_en": "Louie Psihoyos and his team go undercover in the illegal trade in whale sharks, manta rays and other endangered animals in Asia and the US. They also show how emissions are acidifying the oceans. At the end they project images of endangered species onto the Empire State Building. An activist film that aims to offer both facts and hope.",
+"onderwerp_en": "Species extinction",
+"taal_en": "English"
 },
 {
 "id": "1k8hHB9UnIY",
@@ -852,7 +902,7 @@
 "lijst": "docu",
 "genre": "natuur/wetenschap",
 "onderwerp": "Bodem en klimaat",
-"beschrijving": "Laat zien hoe regeneratieve landbouw en gezonde bodems kunnen helpen bij het tegengaan van klimaatverandering.",
+"beschrijving": "Verteld door Woody Harrelson laat Kiss the Ground zien hoe intensieve landbouw de bodem uitput en hoe regeneratieve landbouw koolstof weer in de grond kan opslaan. Boeren, wetenschappers en activisten vertellen over hun ervaringen, van Amerikaanse akkers tot projecten in Afrika. De film is optimistisch van toon en heeft een duidelijke boodschap. Een goede introductie op het onderwerp.",
 "duur": 80,
 "imdb": 8.1,
 "rt": 88,
@@ -861,7 +911,12 @@
 "onderwerpen": [
 "natuur",
 "wetenschap"
-]
+],
+"kort": "Waarom gezonde bodems een oplossing voor klimaatverandering kunnen zijn. Een hoopvolle film over boeren die anders werken.",
+"kort_en": "Why healthy soil could be a solution to climate change. A hopeful film about farmers who work differently.",
+"beschrijving_en": "Narrated by Woody Harrelson, Kiss the Ground shows how intensive farming depletes the soil and how regenerative agriculture can store carbon back in the ground. Farmers, scientists and activists share their experiences, from American fields to projects in Africa. Optimistic in tone with a clear message. A good introduction to the subject.",
+"onderwerp_en": "Soil and climate",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "w-o7ge8zylI",
@@ -870,7 +925,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/wetenschap",
 "onderwerp": "Apollo-maanreizen",
-"beschrijving": "De Apollo-missies naar de maan, verteld met archiefbeelden van NASA en de stemmen van de astronauten.",
+"beschrijving": "Al Reinert dook in duizenden meters filmmateriaal dat de astronauten zelf tijdens de Apollo-missies opnamen. Hij monteerde het tot één tocht van lancering tot maanlanding en terugkeer, zonder te zeggen welke missie je ziet. De muziek is van Brian Eno. Een van de mooiste films over de ruimtevaart.",
 "duur": 80,
 "imdb": 8.1,
 "rt": 95,
@@ -879,7 +934,12 @@
 "onderwerpen": [
 "geschiedenis",
 "wetenschap"
-]
+],
+"kort": "De Apollo-maanreizen als één reis, gemonteerd uit NASA-beelden en de stemmen van de astronauten. Poëtisch en adembenemend.",
+"kort_en": "The Apollo moon missions as a single journey, edited from NASA footage and the astronauts' own voices. Poetic and breathtaking.",
+"beschrijving_en": "Al Reinert went through thousands of metres of film shot by the astronauts themselves during the Apollo missions. He edited it into a single journey from launch to Moon landing and return, without saying which mission you are watching. The music is by Brian Eno. One of the most beautiful films about spaceflight.",
+"onderwerp_en": "The Apollo moon missions",
+"taal_en": "English"
 },
 {
 "id": "0aeQcYnSJdg",
@@ -888,7 +948,7 @@
 "lijst": "docu",
 "genre": "politiek/media",
 "onderwerp": "Media en propaganda",
-"beschrijving": "Over het leven en de ideeën van Noam Chomsky, vooral zijn kritiek op de massamedia.",
+"beschrijving": "Mark Achbar en Peter Wintonick volgden Chomsky jarenlang langs lezingen en interviews. Ze laten zijn propagandamodel zien, onder meer met de verslaggeving over Oost-Timor en Cambodja als voorbeeld. Ook critici en tegenstanders komen in beeld. Een speels gemonteerde film van bijna drie uur.",
 "duur": 167,
 "imdb": 8.1,
 "rt": 78,
@@ -896,7 +956,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "politiek"
-]
+],
+"kort": "Noam Chomsky legt uit hoe massamedia zonder censuur toch de publieke opinie sturen. Een lange, prikkelende kennismaking met zijn ideeën.",
+"kort_en": "Noam Chomsky explains how mass media shape public opinion without any censorship. A long, thought-provoking introduction to his ideas.",
+"beschrijving_en": "Mark Achbar and Peter Wintonick followed Chomsky for years through lectures and interviews. They illustrate his propaganda model with examples such as the coverage of East Timor and Cambodia. Critics and opponents also appear. A playfully edited film of nearly three hours.",
+"onderwerp_en": "Media and propaganda",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "1pn2z7zp1V0",
@@ -905,7 +970,7 @@
 "lijst": "docu",
 "genre": "politiek/geschiedenis",
 "onderwerp": "Afghanistan, Saoedi-Arabië en het Westen",
-"beschrijving": "Adam Curtis bouwt uit BBC-archiefbeelden uit Afghanistan een verhaal over de olie-alliantie met Saoedi-Arabië en de westerse politiek die steeds minder grip kreeg op wat er in de wereld gebeurde.",
+"beschrijving": "Curtis begint bij een ontmoeting in 1945 tussen president Roosevelt en de Saoedische koning op het Bittere Meer in het Suezkanaal. Vanuit daar volgt hij hoe olie, geld en ideologie het Westen steeds verder Afghanistan in trokken. Hij gebruikt veel onbewerkt materiaal van BBC-cameramensen, vaak zonder uitleg. De film verscheen alleen online, op BBC iPlayer.",
 "duur": 137,
 "imdb": null,
 "rt": null,
@@ -915,7 +980,12 @@
 "onderwerpen": [
 "politiek",
 "geschiedenis"
-]
+],
+"kort": "Adam Curtis bouwt uit ruwe BBC-beelden uit Afghanistan een verhaal over olie, Saoedi-Arabië en de westerse politiek. Hypnotiserend en verwarrend tegelijk.",
+"kort_en": "Adam Curtis builds a story about oil, Saudi Arabia and Western politics from raw BBC footage of Afghanistan. Hypnotic and disorienting at once.",
+"beschrijving_en": "Curtis starts with a 1945 meeting between President Roosevelt and the Saudi king on the Great Bitter Lake in the Suez Canal. From there he traces how oil, money and ideology drew the West ever deeper into Afghanistan. He uses lots of unedited material from BBC camera crews, often without explanation. The film was released only online, on BBC iPlayer.",
+"onderwerp_en": "Afghanistan, Saudi Arabia and the West",
+"taal_en": "English"
 },
 {
 "id": "BR_PBKMmgAE",
@@ -924,7 +994,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/politiek",
 "onderwerp": "Chili onder Allende",
-"beschrijving": "Patricio Guzmán legt de politieke strijd in Chili vast in de aanloop naar de staatsgreep van 1973 (deel 1).",
+"beschrijving": "Met een klein team en filmmateriaal uit Frankrijk volgde Guzmán de strijd tussen de linkse regering van Salvador Allende en de oppositie. Je ziet straatprotesten, verkiezingen, stakingen en vergaderingen. Deel 1 eindigt bij de dood van een Argentijnse cameraman die zijn eigen moordenaar filmde. De beelden werden na de staatsgreep het land uit gesmokkeld.",
 "duur": 96,
 "imdb": 8.1,
 "rt": null,
@@ -933,7 +1003,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "Patricio Guzmán filmde de maanden voor de staatsgreep van 1973 in Chili van dichtbij. Deel 1 van een van de grootste politieke documentaires ooit.",
+"kort_en": "Patricio Guzmán filmed the months before the 1973 coup in Chile up close. Part 1 of one of the greatest political documentaries ever made.",
+"beschrijving_en": "With a small crew and film stock from France, Guzmán followed the struggle between Salvador Allende's left-wing government and the opposition. You see street protests, elections, strikes and meetings. Part 1 ends with the death of an Argentine cameraman who filmed his own killer. The footage was smuggled out of the country after the coup.",
+"onderwerp_en": "Chile under Allende",
+"taal_en": "Spanish"
 },
 {
 "id": "0ADZCyQvJVI",
@@ -942,7 +1017,7 @@
 "lijst": "docu",
 "genre": "geschiedenis",
 "onderwerp": "Anne Frank",
-"beschrijving": "Het leven van Anne Frank, verteld door mensen die haar kenden, met archiefbeelden en haar dagboek.",
+"beschrijving": "Jon Blair laat vrienden, familie en helpers vertellen over Anne Frank, van haar jeugd in Frankfurt en Amsterdam tot haar dood in Bergen-Belsen. Miep Gies, die de familie hielp onderduiken, speelt een grote rol. De film bevat de enige bekende filmbeelden van Anne zelf. Kenneth Branagh vertelt en Glenn Close leest uit het dagboek.",
 "duur": 123,
 "imdb": 8.1,
 "rt": 97,
@@ -950,7 +1025,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "Het leven van Anne Frank, verteld door mensen die haar kenden, onder wie Miep Gies. Oscarwinnaar en een warm, ontroerend portret.",
+"kort_en": "The life of Anne Frank, told by people who knew her, including Miep Gies. An Oscar winner and a warm, moving portrait.",
+"beschrijving_en": "Jon Blair has friends, family and helpers talk about Anne Frank, from her childhood in Frankfurt and Amsterdam to her death in Bergen-Belsen. Miep Gies, who helped the family hide, plays a major role. The film includes the only known moving images of Anne herself. Kenneth Branagh narrates and Glenn Close reads from the diary.",
+"onderwerp_en": "Anne Frank",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "YbEQ7acb0IE",
@@ -959,7 +1039,7 @@
 "lijst": "docu",
 "genre": "maatschappij/politiek",
 "onderwerp": "Amerikaanse gezondheidszorg",
-"beschrijving": "Michael Moore vergelijkt het Amerikaanse zorgstelsel met dat van andere landen.",
+"beschrijving": "Moore laat Amerikanen aan het woord die ondanks hun verzekering geen zorg kregen of failliet gingen. Daarna reist hij naar landen met publieke zorg en neemt hij een groep zieke hulpverleners van 11 september mee naar Cuba. Zoals altijd gebruikt hij humor en provocatie. Een film die vooral wil overtuigen, niet afwegen.",
 "duur": 123,
 "imdb": 8.0,
 "rt": 91,
@@ -968,7 +1048,12 @@
 "onderwerpen": [
 "maatschappij",
 "politiek"
-]
+],
+"kort": "Michael Moore zet het dure Amerikaanse zorgstelsel af tegen dat van Canada, Frankrijk, Groot-Brittannië en Cuba. Grappig, boos en eenzijdig.",
+"kort_en": "Michael Moore compares America's expensive healthcare system with those of Canada, France, the UK and Cuba. Funny, angry and one-sided.",
+"beschrijving_en": "Moore gives a voice to Americans who were denied care or went bankrupt despite being insured. He then travels to countries with public healthcare and takes a group of sick 9/11 rescue workers to Cuba. As always he uses humour and provocation. A film that aims to persuade rather than weigh both sides.",
+"onderwerp_en": "American healthcare",
+"taal_en": "English"
 },
 {
 "id": "PoY_GboFMjc",
@@ -977,7 +1062,7 @@
 "lijst": "docu",
 "genre": "politiek",
 "onderwerp": "Edward Snowden",
-"beschrijving": "Laura Poitras filmt Edward Snowden in een hotelkamer in Hongkong terwijl hij geheime surveillanceprogramma's onthult.",
+"beschrijving": "In 2013 nam een anonieme bron, Citizenfour, contact op met Poitras. Samen met journalist Glenn Greenwald ontmoette ze Edward Snowden in Hongkong en filmde de dagen waarin de onthullingen naar buiten kwamen. Je ziet zijn twijfels, de druk en de gevolgen voor hem en de journalisten. Een uniek document van een historisch moment.",
 "duur": 114,
 "imdb": 8.0,
 "rt": 96,
@@ -985,7 +1070,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "politiek"
-]
+],
+"kort": "Laura Poitras zat in de hotelkamer in Hongkong toen Edward Snowden de massasurveillance van de NSA onthulde. Oscarwinnaar en spannend als een thriller.",
+"kort_en": "Laura Poitras was in the Hong Kong hotel room when Edward Snowden revealed the NSA's mass surveillance. An Oscar winner as tense as a thriller.",
+"beschrijving_en": "In 2013 an anonymous source calling himself Citizenfour contacted Poitras. With journalist Glenn Greenwald she met Edward Snowden in Hong Kong and filmed the days in which the revelations came out. You see his doubts, the pressure and the consequences for him and the journalists. A unique record of a historic moment.",
+"onderwerp_en": "Edward Snowden",
+"taal_en": "English"
 },
 {
 "id": "nCmV2_OyOUw",
@@ -994,7 +1084,7 @@
 "lijst": "docu",
 "genre": "maatschappij/religie",
 "onderwerp": "Scientology",
-"beschrijving": "Oud-leden en deskundigen vertellen over de werkwijze en macht van de Scientology-kerk.",
+"beschrijving": "Alex Gibney spreekt met voormalige hooggeplaatste leden, onder wie regisseur Paul Haggis. Ze vertellen hoe ze werden aangetrokken, hoeveel geld en tijd het kostte en wat er gebeurde toen ze wilden vertrekken. De film gaat ook in op de banden met Hollywood-sterren als Tom Cruise. Scientology bestrijdt de beweringen in de film.",
 "duur": 120,
 "imdb": 8.0,
 "rt": 95,
@@ -1002,7 +1092,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Oud-leden vertellen hoe de Scientology-kerk werkt, van de leer van L. Ron Hubbard tot de omgang met critici. Gebaseerd op het boek van Lawrence Wright.",
+"kort_en": "Former members describe how the Church of Scientology works, from L. Ron Hubbard's teachings to the treatment of critics. Based on Lawrence Wright's book.",
+"beschrijving_en": "Alex Gibney talks to former senior members, including director Paul Haggis. They describe how they were drawn in, how much money and time it cost and what happened when they tried to leave. The film also looks at ties to Hollywood stars such as Tom Cruise. Scientology disputes the claims in the film.",
+"onderwerp_en": "Scientology",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "_4v15X8Px34",
@@ -1011,7 +1106,7 @@
 "lijst": "docu",
 "genre": "sport/cultuur",
 "onderwerp": "Arcade / Donkey Kong",
-"beschrijving": "De strijd om het wereldrecord Donkey Kong tussen Billy Mitchell en nieuwkomer Steve Wiebe.",
+"beschrijving": "In de wereld van retro-arcadespellen geldt Billy Mitchell als legende. Als de bescheiden Steve Wiebe in zijn garage een hogere score haalt, wordt die door de gemeenschap in twijfel getrokken. Seth Gordon volgt de rivaliteit die uitgroeit tot een echte wedstrijd van goed tegen kwaad. Ook als je nooit gamet een grappig portret van obsessie.",
 "duur": 83,
 "imdb": 8.0,
 "rt": 97,
@@ -1020,7 +1115,12 @@
 "onderwerpen": [
 "sport",
 "kunst"
-]
+],
+"kort": "Leraar Steve Wiebe probeert het wereldrecord Donkey Kong te verbreken van de zelfverzekerde Billy Mitchell. Een hilarische en spannende strijd om eer.",
+"kort_en": "Teacher Steve Wiebe tries to break the Donkey Kong world record held by the self-assured Billy Mitchell. A hilarious and tense battle for glory.",
+"beschrijving_en": "In the world of retro arcade games Billy Mitchell is a legend. When the modest Steve Wiebe posts a higher score from his garage, the community questions it. Seth Gordon follows a rivalry that grows into a true battle of good versus evil. Even if you never game, a funny portrait of obsession.",
+"onderwerp_en": "Arcade games / Donkey Kong",
+"taal_en": "English"
 },
 {
 "id": "X8R_lvfKo10",
@@ -1029,7 +1129,7 @@
 "lijst": "docu",
 "genre": "filmgeschiedenis",
 "onderwerp": "Nooit gemaakte film Dune",
-"beschrijving": "Over Alejandro Jodorowsky's ambitieuze, nooit verfilmde versie van Dune uit de jaren zeventig.",
+"beschrijving": "In de jaren zeventig verzamelde de Chileense regisseur Jodorowsky een team van kunstenaars, onder wie H.R. Giger en Moebius, voor een verfilming van Dune. Hij maakte een dik boek vol tekeningen, maar Hollywood durfde het niet aan. Jodorowsky vertelt er met enorm enthousiasme over. De film laat zien hoe zijn ideeën later in andere sciencefictionfilms opdoken.",
 "duur": 88,
 "imdb": 8.0,
 "rt": 97,
@@ -1037,7 +1137,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Het verhaal van de grootste film die nooit werd gemaakt: Alejandro Jodorowsky's versie van Dune. Met Salvador Dalí, Mick Jagger en Pink Floyd op de wensenlijst.",
+"kort_en": "The story of the greatest film never made: Alejandro Jodorowsky's version of Dune. With Salvador Dalí, Mick Jagger and Pink Floyd on the wish list.",
+"beschrijving_en": "In the 1970s Chilean director Jodorowsky assembled a team of artists, including H.R. Giger and Moebius, to adapt Dune. He produced a thick book full of drawings, but Hollywood wouldn't take the risk. Jodorowsky talks about it with huge enthusiasm. The film shows how his ideas later surfaced in other science fiction films.",
+"onderwerp_en": "Dune, the film never made",
+"taal_en": "Original version with English subtitles"
 },
 {
 "id": "URz-r-Eumho",
@@ -1046,7 +1151,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/politiek",
 "onderwerp": "Robert McNamara",
-"beschrijving": "Elf lessen uit het leven van oud-minister van Defensie Robert McNamara, over oorlog en besluitvorming.",
+"beschrijving": "Errol Morris interviewde de 85-jarige McNamara met zijn eigen uitvinding, de Interrotron, waardoor McNamara recht in de camera kijkt. Hij vertelt over de bombardementen op Japan, zijn tijd bij Ford en zijn rol in de escalatie in Vietnam. Morris laat hem praten en vult aan met archiefbeelden en muziek van Philip Glass. Een fascinerend portret dat de Oscar won.",
 "duur": 99,
 "imdb": 8.0,
 "rt": 97,
@@ -1055,7 +1160,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "Oud-minister van Defensie Robert McNamara blikt terug op de Tweede Wereldoorlog, de Cubacrisis en Vietnam. Elf lessen over oorlog, van een man die eraan meewerkte.",
+"kort_en": "Former US defence secretary Robert McNamara looks back on World War II, the Cuban missile crisis and Vietnam. Eleven lessons about war from a man who helped wage it.",
+"beschrijving_en": "Errol Morris interviewed the 85-year-old McNamara using his own invention, the Interrotron, so McNamara looks straight into the camera. He talks about the bombing of Japan, his time at Ford and his role in the escalation in Vietnam. Morris lets him talk and adds archive footage and music by Philip Glass. A fascinating, Oscar-winning portrait.",
+"onderwerp_en": "Robert McNamara",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "6v8e7dUwq_Q",
@@ -1064,7 +1174,7 @@
 "lijst": "docu",
 "genre": "economie/maatschappij",
 "onderwerp": "Bedrijven en macht",
-"beschrijving": "Analyse van het moderne bedrijf als institutie en de gevolgen daarvan voor mens en maatschappij.",
+"beschrijving": "Mark Achbar, Jennifer Abbott en Joel Bakan behandelen het bedrijf als juridisch persoon en zetten het gedrag ervan langs een psychiatrische checklist. Met voorbeelden uit de olie-, kleding- en farmaceutische industrie. Aan het woord komen onder anderen Noam Chomsky, Naomi Klein, Michael Moore en topbestuurders. Lang en kritisch, met veel stof tot nadenken.",
 "duur": 144,
 "imdb": 8.0,
 "rt": null,
@@ -1073,7 +1183,12 @@
 "onderwerpen": [
 "politiek",
 "maatschappij"
-]
+],
+"kort": "Als een bedrijf een persoon was, welk karakter zou het hebben? Deze film concludeert: dat van een psychopaat. Een scherpe analyse van bedrijfsmacht.",
+"kort_en": "If a corporation were a person, what kind of person would it be? This film concludes: a psychopath. A sharp analysis of corporate power.",
+"beschrijving_en": "Mark Achbar, Jennifer Abbott and Joel Bakan treat the corporation as a legal person and run its behaviour through a psychiatric checklist. With examples from the oil, clothing and pharmaceutical industries. Contributors include Noam Chomsky, Naomi Klein, Michael Moore and top executives. Long and critical, with plenty of food for thought.",
+"onderwerp_en": "Corporations and power",
+"taal_en": "English"
 },
 {
 "id": "VxLVKmhbIh4",
@@ -1082,7 +1197,7 @@
 "lijst": "docu",
 "genre": "maatschappij/natuur",
 "onderwerp": "Imker in Macedonië",
-"beschrijving": "Hatidze, een van de laatste traditionele imkers van Europa, leeft met haar moeder in een afgelegen Macedonisch dorp.",
+"beschrijving": "Hatidze Muratova leeft met haar bedlegerige moeder zonder stroom of stromend water en verzamelt honing in rotsen, altijd met de regel dat ze de helft voor de bijen laat. Als de buren hun eigen bijen nemen en die regel niet volgen, ontstaat er spanning. Tamara Kotevska en Ljubomir Stefanov filmden drie jaar en kregen uren materiaal zonder interviews. Het voelt als een speelfilm.",
 "duur": 88,
 "imdb": 8.0,
 "rt": 100,
@@ -1091,7 +1206,12 @@
 "onderwerpen": [
 "maatschappij",
 "natuur"
-]
+],
+"kort": "Hatidze houdt bijen in een verlaten Macedonisch bergdorp, tot een luidruchtige nomadenfamilie naast haar komt wonen. Prachtig gefilmd en Oscargenomineerd.",
+"kort_en": "Hatidze keeps bees in an abandoned Macedonian mountain village until a noisy nomadic family moves in next door. Beautifully shot and Oscar-nominated.",
+"beschrijving_en": "Hatidze Muratova lives with her bedridden mother without electricity or running water and gathers honey from the rocks, always leaving half for the bees. When the neighbours start keeping bees and ignore that rule, tension builds. Tamara Kotevska and Ljubomir Stefanov filmed for three years without interviews. It feels like a feature film.",
+"onderwerp_en": "A beekeeper in North Macedonia",
+"taal_en": "Macedonian and Turkish"
 },
 {
 "id": "M85UvH0TRPc",
@@ -1100,7 +1220,7 @@
 "lijst": "docu",
 "genre": "maatschappij/technologie",
 "onderwerp": "Aaron Swartz",
-"beschrijving": "Het leven van internetactivist en programmeur Aaron Swartz en zijn strijd voor vrije toegang tot informatie.",
+"beschrijving": "Swartz hielp als tiener RSS en Creative Commons ontwikkelen en was medeoprichter van Reddit. Toen hij miljoenen wetenschappelijke artikelen downloadde via een netwerk van MIT, dreigde justitie met tientallen jaren cel. Brian Knappenberger spreekt met familie, vrienden en collega's. De film werd gratis uitgebracht onder een Creative Commons-licentie, zoals Swartz gewild zou hebben.",
 "duur": 105,
 "imdb": 8.0,
 "rt": 93,
@@ -1109,7 +1229,12 @@
 "onderwerpen": [
 "maatschappij",
 "wetenschap"
-]
+],
+"kort": "Programmeur en activist Aaron Swartz wilde kennis vrij toegankelijk maken en werd daarvoor vervolgd. Het aangrijpende verhaal van een internetpionier.",
+"kort_en": "Programmer and activist Aaron Swartz wanted to make knowledge freely accessible and was prosecuted for it. The moving story of an internet pioneer.",
+"beschrijving_en": "As a teenager Swartz helped develop RSS and Creative Commons and co-founded Reddit. When he downloaded millions of academic articles through an MIT network, prosecutors threatened decades in prison. Brian Knappenberger talks to family, friends and colleagues. The film was released for free under a Creative Commons licence, as Swartz would have wanted.",
+"onderwerp_en": "Aaron Swartz",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "8FFt-brR7BQ",
@@ -1118,7 +1243,7 @@
 "lijst": "docu",
 "genre": "true crime/politiek",
 "onderwerp": "Nachtclubbrand in Boekarest",
-"beschrijving": "Roemeense journalisten onderzoeken corruptie in de gezondheidszorg na de brand in club Colectiv.",
+"beschrijving": "In 2015 kwamen bij een brand in club Colectiv 27 mensen om, maar daarna stierven nog tientallen gewonden in ziekenhuizen. Journalisten van een sportkrant ontdekken dat ontsmettingsmiddelen sterk verdund waren. Alexander Nanau volgt hen en later ook een nieuwe minister van Volksgezondheid die het systeem wil hervormen. Spannend, beklemmend en tweevoudig Oscargenomineerd.",
 "duur": 103,
 "imdb": 8.0,
 "rt": 99,
@@ -1127,7 +1252,12 @@
 "onderwerpen": [
 "truecrime",
 "politiek"
-]
+],
+"kort": "Na een dodelijke clubbrand in Boekarest ontdekken journalisten hoe corruptie in de zorg slachtoffers fataal werd. Een journalistieke thriller met echte gevolgen.",
+"kort_en": "After a deadly club fire in Bucharest, journalists uncover how healthcare corruption proved fatal to the victims. A journalistic thriller with real consequences.",
+"beschrijving_en": "In 2015 a fire at the Colectiv club killed 27 people, but dozens more of the injured later died in hospital. Journalists at a sports newspaper discover that disinfectants had been heavily diluted. Alexander Nanau follows them and later a new health minister trying to reform the system. Gripping, oppressive and nominated for two Oscars.",
+"onderwerp_en": "The Bucharest nightclub fire",
+"taal_en": "Romanian"
 },
 {
 "id": "MSXqIXyGqBM",
@@ -1136,7 +1266,7 @@
 "lijst": "docu",
 "genre": "filmgeschiedenis",
 "onderwerp": "Stanley Kubrick",
-"beschrijving": "Overzicht van het leven en werk van Stanley Kubrick, verteld door familie, vrienden en collega's.",
+"beschrijving": "Jan Harlan, Kubricks zwager en vaste producent, maakte deze film na diens dood in 1999. Van zijn begin als fotograaf in New York tot 2001: A Space Odyssey, A Clockwork Orange, The Shining en Eyes Wide Shut. Met onder anderen Jack Nicholson, Nicole Kidman, Steven Spielberg en Martin Scorsese. Verteld door Tom Cruise, met veel fragmenten en privébeelden.",
 "duur": 143,
 "imdb": 8.0,
 "rt": 86,
@@ -1144,7 +1274,12 @@
 "streaming": "Alleen huur/koop: Apple TV (huur/koop), Amazon Video (huur/koop)",
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Een overzicht van het leven en werk van Stanley Kubrick, verteld door familie, acteurs en collega's. Een rijke kennismaking met een perfectionist.",
+"kort_en": "An overview of Stanley Kubrick's life and work, told by family, actors and colleagues. A rich introduction to a perfectionist.",
+"beschrijving_en": "Jan Harlan, Kubrick's brother-in-law and regular producer, made this film after Kubrick's death in 1999. From his start as a photographer in New York to 2001: A Space Odyssey, A Clockwork Orange, The Shining and Eyes Wide Shut. With Jack Nicholson, Nicole Kidman, Steven Spielberg and Martin Scorsese, among others. Narrated by Tom Cruise, with plenty of clips and private footage.",
+"onderwerp_en": "Stanley Kubrick",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "ZWv2Zt9cV14",
@@ -1153,7 +1288,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/biografie",
 "onderwerp": "Piloot Dieter Dengler",
-"beschrijving": "Werner Herzog volgt Dieter Dengler, die als piloot in Laos werd neergeschoten en uit krijgsgevangenschap ontsnapte.",
+"beschrijving": "Dengler groeide op in het naoorlogse Duitsland en wilde maar één ding: vliegen. Als Amerikaanse marinepiloot werd hij in 1966 boven Laos neergeschoten en gevangengenomen. Herzog laat hem zijn ontsnapping naspelen op de plekken waar het gebeurde. Dengler vertelt nuchter en met humor, wat het verhaal nog sterker maakt. Herzog maakte er later de speelfilm Rescue Dawn van.",
 "duur": 77,
 "imdb": 8.0,
 "rt": 93,
@@ -1162,7 +1297,12 @@
 "onderwerpen": [
 "geschiedenis",
 "mensen"
-]
+],
+"kort": "Werner Herzog reist met Dieter Dengler terug naar de jungle waar hij als piloot werd neergeschoten en uit gevangenschap ontsnapte. Ongelooflijk maar waar.",
+"kort_en": "Werner Herzog travels with Dieter Dengler back to the jungle where he was shot down as a pilot and escaped from captivity. Incredible but true.",
+"beschrijving_en": "Dengler grew up in post-war Germany wanting only one thing: to fly. As a US Navy pilot he was shot down over Laos in 1966 and captured. Herzog has him re-enact his escape in the places where it happened. Dengler tells it plainly and with humour, which makes it even more powerful. Herzog later turned the story into the feature film Rescue Dawn.",
+"onderwerp_en": "Pilot Dieter Dengler",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "Wm8oKMh4Ck4",
@@ -1171,7 +1311,7 @@
 "lijst": "docu",
 "genre": "economie/politiek",
 "onderwerp": "Inkomensongelijkheid in de VS",
-"beschrijving": "Econoom Robert Reich legt uit hoe de groeiende ongelijkheid de Amerikaanse economie en democratie bedreigt.",
+"beschrijving": "Reich, oud-minister van Arbeid onder Bill Clinton, gebruikt grafieken, anekdotes en zijn eigen collegezaal om te laten zien hoe de middenklasse sinds de jaren zeventig is achtergebleven. Hij laat gezinnen aan het woord die ondanks werk moeilijk rondkomen. De film is helder van opbouw en goed te volgen. Duidelijk van standpunt, maar met veel onderbouwing.",
 "duur": 90,
 "imdb": 8.0,
 "rt": 90,
@@ -1179,7 +1319,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "politiek"
-]
+],
+"kort": "Econoom Robert Reich legt met humor uit waarom de groeiende ongelijkheid de Amerikaanse economie en democratie bedreigt. Een college dat je niet saai vindt.",
+"kort_en": "Economist Robert Reich explains with humour why growing inequality threatens the American economy and democracy. A lecture that never feels dull.",
+"beschrijving_en": "Reich, Secretary of Labor under Bill Clinton, uses charts, anecdotes and his own lecture hall to show how the middle class has fallen behind since the 1970s. He talks to families who struggle to get by despite working. Clearly structured and easy to follow. Clear in its point of view, but well supported.",
+"onderwerp_en": "Income inequality in the US",
+"taal_en": "English"
 },
 {
 "id": "aGGBGcjdjXA",
@@ -1188,7 +1333,7 @@
 "lijst": "docu",
 "genre": "natuur",
 "onderwerp": "Koraalverbleking",
-"beschrijving": "Een team filmt met time-lapse hoe koraalriffen door opwarmend zeewater afsterven.",
+"beschrijving": "Na Chasing Ice maakte Jeff Orlowski deze film over het koraal, dat door opwarmend zeewater massaal verbleekt. Een voormalig reclameman, een cameratechnicus en wetenschappers bouwen een time-lapsecamera die onder water werkt. Als die faalt, gaan ze zelf dagelijks filmen bij het Great Barrier Reef. Mooi, verdrietig en verrassend spannend.",
 "duur": 89,
 "imdb": 8.0,
 "rt": 100,
@@ -1196,7 +1341,12 @@
 "streaming": "Netflix",
 "onderwerpen": [
 "natuur"
-]
+],
+"kort": "Een team duikers en technici wil met onderwatercamera's vastleggen hoe koraalriffen afsterven. De beelden van verbleekt koraal zijn onvergetelijk.",
+"kort_en": "A team of divers and engineers sets out to capture on underwater cameras how coral reefs are dying. The images of bleached coral are unforgettable.",
+"beschrijving_en": "After Chasing Ice, Jeff Orlowski made this film about coral, which is bleaching on a massive scale as seawater warms. A former ad man, a camera engineer and scientists build an underwater time-lapse camera. When it fails, they film the Great Barrier Reef themselves every day. Beautiful, sad and surprisingly gripping.",
+"onderwerp_en": "Coral bleaching",
+"taal_en": "English; subtitles in many languages"
 },
 {
 "id": "U9ob-BZnhBQ",
@@ -1205,7 +1355,7 @@
 "lijst": "docu",
 "genre": "sport",
 "onderwerp": "Worstelaar Bret Hart",
-"beschrijving": "Een jaar in het leven van worstelaar Bret Hart, rond de beruchte Montreal Screwjob van 1997.",
+"beschrijving": "Paul Jay volgde Bret Hart in 1997, toen die nog de grote ster van de WWF was en twijfelde of hij moest overstappen. De film laat zien hoe het toneelstuk van het worstelen en de echte zakenwereld door elkaar lopen. Het hoogtepunt is de wedstrijd in Montreal waarin Hart buiten zijn medeweten verliest. Ook zonder interesse in worstelen een sterk portret.",
 "duur": 94,
 "imdb": 8.0,
 "rt": null,
@@ -1213,7 +1363,12 @@
 "streaming": "Plex (gratis met reclame)",
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Een jaar met worstelaar Bret Hart, die achter de schermen strijdt met zijn baas Vince McMahon. Inclusief het beruchte verraad van Montreal.",
+"kort_en": "A year with wrestler Bret Hart as he battles his boss Vince McMahon behind the scenes. Including the infamous Montreal betrayal.",
+"beschrijving_en": "Paul Jay followed Bret Hart in 1997, when he was still the WWF's biggest star and wondering whether to switch promotions. The film shows how the theatre of wrestling and the real business world blur together. The climax is the match in Montreal in which Hart loses without his knowledge. A strong portrait even if you have no interest in wrestling.",
+"onderwerp_en": "Wrestler Bret Hart",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "qiJ3yJTW9_A",
@@ -1222,7 +1377,7 @@
 "lijst": "docu",
 "genre": "true crime/maatschappij",
 "onderwerp": "Misbruik in de katholieke kerk",
-"beschrijving": "Dove oud-leerlingen van een school in Wisconsin brengen misbruik door een priester aan het licht.",
+"beschrijving": "Alex Gibney laat vier mannen in gebarentaal vertellen over het misbruik door pater Lawrence Murphy, die tientallen dove jongens misbruikte. Hun stemmen worden ingesproken door acteurs. Gibney volgt het spoor van hun klachten tot in Rome en laat zien hoe de kerk misbruik toedekte. Een zorgvuldige en schokkende film.",
 "duur": 107,
 "imdb": 8.0,
 "rt": 98,
@@ -1231,7 +1386,12 @@
 "onderwerpen": [
 "truecrime",
 "maatschappij"
-]
+],
+"kort": "Dove oud-leerlingen van een school in Wisconsin brengen het misbruik door een priester naar buiten, en botsen daarbij met het Vaticaan. Een stille aanklacht.",
+"kort_en": "Deaf former pupils of a school in Wisconsin expose abuse by a priest and come up against the Vatican. A quiet indictment.",
+"beschrijving_en": "Alex Gibney lets four men describe in sign language the abuse by Father Lawrence Murphy, who abused dozens of deaf boys. Their voices are provided by actors. Gibney follows their complaints all the way to Rome and shows how the church covered up abuse. A careful and shocking film.",
+"onderwerp_en": "Abuse in the Catholic Church",
+"taal_en": "English"
 },
 {
 "id": "9Ji_XQjfZvY",
@@ -1240,7 +1400,7 @@
 "lijst": "docu",
 "genre": "true crime/sport",
 "onderwerp": "Larry Nassar-schandaal",
-"beschrijving": "Turnsters en hun families vertellen over het misbruik door arts Larry Nassar en de doofpot eromheen.",
+"beschrijving": "Erin Lee Carr spreekt met turnsters, ouders en journalisten van The Indianapolis Star, die het verhaal in 2016 naar buiten brachten. Ze laat zien hoe een cultuur van gehoorzaamheid en medailles misbruik mogelijk maakte. De film eindigt bij de rechtszaak waarin meer dan honderdvijftig vrouwen hun verklaring aflegden. Aangrijpend en belangrijk.",
 "duur": 89,
 "imdb": 8.0,
 "rt": 100,
@@ -1249,7 +1409,12 @@
 "onderwerpen": [
 "truecrime",
 "sport"
-]
+],
+"kort": "Turnsters vertellen hoe teamarts Larry Nassar hen jarenlang misbruikte terwijl de bond wegkeek. Een moedige film over het breken van de stilte.",
+"kort_en": "Gymnasts describe how team doctor Larry Nassar abused them for years while the federation looked away. A brave film about breaking the silence.",
+"beschrijving_en": "Erin Lee Carr talks to gymnasts, parents and journalists at The Indianapolis Star, who broke the story in 2016. She shows how a culture of obedience and medals enabled the abuse. The film ends with the court hearing in which more than 150 women gave statements. Moving and important.",
+"onderwerp_en": "The Larry Nassar scandal",
+"taal_en": "English"
 },
 {
 "id": "vs7pJaFpxVM",
@@ -1258,7 +1423,7 @@
 "lijst": "docu",
 "genre": "filmgeschiedenis/biografie",
 "onderwerp": "Leni Riefenstahl",
-"beschrijving": "Leni Riefenstahl blikt terug op haar carrière en haar rol in de nazipropaganda.",
+"beschrijving": "Ray Müller sprak urenlang met Riefenstahl over haar werk als actrice, haar baanbrekende films Triumph des Willens en Olympia, en haar latere leven als fotografe in Afrika. Zij benadrukt steeds dat ze alleen kunstenares was en niets van politiek wist. Müller stelt kritische vragen en laat haar soms woedend worden. Drie uur lang een indrukwekkende confrontatie.",
 "duur": 181,
 "imdb": 8.0,
 "rt": 96,
@@ -1267,7 +1432,12 @@
 "onderwerpen": [
 "kunst",
 "mensen"
-]
+],
+"kort": "De negentigjarige Leni Riefenstahl blikt terug op haar loopbaan als filmmaakster, inclusief haar propagandafilms voor Hitler. Een fascinerend en ongemakkelijk portret.",
+"kort_en": "The ninety-year-old Leni Riefenstahl looks back on her career as a filmmaker, including her propaganda films for Hitler. A fascinating and uncomfortable portrait.",
+"beschrijving_en": "Ray Müller spent hours talking with Riefenstahl about her work as an actress, her groundbreaking films Triumph of the Will and Olympia, and her later life as a photographer in Africa. She keeps insisting she was only an artist who knew nothing of politics. Müller asks critical questions and at times makes her furious. Three hours of compelling confrontation.",
+"onderwerp_en": "Leni Riefenstahl",
+"taal_en": "German"
 },
 {
 "id": "wxpf-xN12fM",
@@ -1276,7 +1446,7 @@
 "lijst": "docu",
 "genre": "maatschappij/economie",
 "onderwerp": "Monsanto",
-"beschrijving": "Marie-Monique Robin onderzoekt de geschiedenis en praktijken van het agrochemische concern Monsanto.",
+"beschrijving": "Robin begint achter haar computer met openbare documenten en reist daarna naar de VS, India, Mexico en Paraguay. Ze spreekt met boeren, wetenschappers en oud-medewerkers over de gevolgen van de producten en de lobby van het concern. De film was een groot succes in Frankrijk. Monsanto weerspreekt veel conclusies.",
 "duur": 109,
 "imdb": 8.0,
 "rt": null,
@@ -1285,7 +1455,12 @@
 "onderwerpen": [
 "maatschappij",
 "politiek"
-]
+],
+"kort": "Journaliste Marie-Monique Robin onderzoekt de geschiedenis van Monsanto, van PCB's en Agent Orange tot genetisch gemodificeerde gewassen. Een stevige onderzoeksfilm.",
+"kort_en": "Journalist Marie-Monique Robin investigates the history of Monsanto, from PCBs and Agent Orange to genetically modified crops. A hard-hitting investigative film.",
+"beschrijving_en": "Robin starts at her computer with public documents, then travels to the US, India, Mexico and Paraguay. She talks to farmers, scientists and former employees about the effects of the company's products and its lobbying. The film was a big success in France. Monsanto disputes many of its conclusions.",
+"onderwerp_en": "Monsanto",
+"taal_en": "French"
 },
 {
 "id": "YHg3RATSMeA",
