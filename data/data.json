@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-23 12:23",
+"versie": "2026-12-23 12:26",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -1469,7 +1469,7 @@
 "lijst": "docu",
 "genre": "maatschappij/politiek",
 "onderwerp": "Wapengeweld in de VS",
-"beschrijving": "Michael Moore onderzoekt de wapencultuur in de VS na het bloedbad op Columbine High School.",
+"beschrijving": "Moore onderzoekt de Amerikaanse liefde voor wapens, van een bank die een geweer weggeeft bij een nieuwe rekening tot de wapenlobby van de NRA en Charlton Heston. Hij vergelijkt de VS met Canada, waar ook veel wapens zijn maar veel minder doden vallen. Zijn conclusie wijst naar angst, aangewakkerd door media en politiek. Provocerend en niet altijd zorgvuldig, maar wel invloedrijk.",
 "duur": 120,
 "imdb": 7.9,
 "rt": 95,
@@ -1478,7 +1478,12 @@
 "onderwerpen": [
 "maatschappij",
 "politiek"
-]
+],
+"kort": "Na de schietpartij op Columbine High School vraagt Michael Moore zich af waarom Amerika zo gewelddadig is. Een Oscarwinnaar vol humor en woede.",
+"kort_en": "After the Columbine High School shooting, Michael Moore asks why America is so violent. An Oscar winner full of humour and anger.",
+"beschrijving_en": "Moore examines America's love of guns, from a bank that gives away a rifle when you open an account to the NRA gun lobby and Charlton Heston. He compares the US with Canada, which also has many guns but far fewer deaths. His conclusion points to fear, stoked by media and politics. Provocative and not always careful, but influential.",
+"onderwerp_en": "Gun violence in America",
+"taal_en": "English; title mentions Spanish subtitles"
 },
 {
 "id": "IqVXThss1z4",
@@ -1487,7 +1492,7 @@
 "lijst": "docu",
 "genre": "kunst",
 "onderwerp": "Streetart / Banksy",
-"beschrijving": "Over streetart en de mysterieuze Thierry Guetta, die zelf kunstenaar wordt; gepresenteerd als een film van Banksy.",
+"beschrijving": "Thierry Guetta filmde jarenlang straatkunstenaars in Los Angeles en Europa en kwam uiteindelijk bij Banksy terecht. Toen bleek dat Guetta geen film kon maken, draaide Banksy de rollen om en maakte hij zelf de documentaire. Intussen bouwde Guetta als Mr. Brainwash in korte tijd een enorme carrière op. Een slimme film over kunst, hype en echtheid die werd genomineerd voor een Oscar.",
 "duur": 86,
 "imdb": 7.9,
 "rt": 96,
@@ -1495,7 +1500,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Een excentrieke Fransman wil een film over Banksy maken en wordt zelf een gevierd straatkunstenaar. Grappig, en je weet nooit helemaal wat echt is.",
+"kort_en": "An eccentric Frenchman sets out to make a film about Banksy and becomes a celebrated street artist himself. Funny, and you never quite know what is real.",
+"beschrijving_en": "Thierry Guetta spent years filming street artists in Los Angeles and Europe and eventually got to Banksy. When it turned out Guetta couldn't make a film, Banksy turned the tables and made the documentary himself. Meanwhile Guetta, as Mr. Brainwash, built a huge career in no time. A clever, Oscar-nominated film about art, hype and authenticity.",
+"onderwerp_en": "Banksy and street art",
+"taal_en": "English"
 },
 {
 "id": "A0nsuuOfSHE",
@@ -1504,7 +1514,7 @@
 "lijst": "docu",
 "genre": "sport",
 "onderwerp": "Bergbeklimmen in de Andes",
-"beschrijving": "Joe Simpson en Simon Yates reconstrueren hun dramatische beklimming van de Siula Grande in Peru.",
+"beschrijving": "In 1985 beklommen Joe Simpson en Simon Yates de Siula Grande. Bij de afdaling brak Simpson zijn been en hing hij aan het touw boven een gletsjerspleet. Yates zag geen andere keus dan het touw door te snijden. Kevin Macdonald combineert interviews met de twee mannen en nagespeelde scènes, en laat zien hoe Simpson dagenlang terugkroop naar het kamp. Deze upload heeft mogelijk een Russische voice-over.",
 "duur": 106,
 "imdb": 7.9,
 "rt": 93,
@@ -1512,7 +1522,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Twee Britse klimmers raken in de Peruaanse Andes in de problemen, en een van hen moet het touw doorsnijden. Een overlevingsverhaal dat je niet loslaat.",
+"kort_en": "Two British climbers get into trouble in the Peruvian Andes, and one of them has to cut the rope. A survival story that won't let you go.",
+"beschrijving_en": "In 1985 Joe Simpson and Simon Yates climbed Siula Grande. On the descent Simpson broke his leg and ended up hanging on the rope above a crevasse. Yates saw no choice but to cut it. Kevin Macdonald combines interviews with both men and reconstructions, showing how Simpson crawled back to camp over several days. This upload may have a Russian voice-over.",
+"onderwerp_en": "Mountaineering survival in the Andes",
+"taal_en": "Possibly Russian voice-over over the English original"
 },
 {
 "id": "czqRprpPUqY",
@@ -1521,7 +1536,7 @@
 "lijst": "docu",
 "genre": "true crime",
 "onderwerp": "Onterechte veroordeling Randall Adams",
-"beschrijving": "Errol Morris onderzoekt de veroordeling van Randall Adams voor de moord op een politieagent in Dallas.",
+"beschrijving": "In 1976 werd in Dallas een agent doodgeschoten. Randall Adams kreeg de doodstraf, terwijl de jonge David Harris de belangrijkste getuige was. Morris sprak met iedereen die erbij betrokken was en speelde de nacht na in stijlvolle reconstructies, met muziek van Philip Glass. Na de film werd de zaak heropend en kwam Adams vrij. Deze upload heeft een Poolse voice-over.",
 "duur": 99,
 "imdb": 7.9,
 "rt": 100,
@@ -1529,7 +1544,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "truecrime"
-]
+],
+"kort": "Errol Morris onderzoekt de moord op een politieagent in Texas en laat zien dat de verkeerde man vastzit. De film hielp hem vrij te krijgen.",
+"kort_en": "Errol Morris investigates the murder of a police officer in Texas and shows that the wrong man is in prison. The film helped get him released.",
+"beschrijving_en": "In 1976 a police officer was shot dead in Dallas. Randall Adams was sentenced to death, while the young David Harris was the key witness. Morris spoke to everyone involved and staged the night in stylish reconstructions, with music by Philip Glass. After the film the case was reopened and Adams was freed. This upload has a Polish voice-over.",
+"onderwerp_en": "A wrongful conviction in Texas",
+"taal_en": "English with Polish voice-over"
 },
 {
 "id": "zs5sRmmGRDI",
@@ -1538,7 +1558,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/maatschappij",
 "onderwerp": "James Baldwin",
-"beschrijving": "Op basis van een onvoltooid manuscript van James Baldwin over ras in Amerika en zijn vermoorde vrienden.",
+"beschrijving": "Raoul Peck baseert zich op een onvoltooid manuscript waarin Baldwin schreef over zijn vrienden Medgar Evers, Malcolm X en Martin Luther King, alle drie vermoord. Samuel L. Jackson leest de tekst voor. Peck combineert archiefbeelden van Baldwin met Hollywoodfilms en recente beelden van protesten. Een film die je lang bijblijft.",
 "duur": 94,
 "imdb": 7.9,
 "rt": 99,
@@ -1547,7 +1567,12 @@
 "onderwerpen": [
 "geschiedenis",
 "maatschappij"
-]
+],
+"kort": "Met de woorden van schrijver James Baldwin vertelt de film de geschiedenis van racisme in Amerika. Krachtig, poëtisch en pijnlijk actueel.",
+"kort_en": "Using the words of writer James Baldwin, the film tells the history of racism in America. Powerful, poetic and painfully current.",
+"beschrijving_en": "Raoul Peck draws on an unfinished manuscript in which Baldwin wrote about his friends Medgar Evers, Malcolm X and Martin Luther King, all three murdered. Samuel L. Jackson reads the text. Peck combines archive footage of Baldwin with Hollywood films and recent images of protests. A film that stays with you.",
+"onderwerp_en": "James Baldwin and racism in America",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "32o4XMFT_eM",
@@ -1556,7 +1581,7 @@
 "lijst": "docu",
 "genre": "sport",
 "onderwerp": "Ali vs. Foreman, Rumble in the Jungle",
-"beschrijving": "Over het boksduel tussen Muhammad Ali en George Foreman in Zaïre in 1974.",
+"beschrijving": "De Rumble in the Jungle werd georganiseerd door Don King en betaald door dictator Mobutu. Leon Gast filmde de weken voor het gevecht, inclusief het muziekfestival met James Brown en B.B. King. Het duurde ruim twintig jaar voordat hij de film af kon maken. Norman Mailer en George Plimpton vertellen hoe Ali de veel sterkere Foreman versloeg.",
 "duur": 84,
 "imdb": 7.9,
 "rt": 100,
@@ -1564,7 +1589,12 @@
 "streaming": "Prime Video; Huur/koop: Amazon Video (huur/koop)",
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Muhammad Ali en George Foreman vechten in 1974 in Kinshasa om de wereldtitel. Een Oscarwinnaar vol muziek, sfeer en Ali op zijn best.",
+"kort_en": "Muhammad Ali and George Foreman fight for the world title in Kinshasa in 1974. An Oscar winner full of music, atmosphere and Ali at his best.",
+"beschrijving_en": "The Rumble in the Jungle was organised by Don King and paid for by dictator Mobutu. Leon Gast filmed the weeks before the fight, including the music festival with James Brown and B.B. King. It took him more than twenty years to finish the film. Norman Mailer and George Plimpton describe how Ali beat the much stronger Foreman.",
+"onderwerp_en": "The Rumble in the Jungle",
+"taal_en": "English (upload has a Spanish title)"
 },
 {
 "id": "sO_UVjrx_b0",
@@ -1573,7 +1603,7 @@
 "lijst": "docu",
 "genre": "politiek/maatschappij",
 "onderwerp": "Bezetting Westoever / Bil'in",
-"beschrijving": "Een Palestijnse boer filmt jarenlang de protesten in zijn dorp Bil'in tegen de Israëlische afscheidingsmuur.",
+"beschrijving": "Emad Burnat kocht een camera toen zijn zoon werd geboren en begon de wekelijkse protesten in Bil'in op de Westelijke Jordaanoever te filmen. Samen met de Israëlische filmmaker Guy Davidi maakte hij er een film van. Je ziet vrienden gearresteerd en gedood worden, en zijn zoon opgroeien te midden van het geweld. De film werd genomineerd voor een Oscar.",
 "duur": 107,
 "imdb": 7.9,
 "rt": 96,
@@ -1582,7 +1612,12 @@
 "onderwerpen": [
 "politiek",
 "maatschappij"
-]
+],
+"kort": "Een Palestijnse boer filmt vijf jaar lang het verzet in zijn dorp tegen de Israëlische afscheidingsmuur. Elke camera die hij gebruikt gaat kapot.",
+"kort_en": "A Palestinian farmer spends five years filming his village's resistance to the Israeli separation barrier. Every camera he uses gets broken.",
+"beschrijving_en": "Emad Burnat bought a camera when his son was born and began filming the weekly protests in Bil'in in the West Bank. Together with Israeli filmmaker Guy Davidi he turned the footage into a film. You see friends arrested and killed, and his son growing up amid the violence. The film was nominated for an Oscar.",
+"onderwerp_en": "Palestinian protest in Bil'in",
+"taal_en": "Arabic and Hebrew; English subtitles"
 },
 {
 "id": "50SJcnxysVQ",
@@ -1591,7 +1626,7 @@
 "lijst": "docu",
 "genre": "sport",
 "onderwerp": "Isle of Man TT",
-"beschrijving": "Over de gevaarlijke motorraces op het eiland Man en de coureurs die eraan meedoen.",
+"beschrijving": "De Tourist Trophy op het eiland Man is een van de gevaarlijkste races ter wereld, met muren, huizen en lantaarnpalen langs de baan. De film volgt vooral de eigenzinnige vrachtwagenmonteur Guy Martin, die steeds net niet wint. Indrukwekkende camerabeelden laten zien hoe snel het gaat. Er komen ook familieleden aan het woord van coureurs die er verongelukten.",
 "duur": 104,
 "imdb": 7.9,
 "rt": 100,
@@ -1599,7 +1634,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Motorcoureurs racen met meer dan 300 kilometer per uur over gewone wegen tijdens de Isle of Man TT. Met de charismatische Guy Martin in de hoofdrol.",
+"kort_en": "Motorcycle racers hit more than 300 kilometres an hour on ordinary roads at the Isle of Man TT. Starring the charismatic Guy Martin.",
+"beschrijving_en": "The Tourist Trophy on the Isle of Man is one of the most dangerous races in the world, with walls, houses and lampposts lining the course. The film mainly follows the headstrong lorry mechanic Guy Martin, who keeps narrowly missing out on victory. Stunning camera work shows just how fast it goes. Relatives of riders who were killed also speak.",
+"onderwerp_en": "Isle of Man TT races",
+"taal_en": "English; Czech subtitles"
 },
 {
 "id": "SoEu1_q_pXM",
@@ -1608,7 +1648,7 @@
 "lijst": "docu",
 "genre": "kunst/oorlog",
 "onderwerp": "Oorlogsfotograaf James Nachtwey",
-"beschrijving": "Christian Frei volgt oorlogsfotograaf James Nachtwey tijdens zijn werk in conflictgebieden.",
+"beschrijving": "Twee jaar lang reisde Frei met Nachtwey naar Kosovo, Indonesië, Palestina en Zuid-Afrika. Door een kleine camera op Nachtweys toestel zie je precies wat hij ziet als hij fotografeert. De stille, bescheiden fotograaf vertelt weinig, maar collega's en redacteuren vullen aan. Een film over de vraag of je ellende moet laten zien, en hoe. Genomineerd voor een Oscar.",
 "duur": 97,
 "imdb": 7.9,
 "rt": 80,
@@ -1617,7 +1657,12 @@
 "onderwerpen": [
 "kunst",
 "geschiedenis"
-]
+],
+"kort": "Christian Frei volgt oorlogsfotograaf James Nachtwey met een camera op zijn eigen fotocamera. Je kijkt letterlijk over zijn schouder mee.",
+"kort_en": "Christian Frei follows war photographer James Nachtwey with a camera mounted on his own camera. You literally look over his shoulder.",
+"beschrijving_en": "For two years Frei travelled with Nachtwey to Kosovo, Indonesia, Palestine and South Africa. A small camera mounted on Nachtwey's camera shows exactly what he sees as he shoots. The quiet, modest photographer says little, but colleagues and editors fill in. A film about whether and how suffering should be shown. Nominated for an Oscar.",
+"onderwerp_en": "War photographer James Nachtwey",
+"taal_en": "English; title mentions Spanish subtitles"
 },
 {
 "id": "r1_FXae4Qy8",
@@ -1626,7 +1671,7 @@
 "lijst": "docu",
 "genre": "sport",
 "onderwerp": "Tegenstanders van Muhammad Ali",
-"beschrijving": "Vijftien boksers vertellen over hun gevechten tegen Muhammad Ali en wat hij voor hen betekende.",
+"beschrijving": "Pete McCormack sprak met tien boksers die tegen Ali in de ring stonden, onder wie Frazier, Foreman, Ken Norton en Larry Holmes. Ze vertellen over zijn snelheid, zijn praatjes en zijn invloed buiten de sport. Ook hun eigen levens komen aan bod, van armoede tot roem. Archiefbeelden van de gevechten maken het compleet.",
 "duur": 101,
 "imdb": 7.9,
 "rt": null,
@@ -1634,7 +1679,12 @@
 "streaming": "Lionsgate+ (Amazon Channel); Huur/koop: Apple TV (huur/koop), Amazon Video (huur/koop)",
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Tegenstanders van Muhammad Ali, van Joe Frazier tot George Foreman, vertellen over hun gevechten met hem. Een portret vanuit de andere hoek van de ring.",
+"kort_en": "Muhammad Ali's opponents, from Joe Frazier to George Foreman, talk about fighting him. A portrait from the other corner of the ring.",
+"beschrijving_en": "Pete McCormack talked to ten boxers who fought Ali, including Frazier, Foreman, Ken Norton and Larry Holmes. They talk about his speed, his trash talk and his influence beyond sport. Their own lives also feature, from poverty to fame. Archive footage of the fights completes the picture.",
+"onderwerp_en": "Muhammad Ali through his opponents",
+"taal_en": "English"
 },
 {
 "id": "xb1RlZ_FRh4",
@@ -1643,7 +1693,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Doofblinden",
-"beschrijving": "Werner Herzog portretteert Fini Straubinger, doofblind sinds haar jeugd, en haar inzet voor lotgenoten.",
+"beschrijving": "Fini Straubinger werd als tiener doof en blind en lag daarna jarenlang in bed. Later ging ze andere doofblinden opzoeken en leerde ze hen communiceren via een tastalfabet in de hand. Herzog laat zien hoe eenzaam hun wereld kan zijn en hoe veel een aanraking betekent. Een van zijn mooiste documentaires.",
 "duur": 85,
 "imdb": 7.9,
 "rt": 100,
@@ -1651,7 +1701,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Werner Herzog volgt Fini Straubinger, een doofblinde vrouw die andere doofblinden helpt. Een stil en ontroerend vroeg werk van Herzog.",
+"kort_en": "Werner Herzog follows Fini Straubinger, a deaf-blind woman who helps other deaf-blind people. A quiet and moving early Herzog film.",
+"beschrijving_en": "Fini Straubinger became deaf and blind as a teenager and spent years in bed. Later she began visiting other deaf-blind people and taught them to communicate with a tactile alphabet tapped into the hand. Herzog shows how lonely their world can be and how much a touch can mean. One of his finest documentaries.",
+"onderwerp_en": "Deaf-blind people in Germany",
+"taal_en": "German; English subtitles"
 },
 {
 "id": "fHs9Fjwms7o",
@@ -1660,7 +1715,7 @@
 "lijst": "docu",
 "genre": "natuur",
 "onderwerp": "Plasticvervuiling",
-"beschrijving": "Duikers en wetenschappers onderzoeken de oorzaken en gevolgen van plasticvervuiling in de oceanen.",
+"beschrijving": "Craig Leeson en Tanya Streeter reisden naar twintig plekken op aarde om te zien wat plastic doet met zeeën, dieren en mensen. Ze tonen vogels met magen vol plastic en gemeenschappen die tussen het afval leven. De film legt ook uit hoe microplastics in ons eten komen. Aan het eind volgen oplossingen.",
 "duur": 100,
 "imdb": 7.9,
 "rt": null,
@@ -1668,7 +1723,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "natuur"
-]
+],
+"kort": "Een journalist en een vrijduiker gaan op zoek naar een blauwe vinvis en vinden overal plastic. Een wereldwijd onderzoek naar plastic in de oceaan.",
+"kort_en": "A journalist and a free diver set out to film a blue whale and find plastic everywhere. A worldwide investigation into plastic in the ocean.",
+"beschrijving_en": "Craig Leeson and Tanya Streeter travelled to twenty locations to see what plastic does to oceans, animals and people. They show birds with stomachs full of plastic and communities living among waste. The film also explains how microplastics get into our food. It ends with possible solutions.",
+"onderwerp_en": "Plastic pollution in the oceans",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "8GqS02osOT4",
@@ -1677,7 +1737,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Lost Boys van Soedan",
-"beschrijving": "Drie Soedanese vluchtelingen, behorend tot de 'Lost Boys', beginnen een nieuw leven in de Verenigde Staten.",
+"beschrijving": "Tijdens de burgeroorlog in Soedan vluchtten duizenden jongens te voet naar Ethiopië en Kenia. Christopher Quinn volgt drie van hen die naar de VS mogen, waar ze voor het eerst roltrappen, kerstbomen en supermarkten zien. Ze werken hard, sturen geld naar huis en zoeken naar hun familie. Nicole Kidman vertelt. De film won prijzen op Sundance.",
 "duur": 89,
 "imdb": 7.9,
 "rt": 91,
@@ -1685,7 +1745,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Drie Lost Boys van Soedan beginnen een nieuw leven in Amerika na jaren in een vluchtelingenkamp. Warm, grappig en soms verdrietig.",
+"kort_en": "Three Lost Boys of Sudan start a new life in America after years in a refugee camp. Warm, funny and at times sad.",
+"beschrijving_en": "During the civil war in Sudan thousands of boys fled on foot to Ethiopia and Kenya. Christopher Quinn follows three of them who are allowed into the US, where they see escalators, Christmas trees and supermarkets for the first time. They work hard, send money home and search for their families. Narrated by Nicole Kidman. The film won awards at Sundance.",
+"onderwerp_en": "Lost Boys of Sudan",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "x594aHSdG2U",
@@ -1694,7 +1759,7 @@
 "lijst": "docu",
 "genre": "eten/cultuur",
 "onderwerp": "Sushichef Jiro Ono",
-"beschrijving": "Portret van de bejaarde sushimeester Jiro Ono en zijn zoektocht naar perfectie.",
+"beschrijving": "David Gelb filmde Jiro, zijn zonen en zijn leerlingen, die jarenlang moeten oefenen voor ze een ei mogen bakken. Je ziet hoe vis wordt ingekocht op de vismarkt van Tsukiji en hoe elk stuk sushi wordt bereid. Oudste zoon Yoshikazu moet ooit zijn vader opvolgen. Een prachtig gefilmd portret met muziek van Philip Glass.",
 "duur": 82,
 "imdb": 7.8,
 "rt": 99,
@@ -1703,7 +1768,12 @@
 "onderwerpen": [
 "maatschappij",
 "kunst"
-]
+],
+"kort": "De 85-jarige Jiro Ono runt een sushirestaurant met tien plekken in een Tokiose metrostation, en heeft drie Michelinsterren. Over perfectie als levenswerk.",
+"kort_en": "85-year-old Jiro Ono runs a ten-seat sushi restaurant in a Tokyo metro station, with three Michelin stars. About perfection as a life's work.",
+"beschrijving_en": "David Gelb filmed Jiro, his sons and his apprentices, who must practise for years before they may cook an egg. You see fish bought at Tokyo's Tsukiji market and how every piece of sushi is prepared. Eldest son Yoshikazu must one day succeed his father. A beautifully shot portrait with music by Philip Glass.",
+"onderwerp_en": "Sushi master Jiro Ono",
+"taal_en": "Japanese; Portuguese and Spanish subtitles"
 },
 {
 "id": "u52tAWH1Yys",
@@ -1712,7 +1782,7 @@
 "lijst": "docu",
 "genre": "eten/sport",
 "onderwerp": "Plantaardige voeding en sport",
-"beschrijving": "Onderzoekt de invloed van plantaardige voeding op de prestaties van topsporters.",
+"beschrijving": "James Wilks, voormalig UFC-vechter, zoekt na een blessure naar de beste voeding voor herstel. Hij spreekt met sporters als Arnold Schwarzenegger, Lewis Hamilton en Novak Djokovic, en met artsen en wetenschappers. De film stelt dat vlees niet nodig is voor kracht. Voedingsdeskundigen hebben kritiek op sommige experimenten in de film.",
 "duur": 86,
 "imdb": 7.8,
 "rt": 67,
@@ -1721,7 +1791,12 @@
 "onderwerpen": [
 "maatschappij",
 "sport"
-]
+],
+"kort": "Een vechtsporter onderzoekt of topsporters beter presteren op een plantaardig dieet. Overtuigend gebracht, maar ook omstreden.",
+"kort_en": "A combat trainer investigates whether top athletes perform better on a plant-based diet. Persuasively made, but also contested.",
+"beschrijving_en": "James Wilks, a former UFC fighter, looks for the best diet for recovery after an injury. He talks to athletes such as Arnold Schwarzenegger, Lewis Hamilton and Novak Djokovic, and to doctors and scientists. The film argues that meat is not needed for strength. Nutrition experts have criticised some of the experiments shown.",
+"onderwerp_en": "Plant-based diets in sport",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "uX7cq3mL-JM",
@@ -1730,7 +1805,7 @@
 "lijst": "docu",
 "genre": "kunst/maatschappij",
 "onderwerp": "Agnès Varda en JR in Frankrijk",
-"beschrijving": "Agnès Varda en kunstenaar JR reizen door het Franse platteland en maken portretten van de mensen die ze ontmoeten.",
+"beschrijving": "Varda en JR reizen in een busje dat werkt als fotohokje. Ze ontmoeten mijnwerkers, havenarbeiders, boeren en een postbode en maken van hun portretten reusachtige kunstwerken. Tussendoor praten de twee over ouderdom, vriendschap en Varda's slechter wordende ogen. Een film vol warmte die werd genomineerd voor een Oscar.",
 "duur": 90,
 "imdb": 7.8,
 "rt": 99,
@@ -1739,7 +1814,12 @@
 "onderwerpen": [
 "kunst",
 "maatschappij"
-]
+],
+"kort": "De bejaarde filmmaakster Agnès Varda en fotograaf JR trekken door Frankrijk en plakken enorme portretten van gewone mensen op muren. Speels en ontroerend.",
+"kort_en": "Veteran filmmaker Agnès Varda and photographer JR travel around France pasting giant portraits of ordinary people on walls. Playful and moving.",
+"beschrijving_en": "Varda and JR travel in a van that works as a photo booth. They meet miners, dockworkers, farmers and a postman and turn their portraits into huge artworks. Along the way the two talk about age, friendship and Varda's failing eyesight. A warm film that was nominated for an Oscar.",
+"onderwerp_en": "Agnès Varda and JR",
+"taal_en": "French"
 },
 {
 "id": "vm9eqd77KRQ",
@@ -1748,7 +1828,7 @@
 "lijst": "docu",
 "genre": "filmgeschiedenis",
 "onderwerp": "Making-of Fitzcarraldo",
-"beschrijving": "Les Blank volgt Werner Herzog tijdens de chaotische opnames van Fitzcarraldo in de Amazone.",
+"beschrijving": "Herzog wilde een stoomschip van 300 ton over een heuvel laten slepen, zonder trucs. De opnames liepen uit door ziekte, een grensconflict, het vertrek van hoofdrolspeler Jason Robards en spanningen met de lokale bevolking. Klaus Kinski nam het daarna over. Herzogs monologen over de jungle zijn beroemd geworden. Een van de beste films over het maken van een film.",
 "duur": 86,
 "imdb": 7.8,
 "rt": 92,
@@ -1756,7 +1836,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Les Blank filmde de chaotische opnames van Werner Herzogs Fitzcarraldo in de jungle van Peru. Een schip over een berg trekken, letterlijk.",
+"kort_en": "Les Blank filmed the chaotic shoot of Werner Herzog's Fitzcarraldo in the Peruvian jungle. Hauling a ship over a mountain, literally.",
+"beschrijving_en": "Herzog wanted to haul a 300-ton steamship over a hill, with no tricks. The shoot was delayed by illness, a border conflict, the departure of lead actor Jason Robards and tensions with local people. Klaus Kinski then took over. Herzog's monologues about the jungle have become famous. One of the best films about making a film.",
+"onderwerp_en": "The making of Fitzcarraldo",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "HrlbdK28szs",
@@ -1765,7 +1850,7 @@
 "lijst": "docu",
 "genre": "kunst/maatschappij",
 "onderwerp": "Kunstenaar Vik Muniz en afvalrapers",
-"beschrijving": "Vik Muniz maakt kunst van afval samen met de afvalrapers van de vuilnisbelt Jardim Gramacho in Rio de Janeiro.",
+"beschrijving": "Op Jardim Gramacho zochten duizenden mensen naar recyclebaar materiaal. Muniz werkt met een aantal van hen om met het afval zelf grote portretten te maken, die later op veilingen worden verkocht. De film volgt hoe de deelnemers veranderen, en stelt de vraag wat er gebeurt als het project voorbij is. Genomineerd voor een Oscar.",
 "duur": 100,
 "imdb": 7.8,
 "rt": 100,
@@ -1774,7 +1859,12 @@
 "onderwerpen": [
 "kunst",
 "maatschappij"
-]
+],
+"kort": "Kunstenaar Vik Muniz maakt portretten van afvalrapers op de grootste vuilnisbelt ter wereld, bij Rio de Janeiro. Over kunst die levens verandert.",
+"kort_en": "Artist Vik Muniz makes portraits of waste pickers at the world's largest landfill near Rio de Janeiro. About art that changes lives.",
+"beschrijving_en": "At Jardim Gramacho thousands of people sorted through rubbish for recyclable materials. Muniz works with some of them to create large portraits out of the waste itself, later sold at auction. The film follows how the participants change and asks what happens when the project ends. Nominated for an Oscar.",
+"onderwerp_en": "Vik Muniz and the waste pickers of Rio",
+"taal_en": "Portuguese and English; English subtitles"
 },
 {
 "id": "tzl-mTsGVFw",
@@ -1783,7 +1873,7 @@
 "lijst": "docu",
 "genre": "true crime/maatschappij",
 "onderwerp": "Gijzeling in Rio de Janeiro",
-"beschrijving": "Reconstructie van de gijzeling in bus 174 in Rio in 2000 en het leven van de gijzelnemer.",
+"beschrijving": "José Padilha gebruikt de tv-beelden van de urenlange gijzeling en spreekt met gijzelaars, agenten en mensen die de dader kenden. Sandro do Nascimento bleek een straatkind te zijn dat het bloedbad bij de Candelária-kerk in 1993 overleefde. Zo wordt de film een aanklacht tegen hoe Brazilië met arme kinderen omgaat. Beklemmend tot het einde.",
 "duur": 118,
 "imdb": 7.8,
 "rt": 96,
@@ -1792,7 +1882,12 @@
 "onderwerpen": [
 "truecrime",
 "maatschappij"
-]
+],
+"kort": "In 2000 gijzelt een jonge man een bus in Rio de Janeiro, live op televisie. De film reconstrueert wat er gebeurde en wie hij was.",
+"kort_en": "In 2000 a young man hijacks a bus in Rio de Janeiro, live on television. The film reconstructs what happened and who he was.",
+"beschrijving_en": "José Padilha uses the TV footage of the hours-long siege and talks to hostages, police officers and people who knew the hijacker. Sandro do Nascimento turned out to be a street child who survived the 1993 Candelária church massacre. The film becomes an indictment of how Brazil treats poor children. Gripping to the very end.",
+"onderwerp_en": "The Bus 174 hijacking in Rio",
+"taal_en": "Portuguese"
 },
 {
 "id": "mzDW1G2ulqg",
@@ -1801,7 +1896,7 @@
 "lijst": "docu",
 "genre": "geschiedenis",
 "onderwerp": "Bomaanslag Birmingham 1963",
-"beschrijving": "Spike Lee over de bomaanslag op een kerk in Birmingham in 1963, waarbij vier meisjes omkwamen.",
+"beschrijving": "Leden van de Ku Klux Klan legden een bom bij de 16th Street Baptist Church. Lee spreekt met familieleden en vrienden van Addie Mae Collins, Denise McNair, Carole Robertson en Cynthia Wesley. Hij laat zien hoe de aanslag de burgerrechtenbeweging versterkte. De film werd genomineerd voor een Oscar.",
 "duur": 102,
 "imdb": 7.8,
 "rt": 100,
@@ -1809,7 +1904,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "Spike Lee vertelt over de vier zwarte meisjes die in 1963 omkwamen bij een bomaanslag op een kerk in Birmingham, Alabama. Een aangrijpend stuk burgerrechtengeschiedenis.",
+"kort_en": "Spike Lee tells the story of the four Black girls killed in a 1963 church bombing in Birmingham, Alabama. A moving piece of civil rights history.",
+"beschrijving_en": "Members of the Ku Klux Klan planted a bomb at the 16th Street Baptist Church. Lee talks to relatives and friends of Addie Mae Collins, Denise McNair, Carole Robertson and Cynthia Wesley. He shows how the bombing strengthened the civil rights movement. The film was nominated for an Oscar.",
+"onderwerp_en": "The 1963 Birmingham church bombing",
+"taal_en": "English"
 },
 {
 "id": "7-ZfRSSau3Q",
@@ -1818,7 +1918,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/true crime",
 "onderwerp": "Beleg van Waco 1993",
-"beschrijving": "Kritische reconstructie van het beleg van de Branch Davidians in Waco door FBI en ATF.",
+"beschrijving": "William Gazecki gebruikt beelden van de verhoren in het Congres, nieuwsbeelden en infraroodopnamen van de FBI. Hij stelt vragen over de inval van de ATF, de 51 dagen durende belegering en de brand waarmee het eindigde. Ook overlevenden en experts komen aan het woord. Een lange film die werd genomineerd voor een Oscar.",
 "duur": 165,
 "imdb": 7.8,
 "rt": 87,
@@ -1827,7 +1927,12 @@
 "onderwerpen": [
 "geschiedenis",
 "truecrime"
-]
+],
+"kort": "Een nauwgezette reconstructie van de belegering van de Branch Davidians in Waco in 1993, waarbij tachtig mensen omkwamen. Kritisch over de rol van de overheid.",
+"kort_en": "A meticulous reconstruction of the 1993 siege of the Branch Davidians in Waco, in which some eighty people died. Critical of the government's role.",
+"beschrijving_en": "William Gazecki uses footage of the congressional hearings, news coverage and FBI infrared recordings. He raises questions about the ATF raid, the 51-day siege and the fire that ended it. Survivors and experts also speak. A long film that was nominated for an Oscar.",
+"onderwerp_en": "The Waco siege",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "qvo28NUtwM0",
@@ -1836,7 +1941,7 @@
 "lijst": "docu",
 "genre": "geschiedenis",
 "onderwerp": "Shackletons Antarctica-expeditie",
-"beschrijving": "Shackletons expeditie naar Antarctica (1914-1916), met authentieke foto's en filmbeelden van Frank Hurley.",
+"beschrijving": "Het schip Endurance werd door het pakijs vermalen, waarna de bemanning maandenlang op ijsschotsen leefde. Shackleton voer met een paar man in een open boot naar South Georgia om hulp te halen. George Butler combineert de foto's en filmbeelden van Hurley met interviews met nabestaanden. Liam Neeson vertelt. Een van de grootste overlevingsverhalen ooit.",
 "duur": 97,
 "imdb": 7.8,
 "rt": 95,
@@ -1844,7 +1949,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "Ernest Shackleton en zijn mannen raken in 1915 vast in het Antarctische ijs en moeten zien te overleven. Met de originele beelden van fotograaf Frank Hurley.",
+"kort_en": "Ernest Shackleton and his men get stuck in the Antarctic ice in 1915 and must find a way to survive. With the original footage by photographer Frank Hurley.",
+"beschrijving_en": "The ship Endurance was crushed by pack ice, after which the crew lived for months on ice floes. Shackleton sailed with a few men in an open boat to South Georgia to fetch help. George Butler combines Hurley's photos and film footage with interviews with descendants. Narrated by Liam Neeson. One of the greatest survival stories ever.",
+"onderwerp_en": "Shackleton's Endurance expedition",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "JWHZLRmu1ts",
@@ -1853,7 +1963,7 @@
 "lijst": "docu",
 "genre": "sport/geschiedenis",
 "onderwerp": "Philippe Petit / Twin Towers",
-"beschrijving": "Philippe Petit en zijn vrienden vertellen hoe hij in 1974 over een koord tussen de Twin Towers liep.",
+"beschrijving": "James Marsh vertelt hoe de Franse koorddanser met vrienden jarenlang zijn illegale stunt voorbereidde. Ze smokkelden zware kabels de torens in en verstopten zich voor bewakers. Petit liep bijna een uur heen en weer op 400 meter hoogte. Met interviews, archiefbeelden en reconstructies, en zonder de latere aanslagen te noemen.",
 "duur": 94,
 "imdb": 7.7,
 "rt": 100,
@@ -1862,7 +1972,12 @@
 "onderwerpen": [
 "sport",
 "geschiedenis"
-]
+],
+"kort": "In 1974 loopt Philippe Petit op een koord tussen de Twin Towers in New York. Een Oscarwinnaar die voelt als een kraakfilm.",
+"kort_en": "In 1974 Philippe Petit walks a tightrope between the Twin Towers in New York. An Oscar winner that plays like a heist film.",
+"beschrijving_en": "James Marsh tells how the French high-wire artist and his friends spent years planning the illegal stunt. They smuggled heavy cables into the towers and hid from guards. Petit walked back and forth for almost an hour, 400 metres up. With interviews, archive footage and reconstructions, and without mentioning the later attacks.",
+"onderwerp_en": "Philippe Petit's Twin Towers walk",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "4C2nt72h0cQ",
@@ -1871,7 +1986,7 @@
 "lijst": "docu",
 "genre": "kunst/experimenteel",
 "onderwerp": "Vervalsing en waarheid",
-"beschrijving": "Orson Welles' speelse essayfilm over kunstvervalser Elmyr de Hory, biograaf Clifford Irving en de aard van waarheid.",
+"beschrijving": "Welles gebruikt materiaal van François Reichenbach over De Hory, die schilderijen van Picasso en Matisse vervalste. Zijn biograaf Irving bleek zelf een nep-biografie van Howard Hughes te hebben geschreven. Welles speelt als goochelaar met de kijker en vertelt ook over zijn eigen War of the Worlds. Een vroeg voorbeeld van de essayfilm.",
 "duur": 89,
 "imdb": 7.7,
 "rt": 88,
@@ -1879,7 +1994,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Orson Welles maakt een speels essay over vervalsing, met kunstvervalser Elmyr de Hory en schrijver Clifford Irving. Niets is wat het lijkt.",
+"kort_en": "Orson Welles makes a playful essay about forgery, featuring art forger Elmyr de Hory and writer Clifford Irving. Nothing is what it seems.",
+"beschrijving_en": "Welles uses material by François Reichenbach about De Hory, who forged paintings by Picasso and Matisse. His biographer Irving turned out to have written a fake biography of Howard Hughes himself. Welles plays with the viewer like a magician and also talks about his own War of the Worlds. An early example of the essay film.",
+"onderwerp_en": "Art forgery",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "eH38LwwvvEY",
@@ -1888,7 +2008,7 @@
 "lijst": "docu",
 "genre": "true crime/geschiedenis",
 "onderwerp": "Cocainehandel in Miami",
-"beschrijving": "Hoe de cocaïnehandel Miami in de jaren zeventig en tachtig veranderde in een gewelddadige stad.",
+"beschrijving": "Billy Corben spreekt met smokkelaars Jon Roberts en Mickey Munday en met huurmoordenaar Jorge Ayala, die werkte voor Griselda Blanco. Ze vertellen hoe drugsgeld de stad opbouwde en hoe het geweld uit de hand liep. Agenten en journalisten vullen aan. Snel gemonteerd met muziek van Jan Hammer, de componist van Miami Vice.",
 "duur": 118,
 "imdb": 7.7,
 "rt": null,
@@ -1897,7 +2017,12 @@
 "onderwerpen": [
 "truecrime",
 "geschiedenis"
-]
+],
+"kort": "Hoe Miami in de jaren tachtig het centrum werd van de cocaïnehandel. Smokkelaars, huurmoordenaars en agenten vertellen het zelf.",
+"kort_en": "How Miami became the centre of the cocaine trade in the 1980s. Smugglers, hitmen and police tell the story themselves.",
+"beschrijving_en": "Billy Corben talks to smugglers Jon Roberts and Mickey Munday and to hitman Jorge Ayala, who worked for Griselda Blanco. They describe how drug money built the city and how the violence spiralled out of control. Police and journalists fill in. Fast-paced, with music by Jan Hammer, composer of Miami Vice.",
+"onderwerp_en": "The Miami cocaine trade",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "LeiMinfuBoY",
@@ -1906,7 +2031,7 @@
 "lijst": "docu",
 "genre": "kunst/experimenteel",
 "onderwerp": "Japan en Afrika / geheugen",
-"beschrijving": "Chris Markers essayfilm in brieven, over reizen, herinnering en het leven in Japan en Afrika.",
+"beschrijving": "Een vrouwenstem leest brieven voor van een fictieve cameraman die over de wereld reist. Hij denkt na over het dagelijks leven in Tokio, de revolutie in Afrika en Hitchcocks Vertigo. Beelden en gedachten springen van de hak op de tak, maar vormen samen een meditatie over hoe we ons dingen herinneren. Dit is de Engelse versie.",
 "duur": 104,
 "imdb": 7.7,
 "rt": 87,
@@ -1914,7 +2039,12 @@
 "streaming": "MUBI; MUBI (Amazon Channel)",
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Chris Marker maakt een filmisch essay over geheugen en tijd, met beelden uit Japan, Guinee-Bissau en IJsland. Een van de invloedrijkste essayfilms ooit.",
+"kort_en": "Chris Marker makes a cinematic essay on memory and time, with images from Japan, Guinea-Bissau and Iceland. One of the most influential essay films ever.",
+"beschrijving_en": "A woman's voice reads letters from a fictional cameraman travelling the world. He reflects on everyday life in Tokyo, revolution in Africa and Hitchcock's Vertigo. Images and thoughts jump around, but together form a meditation on how we remember. This is the English version.",
+"onderwerp_en": "Memory and time",
+"taal_en": "English version (voice-over); subtitles in several languages"
 },
 {
 "id": "Fqk_VUMzY_M",
@@ -1923,7 +2053,7 @@
 "lijst": "docu",
 "genre": "politiek/technologie",
 "onderwerp": "Stuxnet",
-"beschrijving": "Alex Gibney over Stuxnet, het computervirus dat het Iraanse nucleaire programma moest saboteren.",
+"beschrijving": "In 2010 ontdekten beveiligingsonderzoekers een ongekend geavanceerd virus. Gibney volgt hoe ze het ontrafelden en spreekt met oud-medewerkers van inlichtingendiensten, van wie sommigen anoniem. Een actrice spreekt de woorden in van een bron uit de NSA. De film waarschuwt dat digitale wapens zonder regels worden ingezet.",
 "duur": 114,
 "imdb": 7.7,
 "rt": 90,
@@ -1932,7 +2062,12 @@
 "onderwerpen": [
 "politiek",
 "wetenschap"
-]
+],
+"kort": "Alex Gibney onderzoekt Stuxnet, het computervirus waarmee de VS en Israël het Iraanse atoomprogramma saboteerden. Over de cyberoorlog die al begonnen is.",
+"kort_en": "Alex Gibney investigates Stuxnet, the computer worm the US and Israel used to sabotage Iran's nuclear programme. About the cyberwar that has already begun.",
+"beschrijving_en": "In 2010 security researchers discovered an unprecedentedly sophisticated virus. Gibney follows how they unpicked it and talks to former intelligence officials, some anonymously. An actress voices the words of an NSA source. The film warns that digital weapons are being used without rules.",
+"onderwerp_en": "Stuxnet and cyberwarfare",
+"taal_en": "English"
 },
 {
 "id": "VKcipQi7NrA",
@@ -1941,7 +2076,7 @@
 "lijst": "docu",
 "genre": "sport",
 "onderwerp": "Rolstoelrugby",
-"beschrijving": "Rivaliteit tussen de rolstoelrugbyteams van de VS en Canada, en het leven van de spelers.",
+"beschrijving": "Henry-Alex Rubin en Dana Adam Shapiro volgen het Amerikaanse team, met de felle Mark Zupan, en de rivaliteit met Canada, waar oud-ster Joe Soares coach is geworden. De spelers vertellen openhartig over hun ongelukken, seks en hun leven in een rolstoel. Ook een man die net verlamd is raakt geïnspireerd. Genomineerd voor een Oscar.",
 "duur": 86,
 "imdb": 7.7,
 "rt": 98,
@@ -1949,7 +2084,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Rolstoelrugbyers knallen op elkaar met gepantserde rolstoelen, op weg naar de Paralympische Spelen. Stoer, grappig en zonder medelijden.",
+"kort_en": "Wheelchair rugby players smash into each other in armoured wheelchairs on the road to the Paralympics. Tough, funny and without pity.",
+"beschrijving_en": "Henry-Alex Rubin and Dana Adam Shapiro follow the US team, with the fiery Mark Zupan, and the rivalry with Canada, now coached by former star Joe Soares. The players talk frankly about their accidents, sex and life in a wheelchair. A newly paralysed man is also inspired. Nominated for an Oscar.",
+"onderwerp_en": "Wheelchair rugby",
+"taal_en": "English; Dutch subtitles included"
 },
 {
 "id": "h9e-AMkFa4Y",
@@ -1958,7 +2098,7 @@
 "lijst": "docu",
 "genre": "maatschappij/kunst",
 "onderwerp": "Arenlezers en verspilling",
-"beschrijving": "Agnès Varda bezoekt mensen die rapen wat anderen achterlaten, en denkt na over verspilling en ouder worden.",
+"beschrijving": "Varda begint bij het schilderij De arenleesters van Millet en zoekt de moderne versie op. Ze ontmoet boeren, daklozen, kunstenaars en een man met een master in biologie die van de markt leeft. Met haar kleine digitale camera filmt ze ook haar eigen handen en haar ouder worden. Liefdevol, grappig en scherp.",
 "duur": 79,
 "imdb": 7.7,
 "rt": 95,
@@ -1967,7 +2107,12 @@
 "onderwerpen": [
 "maatschappij",
 "kunst"
-]
+],
+"kort": "Agnès Varda gaat langs mensen die achterblijvend voedsel en spullen verzamelen, van akkers tot markten. Een persoonlijk essay over verspilling.",
+"kort_en": "Agnès Varda visits people who gather leftover food and objects, from fields to markets. A personal essay about waste.",
+"beschrijving_en": "Varda starts from Millet's painting The Gleaners and seeks out its modern equivalent. She meets farmers, homeless people, artists and a man with a biology degree who lives off market leftovers. With her small digital camera she also films her own hands and her ageing. Loving, funny and sharp.",
+"onderwerp_en": "Gleaning and waste",
+"taal_en": "French; Portuguese subtitles"
 },
 {
 "id": "wI8K6xqr61g",
@@ -1976,7 +2121,7 @@
 "lijst": "docu",
 "genre": "maatschappij/natuur",
 "onderwerp": "Jagers in Siberië",
-"beschrijving": "Een jaar in het leven van pelsjagers in de Siberische taiga.",
+"beschrijving": "In het dorp Bakhta aan de Jenisej leven mensen grotendeels van de natuur. Je ziet hoe ze ski's maken, vallen zetten en de lange winter doorkomen met hun honden. Herzog bewerkte een Russische tv-serie tot deze film en voegde zijn eigen commentaar toe. Rustig, mooi en vol vakmanschap.",
 "duur": 94,
 "imdb": 7.7,
 "rt": 88,
@@ -1985,7 +2130,12 @@
 "onderwerpen": [
 "maatschappij",
 "natuur"
-]
+],
+"kort": "Een jaar met pelsjagers in een afgelegen dorp in de Siberische taiga. Werner Herzog vertelt en monteerde de beelden van Dmitry Vasyukov.",
+"kort_en": "A year with fur trappers in a remote village in the Siberian taiga. Werner Herzog narrates, working from footage by Dmitry Vasyukov.",
+"beschrijving_en": "In the village of Bakhta on the Yenisei, people live largely off nature. You see them make skis, set traps and get through the long winter with their dogs. Herzog reworked a Russian TV series into this film and added his own narration. Calm, beautiful and full of craftsmanship.",
+"onderwerp_en": "Trappers in the Siberian taiga",
+"taal_en": "English; Croatian subtitles"
 },
 {
 "id": "OFS8SpwioZ4",
@@ -1994,7 +2144,7 @@
 "lijst": "docu",
 "genre": "maatschappij/geschiedenis",
 "onderwerp": "Gehandicaptenbeweging in de VS",
-"beschrijving": "Hoe een zomerkamp voor jongeren met een beperking uitgroeide tot een beweging voor burgerrechten.",
+"beschrijving": "Camp Jened in New York was een plek waar jongeren met een handicap gewoon zichzelf konden zijn. Medemaker James LeBrecht was er zelf. Veel kampgangers, onder wie Judith Heumann, voerden later actie voor gelijke rechten, met een bezetting van een overheidsgebouw in 1977. De film werd geproduceerd door Barack en Michelle Obama en genomineerd voor een Oscar.",
 "duur": 107,
 "imdb": 7.7,
 "rt": 100,
@@ -2003,7 +2153,12 @@
 "onderwerpen": [
 "maatschappij",
 "geschiedenis"
-]
+],
+"kort": "Een zomerkamp voor gehandicapte tieners in de jaren zeventig groeit uit tot de kern van een burgerrechtenbeweging. Vrolijk en strijdbaar.",
+"kort_en": "A 1970s summer camp for disabled teenagers grows into the core of a civil rights movement. Joyful and militant.",
+"beschrijving_en": "Camp Jened in New York was a place where young people with disabilities could simply be themselves. Co-director James LeBrecht was there himself. Many campers, including Judith Heumann, later campaigned for equal rights, including a 1977 occupation of a government building. Produced by Barack and Michelle Obama and nominated for an Oscar.",
+"onderwerp_en": "Disability rights movement",
+"taal_en": "English"
 },
 {
 "id": "Tq_tg-OBfVE",
@@ -2012,7 +2167,7 @@
 "lijst": "docu",
 "genre": "true crime",
 "onderwerp": "Central Park Five",
-"beschrijving": "De zaak van vijf tieners die onterecht werden veroordeeld voor een verkrachting in Central Park in 1989.",
+"beschrijving": "Ken Burns, Sarah Burns en David McMahon laten de vijf mannen zelf vertellen hoe ze na urenlange verhoren valse bekentenissen aflegden. Media en politiek, onder wie Donald Trump met een paginagrote advertentie, eisten harde straffen. In 2002 bekende de echte dader. Een helder en boos makend document.",
 "duur": 119,
 "imdb": 7.7,
 "rt": 92,
@@ -2020,7 +2175,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "truecrime"
-]
+],
+"kort": "Vijf zwarte en Latijns-Amerikaanse tieners worden in 1989 ten onrechte veroordeeld voor een verkrachting in Central Park. Een schrijnend verhaal over racisme en justitie.",
+"kort_en": "Five Black and Latino teenagers are wrongly convicted of a rape in Central Park in 1989. A harrowing story of racism and justice.",
+"beschrijving_en": "Ken Burns, Sarah Burns and David McMahon let the five men describe how they gave false confessions after hours of interrogation. The media and politicians, including Donald Trump with a full-page newspaper ad, demanded harsh punishment. In 2002 the real perpetrator confessed. A clear and infuriating document.",
+"onderwerp_en": "The Central Park Five",
+"taal_en": "English"
 },
 {
 "id": "wz-1XN8wJqI",
@@ -2029,7 +2189,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Daklozen in New Yorkse tunnels",
-"beschrijving": "Marc Singer portretteert daklozen die in de metrotunnels onder New York leven.",
+"beschrijving": "De Brit Marc Singer trok bij de bewoners van de Freedom Tunnel in en filmde jarenlang met hun hulp. Ze vertellen over drugs, verlies en overleven, maar ook over humor en vriendschap. Als de spoorwegmaatschappij hen wil verwijderen, volgt een strijd om nieuwe woningen. Met muziek van DJ Shadow.",
 "duur": 82,
 "imdb": 7.7,
 "rt": 94,
@@ -2037,7 +2197,12 @@
 "streaming": "Plex (gratis met reclame)",
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Een groep daklozen woont in de tunnels onder New York, in zelfgebouwde hutten. Gefilmd in zwart-wit door iemand die er zelf woonde.",
+"kort_en": "A group of homeless people live in the tunnels beneath New York, in self-built shacks. Shot in black and white by someone who lived there himself.",
+"beschrijving_en": "Briton Marc Singer moved in with the residents of the Freedom Tunnel and filmed for years with their help. They talk about drugs, loss and survival, but also humour and friendship. When the railway company wants them out, a fight for new housing follows. With music by DJ Shadow.",
+"onderwerp_en": "Homeless people in New York tunnels",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "rwp0Bx0awoE",
@@ -2046,7 +2211,7 @@
 "lijst": "docu",
 "genre": "maatschappij/economie",
 "onderwerp": "Kledingindustrie",
-"beschrijving": "Over de menselijke en ecologische prijs van goedkope kleding en fast fashion.",
+"beschrijving": "Na de instorting van Rana Plaza in 2013, waarbij meer dan 1100 mensen omkwamen, onderzoekt Morgan de fast-fashionindustrie. Hij laat zien hoe lage lonen, pesticiden en enorme afvalbergen samenhangen met onze kledingkasten. Naaister Shima uit Dhaka vertelt over haar werk en haar vakbond. Een heldere film die aanzet tot nadenken.",
 "duur": 92,
 "imdb": 7.7,
 "rt": 63,
@@ -2055,7 +2220,12 @@
 "onderwerpen": [
 "maatschappij",
 "politiek"
-]
+],
+"kort": "Wat is de echte prijs van goedkope kleding? Andrew Morgan reist van Bangladesh tot Texas langs naaisters, katoenboeren en modemerken.",
+"kort_en": "What is the real price of cheap clothing? Andrew Morgan travels from Bangladesh to Texas to meet garment workers, cotton farmers and fashion brands.",
+"beschrijving_en": "After the 2013 collapse of Rana Plaza, which killed more than 1,100 people, Morgan investigates the fast-fashion industry. He shows how low wages, pesticides and huge waste mountains are linked to our wardrobes. Garment worker Shima from Dhaka talks about her job and her union. A clear film that makes you think.",
+"onderwerp_en": "Fast fashion",
+"taal_en": "English; automatic English subtitles"
 },
 {
 "id": "0nVwRIwMzkE",
@@ -2064,7 +2234,7 @@
 "lijst": "docu",
 "genre": "filmgeschiedenis/kunst",
 "onderwerp": "Studio Ghibli",
-"beschrijving": "Kijkje achter de schermen bij Studio Ghibli, met Hayao Miyazaki, Isao Takahata en producent Toshio Suzuki.",
+"beschrijving": "Mami Sunada volgde Miyazaki terwijl hij The Wind Rises maakte, en Isao Takahata tegelijk werkte aan The Tale of the Princess Kaguya. Je ziet de dagelijkse routine in de studio, de discussies met producent Toshio Suzuki en Miyazaki's sombere gedachten over de wereld. Hij kondigde in die periode zijn pensioen aan. Voor liefhebbers van animatie een feest.",
 "duur": 118,
 "imdb": 7.7,
 "rt": 92,
@@ -2072,7 +2242,12 @@
 "streaming": "Niet beschikbaar op streamingdiensten (JustWatch NL)",
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Een jaar achter de schermen bij Studio Ghibli, met de werkende Hayao Miyazaki. Een rustig portret van een meester en zijn studio.",
+"kort_en": "A year behind the scenes at Studio Ghibli with Hayao Miyazaki at work. A calm portrait of a master and his studio.",
+"beschrijving_en": "Mami Sunada followed Miyazaki as he made The Wind Rises, while Isao Takahata worked on The Tale of the Princess Kaguya. You see the daily routine at the studio, the discussions with producer Toshio Suzuki and Miyazaki's gloomy thoughts about the world. He announced his retirement during that period. A treat for animation fans.",
+"onderwerp_en": "Studio Ghibli and Hayao Miyazaki",
+"taal_en": "Japanese"
 },
 {
 "id": "QH5C7LU2W6A",
