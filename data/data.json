@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-23 12:41",
+"versie": "2026-12-23 12:44",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -5949,7 +5949,7 @@
 "lijst": "docu",
 "genre": "natuur",
 "onderwerp": "Straatkatten van Istanbul",
-"beschrijving": "Ceyda Torun filmde vanaf kathoogte, met camera's die door de straten glijden. Je leert katten kennen als de dievegge Sarı, de jager Psikopat en de netjes Bengü. Bewoners vertellen wat de katten voor hen betekenen en hoe ze helpen om om te gaan met eenzaamheid en verlies. Ook de veranderende stad komt in beeld.",
+"beschrijving": "Ceyda Torun filmde vanaf kathoogte, met camera's die door de straten glijden. Je leert katten kennen als de slimme bedelaarster Sarı, de jaloerse Psikopat en de aanhankelijke Bengü. Bewoners vertellen wat de katten voor hen betekenen en hoe ze helpen om om te gaan met eenzaamheid en verlies. Ook de veranderende stad komt in beeld.",
 "duur": 79,
 "imdb": null,
 "rt": null,
@@ -5961,7 +5961,7 @@
 ],
 "kort": "Zeven straatkatten in Istanbul en de mensen die voor ze zorgen. Een lieve en verrassend filosofische film over een stad en haar dieren.",
 "kort_en": "Seven street cats in Istanbul and the people who look after them. A sweet and surprisingly philosophical film about a city and its animals.",
-"beschrijving_en": "Ceyda Torun filmed at cat height, with cameras gliding through the streets. You get to know cats such as the thief Sarı, the hunter Psikopat and the tidy Bengü. Residents talk about what the cats mean to them and how they help them cope with loneliness and loss. The changing city also comes into view.",
+"beschrijving_en": "Ceyda Torun filmed at cat height, with cameras gliding through the streets. You get to know cats such as the hustler Sarı, the jealous Psikopat and the affectionate Bengü. Residents talk about what the cats mean to them and how they help them cope with loneliness and loss. The changing city also comes into view.",
 "onderwerp_en": "Street cats of Istanbul",
 "taal_en": "Turkish (subtitles unknown)"
 },
@@ -6298,7 +6298,7 @@
 "lijst": "docu",
 "genre": "Nederlands/biografie",
 "onderwerp": "Roy Dames' broer Harry",
-"beschrijving": "Persoonlijke film van Roy Dames over zijn broer Harry.",
+"beschrijving": "Na jaren films over de Amsterdamse onderwereld en verslaving maakt Roy Dames een portret van iemand die hem na staat: zijn broer Harry. Op zijn bekende directe manier komt hij dicht bij zijn hoofdpersoon. Een Nederlandse film van ongeveer een uur.",
 "duur": 54,
 "imdb": null,
 "rt": null,
@@ -6307,7 +6307,12 @@
 "playlist": null,
 "onderwerpen": [
 "mensen"
-]
+],
+"kort": "Een persoonlijke film van Roy Dames over zijn broer Harry. Dames richt zijn camera dit keer op zijn eigen familie.",
+"kort_en": "A personal film by Roy Dames about his brother Harry. This time Dames turns his camera on his own family.",
+"beschrijving_en": "After years of films about Amsterdam's underworld and addiction, Roy Dames makes a portrait of someone close to him: his brother Harry. In his familiar direct style he gets close to his subject. A Dutch film of about an hour.",
+"onderwerp_en": "Roy Dames's brother Harry",
+"taal_en": "Dutch"
 },
 {
 "id": "EoMi95tfgP4",
@@ -6316,7 +6321,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/politiek",
 "onderwerp": "Freud, PR en de consumentenmaatschappij",
-"beschrijving": "Adam Curtis volgt hoe Edward Bernays en de familie Freud de psychoanalyse inzetten voor reclame en politiek, en zo het verlangende individu in het centrum van de samenleving zetten. Alle vier de delen in één video.",
+"beschrijving": "Het verhaal begint bij Edward Bernays, een neef van Freud, die in de jaren twintig de pr-industrie uitvond. Hij liet vrouwen roken als symbool van vrijheid en verkocht producten door in te spelen op onbewuste verlangens. Curtis volgt hoe politici als Bill Clinton en Tony Blair later dezelfde technieken gebruikten met focusgroepen. Alle vier de delen in één video.",
 "duur": 234,
 "imdb": null,
 "rt": null,
@@ -6326,7 +6331,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "Adam Curtis laat zien hoe de ideeën van Sigmund Freud werden gebruikt om consumenten en kiezers te sturen. Een van zijn bekendste series, in één video.",
+"kort_en": "Adam Curtis shows how Sigmund Freud's ideas were used to steer consumers and voters. One of his best-known series, in a single video.",
+"beschrijving_en": "The story begins with Edward Bernays, Freud's nephew, who invented the PR industry in the 1920s. He got women smoking as a symbol of freedom and sold products by appealing to unconscious desires. Curtis traces how politicians such as Bill Clinton and Tony Blair later used the same techniques with focus groups. All four parts in one video.",
+"onderwerp_en": "Freud, PR and politics",
+"taal_en": "English"
 },
 {
 "id": "yK3wz-OyR1U",
@@ -6335,7 +6345,7 @@
 "lijst": "docu",
 "genre": "politiek/geschiedenis",
 "onderwerp": "Neoconservatisme, islamisme en angst",
-"beschrijving": "Adam Curtis vergelijkt de opkomst van de Amerikaanse neoconservatieven en het radicale islamisme, en laat zien hoe politici angst gingen gebruiken in plaats van idealen. Alle drie de delen in één video.",
+"beschrijving": "Curtis volgt twee mannen: Sayyid Qutb, een Egyptische denker die de westerse cultuur verwierp, en Leo Strauss, een Amerikaanse filosoof die de neoconservatieven inspireerde. Beide bewegingen wilden een samenleving redden van individualisme. Na 11 september zou de dreiging van Al Qaida volgens Curtis zijn overdreven om politieke macht te krijgen. Prikkelend en omstreden.",
 "duur": 178,
 "imdb": null,
 "rt": null,
@@ -6345,26 +6355,12 @@
 "onderwerpen": [
 "politiek",
 "geschiedenis"
-]
-},
-{
-"id": "Gr7T07WfIhM",
-"titel": "HyperNormalisation",
-"jaar": 2016,
-"lijst": "docu",
-"genre": "politiek/maatschappij",
-"onderwerp": "Hoe de wereld onbegrijpelijk werd",
-"beschrijving": "Adam Curtis betoogt dat politici, bankiers en techbedrijven sinds de jaren zeventig een vereenvoudigde nepwereld hebben gebouwd, en dat iedereen dat weet maar het accepteert.",
-"duur": 167,
-"imdb": null,
-"rt": null,
-"taal": "Engels",
-"streaming": null,
-"playlist": null,
-"onderwerpen": [
-"politiek",
-"maatschappij"
-]
+],
+"kort": "Adam Curtis vergelijkt de opkomst van de Amerikaanse neoconservatieven en het radicale islamisme. Zijn stelling: beide verkochten angst.",
+"kort_en": "Adam Curtis compares the rise of American neoconservatives and radical Islamism. His argument: both sold fear.",
+"beschrijving_en": "Curtis follows two men: Sayyid Qutb, an Egyptian thinker who rejected Western culture, and Leo Strauss, an American philosopher who inspired the neoconservatives. Both movements wanted to save society from individualism. After 9/11, Curtis argues, the threat from Al Qaeda was exaggerated to gain political power. Provocative and controversial.",
+"onderwerp_en": "Neoconservatism and radical Islamism",
+"taal_en": "English"
 },
 {
 "id": "TbdRAIpH_I4",
@@ -6373,7 +6369,7 @@
 "lijst": "docu",
 "genre": "politiek/maatschappij",
 "onderwerp": "Speltheorie, marktdenken en vrijheid",
-"beschrijving": "Adam Curtis onderzoekt hoe een wantrouwig mensbeeld uit de speltheorie en de Koude Oorlog de basis werd van markthervormingen, en wat dat deed met ons idee van vrijheid. Alle drie de delen in één video.",
+"beschrijving": "Curtis begint bij wiskundige John Nash en de psychiatrie van R.D. Laing, die mensen zagen als rationele, egoïstische wezens. Dat idee belandde in de economie en in het beleid van Thatcher, Clinton en Blair, met doelen en cijfers voor alles. Volgens Curtis maakte dit ons niet vrijer maar juist gevangen. Een uitdagende reeks.",
 "duur": 180,
 "imdb": null,
 "rt": null,
@@ -6383,7 +6379,12 @@
 "onderwerpen": [
 "politiek",
 "maatschappij"
-]
+],
+"kort": "Adam Curtis onderzoekt hoe een wantrouwig mensbeeld uit de speltheorie en de Koude Oorlog de basis werd van de moderne politiek. Drie delen in één video.",
+"kort_en": "Adam Curtis examines how a distrustful view of humanity from game theory and the Cold War became the basis of modern politics. Three parts in one video.",
+"beschrijving_en": "Curtis starts with mathematician John Nash and the psychiatry of R.D. Laing, who saw people as rational, selfish beings. That idea found its way into economics and into the policies of Thatcher, Clinton and Blair, with targets and figures for everything. According to Curtis this didn't make us freer, but trapped us. A challenging series.",
+"onderwerp_en": "Freedom and modern politics",
+"taal_en": "English"
 },
 {
 "id": "OeY45imitsQ",
@@ -6392,7 +6393,7 @@
 "lijst": "docu",
 "genre": "politiek/geschiedenis",
 "onderwerp": "Individualisme, macht en complotdenken",
-"beschrijving": "Zesdelige 'emotionele geschiedenis' van de moderne wereld: Adam Curtis verweeft levens uit China, Groot-Brittannië, de VS en Rusland tot een verhaal over hoe het individualisme ons machteloos maakte. Alle zes de delen in één video.",
+"beschrijving": "Curtis volgt onder anderen Jiang Qing, de vrouw van Mao, Michael X uit Trinidad en Londen, en Afeni Shakur, de moeder van Tupac. Hij stelt dat het individualisme ons machteloos maakte en dat de elites geen nieuw toekomstbeeld meer hebben. De reeks is lang, maar zit vol verrassende verhalen. Alle zes de delen in één video.",
 "duur": 477,
 "imdb": null,
 "rt": null,
@@ -6402,7 +6403,12 @@
 "onderwerpen": [
 "politiek",
 "geschiedenis"
-]
+],
+"kort": "Een zesdelige emotionele geschiedenis van de moderne wereld. Adam Curtis verweeft levens uit China, Groot-Brittannië, de VS en Rusland.",
+"kort_en": "A six-part emotional history of the modern world. Adam Curtis weaves together lives from China, Britain, the US and Russia.",
+"beschrijving_en": "Curtis follows, among others, Jiang Qing, Mao's wife, Michael X from Trinidad and London, and Afeni Shakur, Tupac's mother. He argues that individualism left us powerless and that the elites no longer have a vision of the future. The series is long but full of surprising stories. All six parts in one video.",
+"onderwerp_en": "An emotional history of the modern world",
+"taal_en": "English"
 },
 {
 "id": "uqx2EDopvgM",
@@ -6411,7 +6417,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/politiek",
 "onderwerp": "De ineenstorting van de Sovjet-Unie",
-"beschrijving": "Adam Curtis laat ruw BBC-materiaal uit Rusland zonder commentaar voor zich spreken: hoe gewone Russen en de elite de val van het communisme en de chaos van de jaren negentig beleefden. Alle zeven de delen in één video.",
+"beschrijving": "Curtis kreeg toegang tot duizenden uren onbewerkt materiaal van BBC-cameramensen in Moskou. Hij monteerde het tot een reeks van zeven delen over de periode 1985 tot 1999, van Gorbatsjov tot de opkomst van Poetin. Alleen korte tekstkaarten geven uitleg. Je ziet armoede, oorlog in Tsjetsjenië, oligarchen en wanhoop. Indrukwekkend en zwaar.",
 "duur": 408,
 "imdb": null,
 "rt": null,
@@ -6421,7 +6427,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "Adam Curtis laat ruw BBC-materiaal uit Rusland voor zich spreken: hoe gewone Russen en de elite de val van de Sovjet-Unie beleefden. Zonder commentaar.",
+"kort_en": "Adam Curtis lets raw BBC footage from Russia speak for itself: how ordinary Russians and the elite lived through the fall of the Soviet Union. Without narration.",
+"beschrijving_en": "Curtis gained access to thousands of hours of unedited material shot by BBC crews in Moscow. He edited it into a seven-part series covering 1985 to 1999, from Gorbachev to the rise of Putin. Only brief title cards provide context. You see poverty, war in Chechnya, oligarchs and despair. Powerful and heavy.",
+"onderwerp_en": "Russia 1985-1999",
+"taal_en": "Russian and English; English subtitles"
 },
 {
 "id": "4oOPgUZkwM4",
@@ -6430,7 +6441,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/wetenschap",
 "onderwerp": "Het geloof in technocratie en wetenschap",
-"beschrijving": "Adam Curtis over de gevaren van rationeel en wetenschappelijk denken in politiek en samenleving. Aflevering 1 van 6: The Engineer's Plot.",
+"beschrijving": "In The Engineers' Plot laat Curtis zien hoe de Sovjetleiders geloofden dat ze de samenleving konden ontwerpen als een machine. Ingenieurs en planners kregen grote macht, met desastreuze gevolgen. Het is de eerste van zes afleveringen van Pandora's Box, waarvoor Curtis een BAFTA won.",
 "duur": 45,
 "imdb": null,
 "rt": null,
@@ -6440,7 +6451,12 @@
 "onderwerpen": [
 "geschiedenis",
 "wetenschap"
-]
+],
+"kort": "Adam Curtis over de gevaren van rationeel en wetenschappelijk denken in de politiek. Aflevering 1 gaat over de Sovjet-Unie.",
+"kort_en": "Adam Curtis on the dangers of rational and scientific thinking in politics. Episode 1 is about the Soviet Union.",
+"beschrijving_en": "In The Engineers' Plot, Curtis shows how Soviet leaders believed they could design society like a machine. Engineers and planners gained great power, with disastrous consequences. It is the first of six episodes of Pandora's Box, for which Curtis won a BAFTA.",
+"onderwerp_en": "Soviet planning",
+"taal_en": "English"
 },
 {
 "id": "_4ixBUFSmd0",
@@ -6449,7 +6465,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/wetenschap",
 "onderwerp": "Het geloof in technocratie en wetenschap",
-"beschrijving": "Adam Curtis over de gevaren van rationeel en wetenschappelijk denken in politiek en samenleving. Aflevering 2 van 6: To the Brink of Eternity.",
+"beschrijving": "Curtis volgt de denkers van de RAND Corporation, die met modellen en berekeningen een kernoorlog wilden beheersen. Hun ideeën bepaalden het Amerikaanse beleid, ook in Vietnam. Hij laat zien hoe de werkelijkheid zich niet aan de modellen hield. Tweede van zes afleveringen.",
 "duur": 45,
 "imdb": null,
 "rt": null,
@@ -6459,7 +6475,12 @@
 "onderwerpen": [
 "geschiedenis",
 "wetenschap"
-]
+],
+"kort": "Pandora's Box, aflevering 2: hoe Amerikaanse strategen de Koude Oorlog met wiskunde en speltheorie wilden winnen.",
+"kort_en": "Pandora's Box, episode 2: how American strategists tried to win the Cold War with mathematics and game theory.",
+"beschrijving_en": "Curtis follows the thinkers of the RAND Corporation, who tried to manage nuclear war with models and calculations. Their ideas shaped American policy, including in Vietnam. He shows how reality refused to follow the models. Second of six episodes.",
+"onderwerp_en": "Cold War game theory",
+"taal_en": "English"
 },
 {
 "id": "cNvgEQ0RHs8",
@@ -6468,7 +6489,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/wetenschap",
 "onderwerp": "Het geloof in technocratie en wetenschap",
-"beschrijving": "Adam Curtis over de gevaren van rationeel en wetenschappelijk denken in politiek en samenleving. Aflevering 3 van 6: The League of Gentlemen.",
+"beschrijving": "Curtis laat zien hoe na de oorlog economen in Groot-Brittannië met modellen en planning de economie wilden beheersen. Telkens beloofden nieuwe theorieën groei en stabiliteit, en telkens liep het anders. Met veel archief van politici en economen. Derde van zes afleveringen.",
 "duur": 45,
 "imdb": null,
 "rt": null,
@@ -6478,7 +6499,12 @@
 "onderwerpen": [
 "geschiedenis",
 "wetenschap"
-]
+],
+"kort": "Pandora's Box, aflevering 3: hoe Britse economen dachten de economie te kunnen sturen als een machine.",
+"kort_en": "Pandora's Box, episode 3: how British economists thought they could steer the economy like a machine.",
+"beschrijving_en": "Curtis shows how post-war economists in Britain tried to control the economy with models and planning. Time and again new theories promised growth and stability, and time and again things turned out differently. With lots of archive footage of politicians and economists. Third of six episodes.",
+"onderwerp_en": "British economic planning",
+"taal_en": "English"
 },
 {
 "id": "hrxcsDyyGdo",
@@ -6487,7 +6513,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/wetenschap",
 "onderwerp": "Het geloof in technocratie en wetenschap",
-"beschrijving": "Adam Curtis over de gevaren van rationeel en wetenschappelijk denken in politiek en samenleving. Aflevering 4 van 6: Goodbye Mrs Ant.",
+"beschrijving": "Na de Tweede Wereldoorlog werd DDT gezien als een wetenschappelijke overwinning op malaria en plagen. Curtis laat zien hoe het middel overal werd gespoten, tot Rachel Carson in Silent Spring waarschuwde voor de gevolgen. Een verhaal over blind vertrouwen in de wetenschap. Vierde van zes afleveringen.",
 "duur": 45,
 "imdb": null,
 "rt": null,
@@ -6497,7 +6523,12 @@
 "onderwerpen": [
 "geschiedenis",
 "wetenschap"
-]
+],
+"kort": "Pandora's Box, aflevering 4: het verhaal van DDT, het wondermiddel tegen insecten dat een milieuramp werd.",
+"kort_en": "Pandora's Box, episode 4: the story of DDT, the miracle insecticide that became an environmental disaster.",
+"beschrijving_en": "After World War II, DDT was seen as a scientific victory over malaria and pests. Curtis shows how it was sprayed everywhere, until Rachel Carson warned of the consequences in Silent Spring. A story about blind faith in science. Fourth of six episodes.",
+"onderwerp_en": "DDT",
+"taal_en": "English"
 },
 {
 "id": "UidPGHvBc4Y",
@@ -6506,7 +6537,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/wetenschap",
 "onderwerp": "Het geloof in technocratie en wetenschap",
-"beschrijving": "Adam Curtis over de gevaren van rationeel en wetenschappelijk denken in politiek en samenleving. Aflevering 5 van 6: Black Power.",
+"beschrijving": "Curtis volgt president Kwame Nkrumah, die met de Akosombo-dam in de Volta-rivier Ghana wilde industrialiseren. Westerse bedrijven en adviseurs profiteerden, terwijl de beloofde welvaart uitbleef. Nkrumah werd in 1966 afgezet. Vijfde van zes afleveringen.",
 "duur": 45,
 "imdb": null,
 "rt": null,
@@ -6516,7 +6547,12 @@
 "onderwerpen": [
 "geschiedenis",
 "wetenschap"
-]
+],
+"kort": "Pandora's Box, aflevering 5: hoe Ghana na de onafhankelijkheid met grote technische projecten de toekomst wilde bouwen.",
+"kort_en": "Pandora's Box, episode 5: how Ghana, after independence, tried to build the future with huge technical projects.",
+"beschrijving_en": "Curtis follows President Kwame Nkrumah, who wanted to industrialise Ghana with the Akosombo Dam on the Volta River. Western companies and advisers profited, while the promised prosperity failed to arrive. Nkrumah was overthrown in 1966. Fifth of six episodes.",
+"onderwerp_en": "Ghana and the Volta dam",
+"taal_en": "English"
 },
 {
 "id": "cJtSdFBBxWA",
@@ -6525,7 +6561,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/wetenschap",
 "onderwerp": "Het geloof in technocratie en wetenschap",
-"beschrijving": "Adam Curtis over de gevaren van rationeel en wetenschappelijk denken in politiek en samenleving. Aflevering 6 van 6: A is for Atom.",
+"beschrijving": "Curtis laat zien hoe kernenergie na de oorlog werd gepresenteerd als schone, bijna gratis stroom. Wetenschappers en overheden bagatelliseerden de risico's, tot ongelukken als Three Mile Island het vertrouwen ondermijnden. Laatste van zes afleveringen van Pandora's Box.",
 "duur": 45,
 "imdb": null,
 "rt": null,
@@ -6535,7 +6571,12 @@
 "onderwerpen": [
 "geschiedenis",
 "wetenschap"
-]
+],
+"kort": "Pandora's Box, aflevering 6: de beloftes en de gevaren van kernenergie.",
+"kort_en": "Pandora's Box, episode 6: the promises and dangers of nuclear power.",
+"beschrijving_en": "Curtis shows how nuclear power was presented after the war as clean, almost free electricity. Scientists and governments played down the risks, until accidents such as Three Mile Island undermined public trust. The last of six episodes of Pandora's Box.",
+"onderwerp_en": "Nuclear power",
+"taal_en": "English"
 },
 {
 "id": "Emb5BWQSfak",
@@ -6544,7 +6585,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/economie",
 "onderwerp": "Avonturiers en de opkomst van het durfkapitaal",
-"beschrijving": "Adam Curtis volgt een groep Britse avonturiers rond de Clermont Club die de macht van de politiek overnamen met geld. Aflevering 1 van 4: Who Pays Wins.",
+"beschrijving": "De eerste aflevering, Who Pays Wins, gaat over David Stirling, oprichter van de SAS, die na de oorlog als huurling en wapenhandelaar actief werd. Curtis laat zien hoe een kleine groep mannen buiten de politiek om invloed kreeg. The Mayfair Set won een BAFTA.",
 "duur": 44,
 "imdb": null,
 "rt": null,
@@ -6554,7 +6595,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "Adam Curtis volgt Britse avonturiers rond de Londense Clermont Club die met geld de macht van de politiek overnamen. Aflevering 1 van 4.",
+"kort_en": "Adam Curtis follows British adventurers around London's Clermont Club who used money to take power from politics. Episode 1 of 4.",
+"beschrijving_en": "The first episode, Who Pays Wins, is about David Stirling, founder of the SAS, who became active as a mercenary and arms dealer after the war. Curtis shows how a small group of men gained influence outside politics. The Mayfair Set won a BAFTA.",
+"onderwerp_en": "The Clermont Club set",
+"taal_en": "English"
 },
 {
 "id": "zpeoRKi8exk",
@@ -6563,7 +6609,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/economie",
 "onderwerp": "Avonturiers en de opkomst van het durfkapitaal",
-"beschrijving": "Adam Curtis volgt een groep Britse avonturiers rond de Clermont Club die de macht van de politiek overnamen met geld. Aflevering 2 van 4: Entrepreneur Spelt S.P.I.V..",
+"beschrijving": "Curtis vervolgt zijn verhaal over de mannen rond de Clermont Club, onder wie zakenman Jim Slater en James Goldsmith. Hij laat zien hoe zij met overnames en handel in aandelen het oude Britse bedrijfsleven op zijn kop zetten. Tweede van vier afleveringen.",
 "duur": 59,
 "imdb": null,
 "rt": null,
@@ -6573,7 +6619,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "The Mayfair Set, aflevering 2: hoe zakenmannen en avonturiers in de jaren zestig steeds meer macht kregen.",
+"kort_en": "The Mayfair Set, episode 2: how businessmen and adventurers gained more and more power in the 1960s.",
+"beschrijving_en": "Curtis continues his story of the men around the Clermont Club, including businessman Jim Slater and James Goldsmith. He shows how they turned old British industry upside down with takeovers and share dealing. Second of four episodes.",
+"onderwerp_en": "The Clermont Club set",
+"taal_en": "English"
 },
 {
 "id": "CD4tuHs86KA",
@@ -6582,7 +6633,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/economie",
 "onderwerp": "Avonturiers en de opkomst van het durfkapitaal",
-"beschrijving": "Adam Curtis volgt een groep Britse avonturiers rond de Clermont Club die de macht van de politiek overnamen met geld. Aflevering 3 van 4: Destroy the Technostructure.",
+"beschrijving": "Curtis volgt hoe de mannen uit de vorige afleveringen hun invloed uitbreidden, van de Britse zakenwereld tot de internationale handel. Hij laat zien hoe het idee ontstond dat de markt beter wist dan de overheid. Derde van vier afleveringen.",
 "duur": 59,
 "imdb": null,
 "rt": null,
@@ -6592,7 +6643,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "The Mayfair Set, aflevering 3: de opkomst van een nieuwe financiële wereld waarin geld de politiek verving.",
+"kort_en": "The Mayfair Set, episode 3: the rise of a new financial world in which money replaced politics.",
+"beschrijving_en": "Curtis traces how the men from the previous episodes expanded their influence, from British business to international trade. He shows how the idea arose that the market knew better than the government. Third of four episodes.",
+"onderwerp_en": "The Clermont Club set",
+"taal_en": "English"
 },
 {
 "id": "78NJCOSIaTg",
@@ -6601,7 +6657,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/economie",
 "onderwerp": "Avonturiers en de opkomst van het durfkapitaal",
-"beschrijving": "Adam Curtis volgt een groep Britse avonturiers rond de Clermont Club die de macht van de politiek overnamen met geld. Aflevering 4 van 4: Twilight of the Dogs.",
+"beschrijving": "In de laatste aflevering laat Curtis zien hoe de overtuigingen van de Clermont-mannen een rol speelden in het Groot-Brittannië van Thatcher en daarbuiten. Hij eindigt bij de vraag wat er overblijft van politiek als geld de macht heeft. Laatste van vier afleveringen.",
 "duur": 59,
 "imdb": null,
 "rt": null,
@@ -6611,7 +6667,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "The Mayfair Set, aflevering 4: hoe de ideeën van deze mannen in de jaren tachtig de wereld veranderden.",
+"kort_en": "The Mayfair Set, episode 4: how these men's ideas changed the world in the 1980s.",
+"beschrijving_en": "In the final episode Curtis shows how the convictions of the Clermont men played a part in Thatcher's Britain and beyond. He ends by asking what is left of politics when money holds the power. Last of four episodes.",
+"onderwerp_en": "The Clermont Club set",
+"taal_en": "English"
 },
 {
 "id": "luI-ecZ0AQM",
@@ -6620,7 +6681,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/politiek",
 "onderwerp": "Geheugen, geschiedenis en politiek",
-"beschrijving": "Adam Curtis over hoe herinneringen aan oorlog en verleden door politici en het individu worden gebruikt en vervormd. Aflevering 1 van 3: On the Desperate Edge of Now.",
+"beschrijving": "In On the Desperate Edge of Now kijkt Curtis naar hoe Duitsland en de geallieerden na de oorlog omgingen met de herinnering aan wat er gebeurde. Hij laat zien hoe de geschiedenis werd herschreven om de toekomst te dienen. Eerste van drie afleveringen van The Living Dead.",
 "duur": 58,
 "imdb": null,
 "rt": null,
@@ -6630,7 +6691,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "Adam Curtis over hoe herinneringen aan oorlog door politici worden gebruikt en vervormd. Aflevering 1 van 3 gaat over de Tweede Wereldoorlog.",
+"kort_en": "Adam Curtis on how memories of war are used and distorted by politicians. Episode 1 of 3 is about World War II.",
+"beschrijving_en": "In On the Desperate Edge of Now, Curtis looks at how Germany and the Allies dealt with the memory of what happened after the war. He shows how history was rewritten to serve the future. First of three episodes of The Living Dead.",
+"onderwerp_en": "Memory of World War II",
+"taal_en": "English"
 },
 {
 "id": "abj2A4b3u1Q",
@@ -6639,7 +6705,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/politiek",
 "onderwerp": "Geheugen, geschiedenis en politiek",
-"beschrijving": "Adam Curtis over hoe herinneringen aan oorlog en verleden door politici en het individu worden gebruikt en vervormd. Aflevering 2 van 3: You Have Used Me as a Fish Long Enough.",
+"beschrijving": "In You Have Used Me as a Fish Long Enough vertelt Curtis over psychiater Ewen Cameron, die met steun van de CIA patiënten in Montreal probeerde te 'herprogrammeren'. Hij laat zien hoe angst voor communistische hersenspoeling leidde tot gruwelijke experimenten. Tweede van drie afleveringen.",
 "duur": 57,
 "imdb": null,
 "rt": null,
@@ -6649,7 +6715,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "The Living Dead, aflevering 2: experimenten met hersenspoeling en het wissen van herinneringen tijdens de Koude Oorlog.",
+"kort_en": "The Living Dead, episode 2: brainwashing experiments and the erasing of memories during the Cold War.",
+"beschrijving_en": "In You Have Used Me as a Fish Long Enough, Curtis tells the story of psychiatrist Ewen Cameron, who with CIA backing tried to 'reprogram' patients in Montreal. He shows how fear of communist brainwashing led to horrific experiments. Second of three episodes.",
+"onderwerp_en": "Cold War brainwashing experiments",
+"taal_en": "English"
 },
 {
 "id": "ss2aYsa9s90",
@@ -6658,7 +6729,7 @@
 "lijst": "docu",
 "genre": "geschiedenis/politiek",
 "onderwerp": "Geheugen, geschiedenis en politiek",
-"beschrijving": "Adam Curtis over hoe herinneringen aan oorlog en verleden door politici en het individu worden gebruikt en vervormd. Aflevering 3 van 3: The Attic.",
+"beschrijving": "In The Attic laat Curtis zien hoe Thatcher een beeld van een glorieus Brits verleden inzette voor haar politiek, onder meer tijdens de Falklandoorlog. Hij stelt de vraag wat er gebeurt als een land leeft in een herinnering die niet klopt. Laatste van drie afleveringen.",
 "duur": 59,
 "imdb": null,
 "rt": null,
@@ -6668,7 +6739,12 @@
 "onderwerpen": [
 "geschiedenis",
 "politiek"
-]
+],
+"kort": "The Living Dead, aflevering 3: hoe Margaret Thatcher de herinnering aan Churchill en de oorlog gebruikte om Groot-Brittannië te veranderen.",
+"kort_en": "The Living Dead, episode 3: how Margaret Thatcher used the memory of Churchill and the war to change Britain.",
+"beschrijving_en": "In The Attic, Curtis shows how Thatcher used an image of a glorious British past for her politics, including during the Falklands War. He asks what happens when a country lives in a memory that isn't true. Last of three episodes.",
+"onderwerp_en": "Thatcher and national memory",
+"taal_en": "English"
 },
 {
 "id": "c6vFJv3Mnh4",
@@ -6677,7 +6753,7 @@
 "lijst": "docu",
 "genre": "kunst/mode",
 "onderwerp": "Modefotograaf Bill Cunningham",
-"beschrijving": "Portret van de tachtigjarige New York Times-fotograaf die al decennia op zijn fiets door Manhattan rijdt en straatmode vastlegt. Via het kanaal van distributeur Kino Lorber.",
+"beschrijving": "Bill Cunningham woont in een klein appartement vol archiefkasten boven Carnegie Hall en leeft eenvoudig. Hij fotografeert gewone voorbijgangers net zo graag als modeshows en galafeesten. Richard Press volgt hem in zijn werk en laat collega's en bewonderaars zoals Anna Wintour aan het woord. Pas aan het eind praat Cunningham over zijn privéleven.",
 "duur": 84,
 "imdb": null,
 "rt": null,
@@ -6686,7 +6762,12 @@
 "playlist": null,
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Een portret van de tachtigjarige New York Times-fotograaf die al decennia op zijn fiets door Manhattan rijdt om straatmode te fotograferen. Charmant en ontroerend.",
+"kort_en": "A portrait of the eighty-year-old New York Times photographer who has cycled around Manhattan for decades photographing street fashion. Charming and moving.",
+"beschrijving_en": "Bill Cunningham lives in a tiny flat full of filing cabinets above Carnegie Hall and lives simply. He photographs ordinary passers-by as happily as fashion shows and galas. Richard Press follows him at work and lets colleagues and admirers such as Anna Wintour speak. Only at the end does Cunningham talk about his private life.",
+"onderwerp_en": "Photographer Bill Cunningham",
+"taal_en": "English"
 },
 {
 "id": "FWmB_nYkknw",
@@ -6695,7 +6776,7 @@
 "lijst": "docu",
 "genre": "maatschappij",
 "onderwerp": "Kinderen in de rosse buurt van Calcutta",
-"beschrijving": "Fotograaf Zana Briski geeft kinderen van prostituees in Calcutta een camera en probeert ze een uitweg te bieden. Won de Oscar voor beste documentaire.",
+"beschrijving": "Briski woonde in de rosse buurt Sonagachi en leerde de kinderen fotograferen. Hun foto's tonen hun wereld van binnenuit, vol energie en humor. Samen met Ross Kauffman volgt ze haar pogingen om de kinderen naar kostscholen te krijgen, wat vaak stuit op bureaucratie en hun families. De film kreeg ook kritiek over de rol van westerse redders.",
 "duur": 83,
 "imdb": null,
 "rt": null,
@@ -6704,7 +6785,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Fotograaf Zana Briski geeft kinderen van prostituees in Calcutta een camera en probeert ze een uitweg te bieden. Een Oscarwinnaar.",
+"kort_en": "Photographer Zana Briski gives the children of sex workers in Calcutta cameras and tries to offer them a way out. An Oscar winner.",
+"beschrijving_en": "Briski lived in the red-light district of Sonagachi and taught the children photography. Their pictures show their world from the inside, full of energy and humour. With Ross Kauffman she follows her efforts to get the children into boarding schools, which often run into bureaucracy and their families. The film was also criticised over the role of Western saviours.",
+"onderwerp_en": "Children of Calcutta's red-light district",
+"taal_en": "English and Bengali"
 },
 {
 "id": "GsRpS6XGiOs",
@@ -6713,7 +6799,7 @@
 "lijst": "muziek",
 "genre": "Postrock",
 "onderwerp": "Slint en het album Spiderland",
-"beschrijving": "Lance Bangs reconstrueert het verhaal van de Louisvillese band Slint en hun invloedrijke album Spiderland.",
+"beschrijving": "De bandleden kenden elkaar al als tieners in de punkscene van Louisville. Ze namen in 1990 Spiderland op en gingen kort daarna uit elkaar. Toch werd het album later een grote inspiratie voor postrock. Bangs spreekt met de bandleden, hun ouders en vrienden, en gebruikt veel oude video's.",
 "duur": 94,
 "imdb": null,
 "rt": null,
@@ -6723,7 +6809,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Lance Bangs vertelt het verhaal van Slint, de band uit Louisville wiens album Spiderland stilletjes een klassieker werd. Over tienerjaren en muziek.",
+"kort_en": "Lance Bangs tells the story of Slint, the Louisville band whose album Spiderland quietly became a classic. About teenage years and music.",
+"beschrijving_en": "The band members knew each other as teenagers in Louisville's punk scene. They recorded Spiderland in 1990 and broke up shortly afterwards. Yet the album later became a major inspiration for post-rock. Bangs talks to the band members, their parents and friends, and uses lots of old videos.",
+"onderwerp_en": "Slint and Spiderland",
+"taal_en": "English"
 },
 {
 "id": "a6-Oz66jlg0",
@@ -6732,7 +6823,7 @@
 "lijst": "docu",
 "genre": "Nederlands/muziek",
 "onderwerp": "Herman Brood's Wild Romance",
-"beschrijving": "Vastgoedondernemer Jan 't Hoen maakt zijn jeugddroom waar en wordt drummer in Herman Brood's Wild Romance, lang nadat de zanger zelf is overleden. Van Teus van Sintmaartensdijk, via 3voor12.",
+"beschrijving": "Wild Romance speelt nog altijd, zonder Brood. 't Hoen koopt zich min of meer in en wil met de oude rockers het podium op. Teus van Sintmaartensdijk volgt de botsing tussen zijn enthousiasme en de nuchtere muzikanten. Een Nederlandse documentaire via 3voor12 over dromen en rock-'n-roll op latere leeftijd.",
 "duur": 68,
 "imdb": null,
 "rt": null,
@@ -6742,7 +6833,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Vastgoedondernemer Jan 't Hoen maakt zijn jeugddroom waar en wordt drummer in de band van Herman Brood, lang na diens dood. Grappig en een beetje sneu.",
+"kort_en": "Property developer Jan 't Hoen fulfils his childhood dream and becomes drummer in Herman Brood's band, long after Brood's death. Funny and a little sad.",
+"beschrijving_en": "Wild Romance still plays, without Brood. 't Hoen more or less buys his way in and wants to take the stage with the old rockers. Teus van Sintmaartensdijk follows the clash between his enthusiasm and the down-to-earth musicians. A Dutch documentary via 3voor12 about dreams and rock 'n' roll later in life.",
+"onderwerp_en": "Herman Brood's Wild Romance",
+"taal_en": "Dutch"
 },
 {
 "id": "S-9P3aLZz-k",
@@ -6751,7 +6847,7 @@
 "lijst": "docu",
 "genre": "pseudowetenschap",
 "onderwerp": "Erich von Däniken en de oude astronauten",
-"beschrijving": "Duitse documentaire naar het boek van Erich von Däniken, die met oude bouwwerken probeert te bewijzen dat buitenaardse wezens de aarde bezochten. Pseudowetenschap, maar een klassieker. 2K-restauratie.",
+"beschrijving": "Harald Reinl reist langs de piramides, de Nazcalijnen in Peru, Paaseiland en Maya-tempels. Bij elk monument wordt gesuggereerd dat mensen dit niet zelf konden bouwen. Wetenschappers hebben Von Dänikens ideeën allang weerlegd, maar de film was een groot succes en werd genomineerd voor een Oscar. Interessant als tijdsdocument.",
 "duur": 71,
 "imdb": null,
 "rt": null,
@@ -6760,7 +6856,12 @@
 "playlist": null,
 "onderwerpen": [
 "wetenschap"
-]
+],
+"kort": "Een Duitse film naar het boek van Erich von Däniken, die met oude bouwwerken wil bewijzen dat buitenaardse wezens de aarde bezochten. Pseudowetenschap uit de jaren zeventig.",
+"kort_en": "A German film based on Erich von Däniken's book, which uses ancient monuments to argue that aliens visited Earth. Pseudoscience from the 1970s.",
+"beschrijving_en": "Harald Reinl travels to the pyramids, the Nazca Lines in Peru, Easter Island and Mayan temples. At each site the film suggests humans could not have built it themselves. Scientists have long refuted Von Däniken's ideas, but the film was a big success and was nominated for an Oscar. Interesting as a period piece.",
+"onderwerp_en": "Ancient astronauts",
+"taal_en": "English"
 },
 {
 "id": "sSynUYdf4Lg",
@@ -6769,7 +6870,7 @@
 "lijst": "docu",
 "genre": "film/true crime",
 "onderwerp": "De man die zich voordeed als regisseur Makhmalbaf",
-"beschrijving": "Abbas Kiarostami volgt het proces tegen een man die zich uitgaf voor filmmaker Mohsen Makhmalbaf, en laat de betrokkenen hun eigen verhaal naspelen.",
+"beschrijving": "Hossein Sabzian deed zich in Teheran voor als regisseur Mohsen Makhmalbaf en wist een familie te overtuigen mee te werken aan zijn film. Kiarostami filmde het echte proces en liet Sabzian en de familie de gebeurtenissen opnieuw spelen. Aan het eind ontmoet Sabzian de echte Makhmalbaf. Een invloedrijke film over liefde voor cinema.",
 "duur": 98,
 "imdb": null,
 "rt": null,
@@ -6779,7 +6880,12 @@
 "onderwerpen": [
 "kunst",
 "truecrime"
-]
+],
+"kort": "Abbas Kiarostami volgt het proces tegen een man die zich uitgaf voor een beroemde filmmaker, en laat de betrokkenen zichzelf naspelen. Een meesterwerk over echt en nep.",
+"kort_en": "Abbas Kiarostami follows the trial of a man who pretended to be a famous filmmaker and has those involved re-enact events as themselves. A masterpiece about real and fake.",
+"beschrijving_en": "In Tehran Hossein Sabzian posed as director Mohsen Makhmalbaf and persuaded a family to take part in his film. Kiarostami filmed the real trial and had Sabzian and the family re-enact the events. At the end Sabzian meets the real Makhmalbaf. An influential film about the love of cinema.",
+"onderwerp_en": "An impostor filmmaker in Tehran",
+"taal_en": "Persian; Spanish subtitles"
 },
 {
 "id": "OIfLZxUCi-A",
@@ -6788,7 +6894,7 @@
 "lijst": "docu",
 "genre": "media/oorlog",
 "onderwerp": "Al Jazeera en de Irakoorlog",
-"beschrijving": "Jehane Noujaim kijkt mee in de redactie van Al Jazeera en het Amerikaanse persbureau tijdens de inval in Irak in 2003.",
+"beschrijving": "De film speelt zich af in Qatar, waar zowel Al Jazeera als het Amerikaanse mediacentrum gevestigd waren. Noujaim volgt journalisten en een jonge Amerikaanse persofficier, Josh Rushing, die tijdens de film gaat twijfelen. Beide kanten beschuldigen de ander van propaganda. Een fascinerende blik op hoe oorlogsnieuws wordt gemaakt.",
 "duur": 86,
 "imdb": null,
 "rt": null,
@@ -6798,7 +6904,12 @@
 "onderwerpen": [
 "politiek",
 "geschiedenis"
-]
+],
+"kort": "Jehane Noujaim kijkt mee bij de redactie van Al Jazeera en de Amerikaanse persvoorlichters tijdens de inval in Irak in 2003. Over nieuws en propaganda.",
+"kort_en": "Jehane Noujaim watches Al Jazeera's newsroom and the US military press office during the 2003 invasion of Iraq. About news and propaganda.",
+"beschrijving_en": "The film takes place in Qatar, home to both Al Jazeera and the US media centre. Noujaim follows journalists and a young American press officer, Josh Rushing, who begins to have doubts during the film. Each side accuses the other of propaganda. A fascinating look at how war news is made.",
+"onderwerp_en": "Al Jazeera and the Iraq war",
+"taal_en": "English and Arabic; Portuguese subtitles"
 },
 {
 "id": "OCs_ymOZ-ro",
@@ -6807,7 +6918,7 @@
 "lijst": "docu",
 "genre": "Nederlands/maatschappij",
 "onderwerp": "Antiautoritaire crèche in Amsterdam",
-"beschrijving": "Marije Meerman zoekt voor haar afstudeerfilm de jongvolwassenen op die met haar in de antiautoritaire Amsterdamse crèche Prins Constantijn zaten.",
+"beschrijving": "In de jaren zeventig zat Meerman in crèche Prins Constantijn, waar kinderen zelf mochten bepalen wat ze deden. Voor haar afstudeerfilm spreekt ze met de kinderen van toen en hun ouders. Oude beelden van de crèche staan naast hun verhalen van nu. Een persoonlijke en kritische blik op een opvoedexperiment.",
 "duur": 57,
 "imdb": null,
 "rt": null,
@@ -6816,7 +6927,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Marije Meerman zoekt de jongvolwassenen op die met haar in een antiautoritaire Amsterdamse crèche zaten. Wat is er van die vrije opvoeding geworden?",
+"kort_en": "Marije Meerman looks up the young adults who were with her at an anti-authoritarian Amsterdam crèche. What became of that free upbringing?",
+"beschrijving_en": "In the 1970s Meerman attended the Prins Constantijn crèche, where children could decide for themselves what to do. For her graduation film she talks to the children of then and their parents. Old footage of the crèche sits alongside their present-day stories. A personal and critical look at a child-rearing experiment.",
+"onderwerp_en": "An anti-authoritarian crèche",
+"taal_en": "Dutch"
 },
 {
 "id": "d9w9u8jOF5o",
@@ -6825,7 +6941,7 @@
 "lijst": "docu",
 "genre": "familie",
 "onderwerp": "Een dochter ensceneert de dood van haar vader",
-"beschrijving": "Kirsten Johnson ensceneert met haar dementerende vader steeds nieuwe manieren waarop hij zou kunnen sterven, als liefdevolle voorbereiding op het afscheid.",
+"beschrijving": "Dick Johnson is een vrolijke psychiater met beginnende dementie. Zijn dochter, cameravrouw van onder andere Citizenfour, filmt hem terwijl hij verhuist en langzaam achteruitgaat. Met stuntmannen speelt ze zijn dood na: van een vallende airco tot een spijker in zijn hoofd. Zo leren ze samen omgaan met afscheid. Een unieke film over rouw.",
 "duur": 83,
 "imdb": null,
 "rt": null,
@@ -6834,7 +6950,12 @@
 "playlist": null,
 "onderwerpen": [
 "mensen"
-]
+],
+"kort": "Kirsten Johnson ensceneert met haar dementerende vader steeds nieuwe manieren waarop hij zou kunnen sterven. Grappig, liefdevol en ontroerend.",
+"kort_en": "Kirsten Johnson stages one new way after another in which her father, who has dementia, might die. Funny, loving and moving.",
+"beschrijving_en": "Dick Johnson is a cheerful psychiatrist with early dementia. His daughter, a cinematographer whose credits include Citizenfour, films him as he moves house and slowly declines. With stuntmen she stages his death: from a falling air conditioner to a nail in his head. Together they learn to cope with saying goodbye. A unique film about grief.",
+"onderwerp_en": "A father with dementia",
+"taal_en": "English"
 },
 {
 "id": "mHUoqM3iyag",
@@ -6843,7 +6964,7 @@
 "lijst": "docu",
 "genre": "Nederlands/kunst",
 "onderwerp": "Ed van der Elsken en Amsterdam",
-"beschrijving": "Fotograaf Ed van der Elsken filmt zijn stad: straatleven, kroegen, punks en vrienden, in zijn kenmerkende directe stijl.",
+"beschrijving": "Van der Elsken loopt met zijn camera door de stad en praat met iedereen die hij tegenkomt. Hij filmt mensen op straat, in cafés en thuis, en is zelf ook vaak te horen. Zo ontstaat een levendig beeld van Amsterdam in het begin van de jaren tachtig. Een persoonlijke film van een van de bekendste Nederlandse fotografen.",
 "duur": 57,
 "imdb": null,
 "rt": null,
@@ -6852,7 +6973,12 @@
 "playlist": null,
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Fotograaf Ed van der Elsken filmt zijn stad Amsterdam: straatleven, kroegen, punks en vrienden. In zijn kenmerkende directe stijl.",
+"kort_en": "Photographer Ed van der Elsken films his city of Amsterdam: street life, pubs, punks and friends. In his trademark direct style.",
+"beschrijving_en": "Van der Elsken walks through the city with his camera and talks to everyone he meets. He films people in the street, in cafés and at home, and can often be heard himself. The result is a vivid picture of Amsterdam in the early 1980s. A personal film by one of the best-known Dutch photographers.",
+"onderwerp_en": "Amsterdam in the early 1980s",
+"taal_en": "Dutch"
 },
 {
 "id": "znEc8uEA8F4",
@@ -6861,7 +6987,7 @@
 "lijst": "docu",
 "genre": "Nederlands/biografie",
 "onderwerp": "Rutger Hauer",
-"beschrijving": "Simone de Vries volgt acteur Rutger Hauer, van zijn Nederlandse jeugd tot zijn Hollywoodcarrière.",
+"beschrijving": "Hauer werd bekend met Turks fruit en Soldaat van Oranje van Paul Verhoeven en speelde daarna in Hollywood, onder meer in Blade Runner. De Vries volgt hem en praat met hem over zijn familie, zijn keuzes en zijn plek tussen twee werelden. Gesproken in het Nederlands en het Engels.",
 "duur": 61,
 "imdb": null,
 "rt": null,
@@ -6875,7 +7001,12 @@
 "playlist": null,
 "onderwerpen": [
 "mensen"
-]
+],
+"kort": "Simone de Vries volgt acteur Rutger Hauer, van zijn jeugd in Nederland tot zijn carrière in Hollywood. Een persoonlijk portret.",
+"kort_en": "Simone de Vries follows actor Rutger Hauer, from his youth in the Netherlands to his career in Hollywood. A personal portrait.",
+"beschrijving_en": "Hauer became famous with Paul Verhoeven's Turkish Delight and Soldier of Orange and then worked in Hollywood, including in Blade Runner. De Vries follows him and talks with him about his family, his choices and his place between two worlds. In Dutch and English.",
+"onderwerp_en": "Actor Rutger Hauer",
+"taal_en": "Dutch and English"
 },
 {
 "id": "W0CB_K34Vlo",
@@ -6884,7 +7015,7 @@
 "lijst": "docu",
 "genre": "Nederlands/biografie",
 "onderwerp": "Kinky Friedman",
-"beschrijving": "Simone de Vries maakte voor de NPO (Uur van de Wolf) een portret van de Texaanse countryzanger, schrijver en provocateur Kinky Friedman, met onder anderen Willie Nelson en Bill Clinton.",
+"beschrijving": "Friedman werd in de jaren zeventig bekend met zijn band The Texas Jewboys en provocerende liedjes. Later schreef hij detectiveromans en werd hij een bekende persoonlijkheid in Texas. De Vries volgt hem en praat met vrienden als Willie Nelson. Gemaakt voor de reeks Het Uur van de Wolf.",
 "duur": 55,
 "imdb": null,
 "rt": null,
@@ -6898,7 +7029,12 @@
 "playlist": null,
 "onderwerpen": [
 "mensen"
-]
+],
+"kort": "Een portret van de Texaanse countryzanger, schrijver en provocateur Kinky Friedman, gemaakt door Simone de Vries voor de NPO. Met Willie Nelson en Bill Clinton.",
+"kort_en": "A portrait of Texan country singer, writer and provocateur Kinky Friedman, made by Simone de Vries for Dutch public TV. With Willie Nelson and Bill Clinton.",
+"beschrijving_en": "Friedman became known in the 1970s with his band The Texas Jewboys and provocative songs. He later wrote detective novels and became a well-known personality in Texas. De Vries follows him and talks to friends such as Willie Nelson. Made for the Dutch series Het Uur van de Wolf.",
+"onderwerp_en": "Kinky Friedman",
+"taal_en": "English"
 },
 {
 "id": "YXIkrYbqRO0",
@@ -6907,7 +7043,7 @@
 "lijst": "docu",
 "genre": "maatschappij/eten",
 "onderwerp": "De Amerikaanse voedselindustrie",
-"beschrijving": "Robert Kenner kijkt achter de schermen van de Amerikaanse voedselindustrie, die in handen is van een paar grote bedrijven, met gevolgen voor boeren, dieren en consumenten.",
+"beschrijving": "Met schrijvers Michael Pollan en Eric Schlosser laat Kenner zien hoe kippen in een paar weken worden vetgemest, hoe mais in bijna alles zit en hoe boeren afhankelijk zijn van bedrijven als Monsanto. Ook een moeder die haar zoontje verloor door een E. coli-besmetting vertelt haar verhaal. Genomineerd voor een Oscar.",
 "duur": 94,
 "imdb": null,
 "rt": null,
@@ -6916,7 +7052,12 @@
 "playlist": null,
 "onderwerpen": [
 "maatschappij"
-]
+],
+"kort": "Robert Kenner kijkt achter de schermen van de Amerikaanse voedselindustrie, die in handen is van een paar grote bedrijven. Een film die je anders laat eten.",
+"kort_en": "Robert Kenner looks behind the scenes of the American food industry, controlled by a handful of big companies. A film that changes how you eat.",
+"beschrijving_en": "With writers Michael Pollan and Eric Schlosser, Kenner shows how chickens are fattened in a few weeks, how corn is in almost everything and how farmers depend on companies such as Monsanto. A mother who lost her young son to E. coli also tells her story. Nominated for an Oscar.",
+"onderwerp_en": "The American food industry",
+"taal_en": "English"
 },
 {
 "id": "d3QEpQ9ozVU",
@@ -6925,7 +7066,7 @@
 "lijst": "docu",
 "genre": "Nederlands/kunst",
 "onderwerp": "Glasblazers in Leerdam",
-"beschrijving": "Bert Haanstra zet ambachtelijke glasblazers en een machinale fabriek speels tegenover elkaar, op jazzmuziek. De eerste Nederlandse film die een Oscar won. Restauratie van Beeld & Geluid.",
+"beschrijving": "Haanstra filmde in de glasfabriek van Leerdam. Eerst zie je glasblazers die met hun adem en handen prachtige vormen maken, in het ritme van de muziek. Daarna nemen machines het over, tot er iets misgaat aan de lopende band. Zonder woorden, maar met veel humor. Won in 1959 de Oscar voor beste korte documentaire.",
 "duur": 11,
 "imdb": null,
 "rt": null,
@@ -6934,7 +7075,12 @@
 "playlist": null,
 "onderwerpen": [
 "kunst"
-]
+],
+"kort": "Bert Haanstra zet ambachtelijke glasblazers en een machinale fabriek speels tegenover elkaar, op jazzmuziek. Een Oscarwinnende korte film.",
+"kort_en": "Bert Haanstra playfully contrasts craft glassblowers with a machine-run factory, set to jazz. An Oscar-winning short film.",
+"beschrijving_en": "Haanstra filmed at the Leerdam glassworks. First you see glassblowers creating beautiful shapes with their breath and hands, in rhythm with the music. Then machines take over, until something goes wrong on the production line. Wordless, but full of humour. It won the 1959 Oscar for best short documentary.",
+"onderwerp_en": "Glassblowing",
+"taal_en": "No dialogue"
 },
 {
 "id": "ZfUOQhi8u4Q",
@@ -6943,7 +7089,7 @@
 "lijst": "docu",
 "genre": "Nederlands/sport",
 "onderwerp": "Nederlandse expeditie naar de Cho Oyu",
-"beschrijving": "Geertjan Lassche volgt een Nederlandse expeditie naar de Cho Oyu in de Himalaya, een berg waarop bij eerdere tochten klimmers omkwamen.",
+"beschrijving": "Een groep Nederlandse klimmers wil de achtste hoogste berg ter wereld bedwingen. Lassche laat zien wat hen drijft en wat de tocht van hun lichaam en hun relaties vraagt. Op grote hoogte wordt elke beslissing een kwestie van leven of dood. Een Nederlandse film over ambitie en grenzen.",
 "duur": 90,
 "imdb": null,
 "rt": null,
@@ -6952,7 +7098,12 @@
 "playlist": null,
 "onderwerpen": [
 "sport"
-]
+],
+"kort": "Geertjan Lassche volgt een Nederlandse expeditie naar de Cho Oyu in de Himalaya, een berg waarop eerder klimmers omkwamen. Spannend en persoonlijk.",
+"kort_en": "Geertjan Lassche follows a Dutch expedition to Cho Oyu in the Himalayas, a mountain where climbers have died before. Gripping and personal.",
+"beschrijving_en": "A group of Dutch climbers sets out to conquer the world's sixth-highest mountain. Lassche shows what drives them and what the expedition demands of their bodies and relationships. At high altitude every decision becomes a matter of life and death. A Dutch film about ambition and limits.",
+"onderwerp_en": "A Dutch Himalaya expedition",
+"taal_en": "Dutch"
 },
 {
 "id": "RTofnFCi4Ik",
@@ -6961,7 +7112,7 @@
 "lijst": "docu",
 "genre": "geschiedenis",
 "onderwerp": "Hekserij door de eeuwen heen",
-"beschrijving": "Benjamin Christensens stomme film mengt documentaire, horror en naspeelde scènes over bijgeloof en hekserij, van de middeleeuwen tot de psychiatrie van de jaren twintig.",
+"beschrijving": "Benjamin Christensen begint als een geïllustreerde lezing over hekserij in de Middeleeuwen. Daarna volgen spectaculaire scènes met duivels, heksensabbats en de inquisitie. Aan het eind trekt hij een vergelijking met de behandeling van psychiatrische patiënten in zijn eigen tijd. De film werd in veel landen verboden.",
 "duur": 106,
 "imdb": null,
 "rt": null,
@@ -6970,7 +7121,12 @@
 "playlist": null,
 "onderwerpen": [
 "geschiedenis"
-]
+],
+"kort": "Een stomme film uit 1922 die documentaire, horror en nagespeelde scènes mengt over bijgeloof en hekserij. Bizar, beeldend en zijn tijd ver vooruit.",
+"kort_en": "A 1922 silent film that mixes documentary, horror and re-enactments about superstition and witchcraft. Bizarre, visual and far ahead of its time.",
+"beschrijving_en": "Benjamin Christensen begins with an illustrated lecture on witchcraft in the Middle Ages. Then come spectacular scenes of devils, witches' sabbaths and the Inquisition. At the end he draws a comparison with the treatment of psychiatric patients in his own time. The film was banned in many countries.",
+"onderwerp_en": "Witchcraft and superstition",
+"taal_en": "Silent; English intertitles"
 },
 {
 "id": "12Z6_TAs19k",
