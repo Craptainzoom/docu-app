@@ -31,3 +31,19 @@ footer{color:var(--zacht);font-size:13px;padding:0 24px 24px}
 .kop{display:flex;align-items:center;gap:12px;margin-bottom:10px}
 .kop h1{margin:0}
 .toevoegen{margin-left:auto;color:var(--tekst);text-decoration:none;font-weight:600;background:var(--accent);border:2px solid var(--accent);border-radius:999px;padding:8px 18px}
+/* Onderwerptegels */
+.tegelbalk{padding:4px 24px 0}
+.tegels{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:10px}
+.tegels.sub{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));padding:10px;background:#1b1b20;border-radius:14px}
+.tegels[hidden]{display:none}
+.tegel{--c:#3a3a44;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:6px;min-height:68px;text-align:left;
+  background:linear-gradient(135deg,var(--c),#1d1d23 140%);border:3px solid transparent;border-radius:12px;padding:10px 12px;font-weight:600;line-height:1.2}
+.tegel small{font-weight:400;color:rgba(244,241,234,.7);font-size:13px}
+.tegel.aan{border-color:var(--tekst)}
+.tegel.nav:focus{border-color:var(--focus);transform:scale(1.04)}
+.tegels.sub .tegel{min-height:54px;--c:#4a2f55}
+.t-alle{--c:#55555f}.t-maatschappij{--c:#8a4b2a}.t-geschiedenis{--c:#6b5a2e}.t-politiek{--c:#2e4f7a}.t-natuur{--c:#2f6b3f}
+.t-wetenschap{--c:#2b6470}.t-sport{--c:#8a2f3f}.t-kunst{--c:#6a3a7a}.t-truecrime{--c:#4a2a2a}.t-mensen{--c:#7a5a3a}
+.t-muziek{--c:#b0452a}.t-nl{--c:#c25a12}.t-tip{--c:#3d6b5a}
+.kaart .k{margin:0 10px 12px;padding:0;color:#d6d2ca;font-size:14px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.leeg{color:var(--zacht);grid-column:1/-1}

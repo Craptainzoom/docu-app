@@ -4,20 +4,23 @@
 <title>Watch Doc</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <header>
-  <div class="kop"><h1>Watch Doc</h1><a class="nav toevoegen" href="https://craptainzoom.github.io/docu-app/toevoegen.html">Toevoegen</a></div>
-  <input id="q" class="nav" type="search" placeholder="Zoek titel, artiest of onderwerp" autocomplete="off">
-  <div class="row" id="lijsten"></div>
+  <div class="kop"><h1>Watch Doc</h1><a class="nav toevoegen" id="toevoegen" href="https://craptainzoom.github.io/docu-app/toevoegen.html" data-t="toevoegen">Toevoegen</a></div>
+  <input id="q" class="nav" type="search" data-tp="zoek" placeholder="Zoek titel, artiest of onderwerp" autocomplete="off">
   <div class="row">
     <select id="genre" class="nav"></select>
     <select id="minimdb" class="nav">
-      <option value="0">Alle IMDb-scores</option><option value="7">IMDb 7+</option>
+      <option value="0" data-t="alleScores">Alle IMDb-scores</option><option value="7">IMDb 7+</option>
       <option value="7.5">IMDb 7,5+</option><option value="8">IMDb 8+</option></select>
     <select id="sort" class="nav">
-      <option value="imdb">Beste IMDb eerst</option><option value="nieuw">Nieuwste eerst</option>
-      <option value="oud">Oudste eerst</option><option value="titel">Titel A-Z</option><option value="kort">Kortste eerst</option></select>
+      <option value="imdb" data-t="sortImdb">Beste IMDb eerst</option><option value="nieuw" data-t="sortNieuw">Nieuwste eerst</option>
+      <option value="oud" data-t="sortOud">Oudste eerst</option><option value="titel" data-t="sortTitel">Titel A-Z</option><option value="kort" data-t="sortKort">Kortste eerst</option></select>
     <span id="telling"></span>
   </div>
 </header>
+<section class="tegelbalk">
+  <div class="tegels" id="tegels"></div>
+  <div class="tegels sub" id="muziektegels" hidden></div>
+</section>
 <main id="grid"></main>
 <div id="detail" hidden>
   <div class="paneel">
@@ -28,14 +31,15 @@
       <p id="d-tekst"></p>
       <p id="d-extra" class="klein"></p>
       <div class="row">
-        <button id="d-play" class="nav knop">▶ Afspelen</button>
-        <button id="d-sluit" class="nav knop grijs">Terug</button>
+        <button id="d-play" class="nav knop" data-t="afspelen">▶ Afspelen</button>
+        <button id="d-sluit" class="nav knop grijs" data-t="terug">Terug</button>
       </div>
-      <p class="klein">Dit is een upload op YouTube. Die kan zonder waarschuwing verdwijnen.</p>
+      <p class="klein" data-t="upload">Dit is een upload op YouTube. Die kan zonder waarschuwing verdwijnen.</p>
     </div>
   </div>
 </div>
 <footer id="voet"></footer>
 <script src="data.js"></script>
+<script src="watchdoc.js"></script>
 <script src="app.js"></script>
 </body></html>

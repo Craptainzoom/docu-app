@@ -95,6 +95,10 @@ class MainActivity : Activity() {
             return ""
         }
 
+        /** Taal van het Android-systeem (bijv. "nl" of "en"); de app toont Nederlands bij "nl", anders Engels. */
+        @JavascriptInterface
+        fun language(): String = java.util.Locale.getDefault().language
+
         @JavascriptInterface
         fun version(): String = try {
             act.packageManager.getPackageInfo(act.packageName, 0).versionName ?: ""
