@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-23 12:31",
+"versie": "2026-12-23 12:33",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -3046,7 +3046,7 @@
 "lijst": "muziek",
 "genre": "Soul/pop",
 "onderwerp": "Amy Winehouse",
-"beschrijving": "Asif Kapadia reconstrueert met archiefbeelden en audio het leven en de ondergang van Amy Winehouse.",
+"beschrijving": "Asif Kapadia gebruikt alleen archiefbeelden en geluidsopnamen, zonder pratende hoofden in beeld. Je ziet Winehouse als grappige tiener met een enorme stem en daarna als wereldster achtervolgd door fotografen. Haar verslaving, haar relatie met Blake Fielder-Civil en de rol van haar vader komen aan bod. Een pijnlijk portret van roem.",
 "duur": 123,
 "imdb": 7.8,
 "rt": 96,
@@ -3055,7 +3055,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "soul"
+"muziekgenre": "soul",
+"kort": "Het leven en de ondergang van Amy Winehouse, verteld met haar eigen thuisvideo's en stemmen van wie haar kende. Een Oscarwinnaar die je raakt.",
+"kort_en": "The life and downfall of Amy Winehouse, told through her own home videos and the voices of those who knew her. An Oscar winner that hits hard.",
+"beschrijving_en": "Asif Kapadia uses only archive footage and audio recordings, without talking heads on screen. You see Winehouse as a funny teenager with a huge voice and then as a global star hounded by photographers. Her addiction, her relationship with Blake Fielder-Civil and the role of her father all feature. A painful portrait of fame.",
+"onderwerp_en": "Amy Winehouse",
+"taal_en": "English; Portuguese subtitles"
 },
 {
 "id": "kQxC7UhShlg",
@@ -3064,7 +3069,7 @@
 "lijst": "muziek",
 "genre": "Britpop",
 "onderwerp": "Oasis",
-"beschrijving": "De bliksemsnelle opkomst van Oasis tussen 1993 en 1996, verteld door de broers Gallagher en hun omgeving.",
+"beschrijving": "Mat Whitecross laat de broers, hun moeder en bandleden vertellen over hun jeugd in Manchester, de ruzies en het succes. Je hoort ze alleen, terwijl je archiefbeelden en thuisvideo's ziet. Het verhaal stopt op het hoogtepunt, toen een kwart miljoen mensen naar Knebworth kwamen. Grappig, rauw en vol muziek.",
 "duur": 117,
 "imdb": 7.8,
 "rt": 84,
@@ -3073,7 +3078,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "De razendsnelle opkomst van Oasis tussen 1993 en 1996, tot de twee enorme concerten in Knebworth. Verteld door Liam en Noel Gallagher zelf.",
+"kort_en": "The meteoric rise of Oasis between 1993 and 1996, up to the two huge Knebworth concerts. Told by Liam and Noel Gallagher themselves.",
+"beschrijving_en": "Mat Whitecross lets the brothers, their mother and bandmates talk about their youth in Manchester, the fights and the success. You only hear them while watching archive footage and home videos. The story stops at the peak, when a quarter of a million people came to Knebworth. Funny, raw and full of music.",
+"onderwerp_en": "Oasis",
+"taal_en": "English"
 },
 {
 "id": "nHHo2Gn8Pio",
@@ -3082,7 +3092,7 @@
 "lijst": "muziek",
 "genre": "Jazz",
 "onderwerp": "Chet Baker",
-"beschrijving": "Bruce Webers zwart-witportret van jazztrompettist en zanger Chet Baker, kort voor diens dood.",
+"beschrijving": "Baker was in de jaren vijftig een jazzidool met het uiterlijk van een filmster. Weber volgt hem in zijn laatste jaren, getekend door heroïne, en spreekt met zijn vrouwen, kinderen en muzikanten. Hij wisselt nieuwe opnamen af met oude foto's en filmfragmenten. Baker overleed in 1988 in Amsterdam, voor de film uitkwam. Genomineerd voor een Oscar.",
 "duur": 120,
 "imdb": 7.7,
 "rt": 97,
@@ -3091,7 +3101,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "jazz"
+"muziekgenre": "jazz",
+"kort": "Fotograaf Bruce Weber portretteert jazztrompettist Chet Baker in prachtig zwart-wit, kort voor diens dood. Romantisch en melancholiek.",
+"kort_en": "Photographer Bruce Weber portrays jazz trumpeter Chet Baker in gorgeous black and white, shortly before his death. Romantic and melancholy.",
+"beschrijving_en": "In the 1950s Baker was a jazz idol with the looks of a film star. Weber follows him in his last years, marked by heroin, and talks to his wives, children and fellow musicians. He alternates new footage with old photos and film clips. Baker died in Amsterdam in 1988, before the film came out. Nominated for an Oscar.",
+"onderwerp_en": "Chet Baker",
+"taal_en": "English"
 },
 {
 "id": "hE5bMJ8psXQ",
@@ -3100,7 +3115,7 @@
 "lijst": "muziek",
 "genre": "Punk",
 "onderwerp": "The Clash",
-"beschrijving": "Don Letts vertelt met de bandleden zelf het verhaal van The Clash.",
+"beschrijving": "Letts was een vriend van de band en filmde veel van hun vroege optredens. Joe Strummer, Mick Jones, Paul Simonon en Topper Headon vertellen openhartig over hun politiek, hun muziek en hun ruzies. Je ziet hoe ze van ruige punks uitgroeiden tot een wereldband met London Calling. Eerlijk en vol energie.",
 "duur": 80,
 "imdb": 7.8,
 "rt": null,
@@ -3109,7 +3124,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Don Letts vertelt met de bandleden zelf het verhaal van The Clash, van de punkscene van 1976 tot de breuk. Een Grammywinnaar voor elke fan.",
+"kort_en": "Don Letts tells the story of The Clash with the band members themselves, from the 1976 punk scene to their break-up. A Grammy winner for every fan.",
+"beschrijving_en": "Letts was a friend of the band and filmed many of their early gigs. Joe Strummer, Mick Jones, Paul Simonon and Topper Headon talk frankly about their politics, their music and their fights. You see how they grew from scruffy punks into a world-class band with London Calling. Honest and full of energy.",
+"onderwerp_en": "The Clash",
+"taal_en": "English"
 },
 {
 "id": "Lnprx22SCi4",
@@ -3118,7 +3138,7 @@
 "lijst": "muziek",
 "genre": "Americana",
 "onderwerp": "Jim White / zuiden VS",
-"beschrijving": "Muzikant Jim White reist door het zuiden van de VS, langs muziek, geloof en eigenzinnige bewoners.",
+"beschrijving": "Andrew Douglas volgt White in een oude auto met een Jezusbeeld op de achterbank. Onderweg spelen muzikanten als Johnny Dowd, David Johansen en The Handsome Family. Bewoners vertellen over God, armoede en drank. Het resultaat is een droomachtig portret van het zuiden, ver weg van de clichés.",
 "duur": 83,
 "imdb": 7.6,
 "rt": 68,
@@ -3127,7 +3147,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "folk"
+"muziekgenre": "folk",
+"kort": "Muzikant Jim White reist door het diepe zuiden van Amerika, langs kerken, kappers en gevangenissen. Een sfeervolle tocht door muziek en geloof.",
+"kort_en": "Musician Jim White travels through the American Deep South, past churches, barbers and prisons. An atmospheric journey through music and faith.",
+"beschrijving_en": "Andrew Douglas follows White in an old car with a Jesus statue on the back seat. Along the way musicians such as Johnny Dowd, David Johansen and The Handsome Family perform. Locals talk about God, poverty and drink. The result is a dreamlike portrait of the South, far from the clichés.",
+"onderwerp_en": "Music of the American South",
+"taal_en": "English"
 },
 {
 "id": "HjpspfuGQZg",
@@ -3136,7 +3161,7 @@
 "lijst": "muziek",
 "genre": "Metal",
 "onderwerp": "Acrassicauda",
-"beschrijving": "De Iraakse metalband Acrassicauda probeert te spelen en te overleven tijdens de oorlog in Irak.",
+"beschrijving": "Journalisten van Vice, Eddy Moretti en Suroosh Alvi, volgden Acrassicauda vanaf 2003. De bandleden worden bedreigd omdat hun muziek als westers en duivels geldt, en hun oefenruimte wordt door een raket vernield. Uiteindelijk vluchten ze naar Syrië en Turkije. Een film over muziek als manier om te overleven.",
 "duur": 83,
 "imdb": 7.6,
 "rt": 82,
@@ -3145,7 +3170,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "metal"
+"muziekgenre": "metal",
+"kort": "De enige metalband van Irak probeert te repeteren en op te treden terwijl om hen heen de oorlog woedt. Absurd, grappig en hartverscheurend.",
+"kort_en": "Iraq's only metal band tries to rehearse and perform while war rages around them. Absurd, funny and heartbreaking.",
+"beschrijving_en": "Vice journalists Eddy Moretti and Suroosh Alvi followed Acrassicauda from 2003 onwards. The band members are threatened because their music is seen as Western and satanic, and their rehearsal space is destroyed by a missile. Eventually they flee to Syria and Turkey. A film about music as a way to survive.",
+"onderwerp_en": "Iraqi metal band Acrassicauda",
+"taal_en": "English"
 },
 {
 "id": "56FZdFkt4ho",
@@ -3154,7 +3184,7 @@
 "lijst": "muziek",
 "genre": "Hiphop",
 "onderwerp": "A Tribe Called Quest",
-"beschrijving": "Michael Rapaport volgt A Tribe Called Quest op tournee en blikt terug op hun geschiedenis en onderlinge spanningen.",
+"beschrijving": "Q-Tip, Phife Dawg, Ali Shaheed Muhammad en Jarobi White maakten in de jaren negentig baanbrekende albums als The Low End Theory. Rapaport laat zien hoe ze opgroeiden in Queens en hoe de vriendschap tussen Q-Tip en Phife onder druk kwam. Ook Phifes strijd met diabetes komt aan bod. Collega's als De La Soul en Pharrell vertellen over hun invloed.",
 "duur": 98,
 "imdb": 7.6,
 "rt": 90,
@@ -3163,7 +3193,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "hiphop"
+"muziekgenre": "hiphop",
+"kort": "Acteur Michael Rapaport volgt A Tribe Called Quest op reünietournee en duikt in de spanningen binnen de groep. Een eerlijk portret van hiphoplegendes.",
+"kort_en": "Actor Michael Rapaport follows A Tribe Called Quest on their reunion tour and digs into the tensions within the group. An honest portrait of hip-hop legends.",
+"beschrijving_en": "Q-Tip, Phife Dawg, Ali Shaheed Muhammad and Jarobi White made groundbreaking albums such as The Low End Theory in the 1990s. Rapaport shows how they grew up in Queens and how the friendship between Q-Tip and Phife came under strain. Phife's battle with diabetes is also covered. Peers such as De La Soul and Pharrell talk about their influence.",
+"onderwerp_en": "A Tribe Called Quest",
+"taal_en": "English"
 },
 {
 "id": "5b4mT_AIlDU",
@@ -3172,7 +3207,7 @@
 "lijst": "muziek",
 "genre": "Rock/drums",
 "onderwerp": "Ginger Baker",
-"beschrijving": "Portret van de briljante en beruchte drummer Ginger Baker (Cream, Blind Faith).",
+"beschrijving": "Jay Bulger zocht Baker op in Zuid-Afrika, waar hij woonde met zijn paarden. Baker vertelt over zijn jeugd in Londen, Cream, Blind Faith, zijn jaren in Nigeria met Fela Kuti en zijn verslaving. Muzikanten als Eric Clapton en Charlie Watts zijn vol lof, zijn familie veel minder. Grappig, wild en soms pijnlijk.",
 "duur": 92,
 "imdb": 7.6,
 "rt": 98,
@@ -3181,7 +3216,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Ginger Baker van Cream was een van de beste drummers ooit, en een van de lastigste mensen. De film begint met een klap op de neus van de maker.",
+"kort_en": "Ginger Baker of Cream was one of the greatest drummers ever, and one of the most difficult people. The film opens with him hitting the director.",
+"beschrijving_en": "Jay Bulger tracked Baker down in South Africa, where he lived with his horses. Baker talks about his childhood in London, Cream, Blind Faith, his years in Nigeria with Fela Kuti and his addiction. Musicians such as Eric Clapton and Charlie Watts are full of praise, his family far less so. Funny, wild and at times painful.",
+"onderwerp_en": "Drummer Ginger Baker",
+"taal_en": "English"
 },
 {
 "id": "wE2UmaSjkzc",
@@ -3190,7 +3230,7 @@
 "lijst": "muziek",
 "genre": "Jazz",
 "onderwerp": "Thelonious Monk",
-"beschrijving": "Charlotte Zwerin en producer Clint Eastwood portretteren jazzpianist Thelonious Monk.",
+"beschrijving": "Charlotte Zwerin gebruikte opnamen die Michael en Christian Blackwood in 1967 en 1968 maakten van Monk in de studio, op tournee en thuis. Ze voegde interviews toe met zijn zoon, muzikanten en zijn mecenas barones Nica de Koenigswarter. Je ziet zijn eigenzinnige speelstijl en ook zijn psychische problemen. Een film vol geweldige muziek.",
 "duur": 88,
 "imdb": 7.5,
 "rt": 100,
@@ -3199,7 +3239,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "jazz"
+"muziekgenre": "jazz",
+"kort": "Een portret van jazzpianist Thelonious Monk, met prachtige zwart-witbeelden uit de jaren zestig. Geproduceerd door Clint Eastwood.",
+"kort_en": "A portrait of jazz pianist Thelonious Monk, with stunning black-and-white footage from the 1960s. Produced by Clint Eastwood.",
+"beschrijving_en": "Charlotte Zwerin used footage that Michael and Christian Blackwood shot of Monk in 1967 and 1968, in the studio, on tour and at home. She added interviews with his son, musicians and his patron Baroness Nica de Koenigswarter. You see his idiosyncratic playing and also his mental health problems. A film full of great music.",
+"onderwerp_en": "Thelonious Monk",
+"taal_en": "English"
 },
 {
 "id": "8HWV4CegsNs",
@@ -3208,7 +3253,7 @@
 "lijst": "muziek",
 "genre": "Grunge",
 "onderwerp": "Seattle/grunge",
-"beschrijving": "De opkomst van de grungescene in Seattle en de mediahype die erop volgde.",
+"beschrijving": "Doug Pray spreekt met muzikanten, labelbazen en fans van bands als Mudhoney, Soundgarden, Pearl Jam en The Gits. Ze vertellen hoe een kleine, lokale scene werd overspoeld door media en platenmaatschappijen. Veel van hen kijken met gemengde gevoelens terug op het succes. Een rauw, grappig document met veel live-optredens.",
 "duur": 83,
 "imdb": 7.5,
 "rt": 92,
@@ -3217,7 +3262,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Hoe de muziekscene van Seattle begin jaren negentig uitgroeide tot een wereldwijde hype rond grunge. Met de eerste live-opname van Smells Like Teen Spirit.",
+"kort_en": "How Seattle's music scene grew into a worldwide grunge craze in the early 1990s. Featuring the first live recording of Smells Like Teen Spirit.",
+"beschrijving_en": "Doug Pray talks to musicians, label bosses and fans of bands such as Mudhoney, Soundgarden, Pearl Jam and The Gits. They describe how a small local scene was swamped by the media and record companies. Many look back on the success with mixed feelings. A raw, funny document with lots of live performances.",
+"onderwerp_en": "The Seattle grunge scene",
+"taal_en": "English"
 },
 {
 "id": "9XnSISpba0w",
@@ -3226,7 +3276,7 @@
 "lijst": "muziek",
 "genre": "Alternatieve rock",
 "onderwerp": "Radiohead",
-"beschrijving": "Grant Gee volgt Radiohead tijdens de uitputtende wereldtournee na OK Computer.",
+"beschrijving": "Grant Gee reisde een jaar lang mee met de band. In plaats van een gewone tourfilm maakte hij een collage van eindeloze interviews, hotelkamers, fotoshoots en concerten. Thom Yorke en de anderen zien er steeds vermoeider uit. Tussendoor werken ze aan nieuwe nummers. Vernieuwend in vorm en eerlijk over de schaduwkant van roem.",
 "duur": 94,
 "imdb": 7.5,
 "rt": 83,
@@ -3235,7 +3285,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Radiohead tijdens de uitputtende wereldtournee na OK Computer, vastgelegd als een droomachtig essay. Over hoe succes je kan opbreken.",
+"kort_en": "Radiohead on the exhausting world tour after OK Computer, captured as a dreamlike essay. About how success can wear you down.",
+"beschrijving_en": "Grant Gee travelled with the band for a year. Instead of a standard tour film he made a collage of endless interviews, hotel rooms, photo shoots and concerts. Thom Yorke and the others look increasingly tired. In between, they work on new songs. Innovative in form and honest about the dark side of fame.",
+"onderwerp_en": "Radiohead on tour",
+"taal_en": "English"
 },
 {
 "id": "cuJN3QFdPaU",
@@ -3244,7 +3299,7 @@
 "lijst": "muziek",
 "genre": "Metal",
 "onderwerp": "Metallica",
-"beschrijving": "Metallica tijdens de opnames van St. Anger, met groepstherapie en spanningen rond het vertrek van Jason Newsted.",
+"beschrijving": "Joe Berlinger en Bruce Sinofsky volgden de band ruim twee jaar tijdens de opnames van St. Anger. Bassist Jason Newsted is net vertrokken, James Hetfield gaat in afkickkliniek en Lars Ulrich botst steeds met hem. De therapeut Phil Towle wordt zelf ook een opvallend personage. Grappig, pijnlijk en veel menselijker dan je van een metalband verwacht.",
 "duur": 140,
 "imdb": 7.5,
 "rt": 87,
@@ -3253,7 +3308,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "metal"
+"muziekgenre": "metal",
+"kort": "Metallica nam een album op met een groepstherapeut erbij. Het resultaat is een ongemakkelijk eerlijke blik in een band in crisis.",
+"kort_en": "Metallica recorded an album with a group therapist in the room. The result is an uncomfortably honest look at a band in crisis.",
+"beschrijving_en": "Joe Berlinger and Bruce Sinofsky followed the band for over two years while they recorded St. Anger. Bassist Jason Newsted has just left, James Hetfield enters rehab and Lars Ulrich keeps clashing with him. Therapist Phil Towle becomes a striking character himself. Funny, painful and far more human than you'd expect from a metal band.",
+"onderwerp_en": "Metallica",
+"taal_en": "English"
 },
 {
 "id": "JgfEGDwUtYA",
@@ -3262,7 +3322,7 @@
 "lijst": "muziek",
 "genre": "Punk/rock",
 "onderwerp": "Joe Strummer",
-"beschrijving": "Julien Temple over het leven van Clash-zanger Joe Strummer, verteld door vrienden rond het kampvuur.",
+"beschrijving": "Strummer, eigenlijk John Mellor en zoon van een diplomaat, hield van kampvuren als plek om mensen samen te brengen. Temple liet daarom bij kampvuren in Londen, New York en Spanje mensen over hem vertellen, onder wie Bono, Johnny Depp en Martin Scorsese. Met veel archief en Strummers eigen radiopraatjes. Ook zijn minder mooie kanten komen aan bod.",
 "duur": 119,
 "imdb": 7.5,
 "rt": 89,
@@ -3271,7 +3331,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Julien Temple vertelt het leven van Clash-zanger Joe Strummer, met vrienden en bekenden rond kampvuren. Een warm en eerlijk portret.",
+"kort_en": "Julien Temple tells the life story of Clash singer Joe Strummer, with friends and admirers gathered around campfires. A warm and honest portrait.",
+"beschrijving_en": "Strummer, born John Mellor and the son of a diplomat, loved campfires as a way to bring people together. So Temple had people talk about him around campfires in London, New York and Spain, including Bono, Johnny Depp and Martin Scorsese. With lots of archive material and Strummer's own radio shows. His less attractive sides are covered too.",
+"onderwerp_en": "Joe Strummer",
+"taal_en": "English"
 },
 {
 "id": "6hzmZDob_Ro",
@@ -3280,7 +3345,7 @@
 "lijst": "muziek",
 "genre": "Punk/riot grrrl",
 "onderwerp": "Kathleen Hanna",
-"beschrijving": "Portret van Kathleen Hanna, zangeres van Bikini Kill en boegbeeld van riot grrrl.",
+"beschrijving": "Sini Anderson volgt Hanna van haar begin in Olympia tot haar terugkeer jaren later. Ze vertelt waarom ze stopte: ze bleek de ziekte van Lyme te hebben, die lang niet werd herkend. Ook haar man Adam Horovitz van de Beastie Boys en muzikanten als Kim Gordon komen aan het woord. Een inspirerend portret van een vrouw die anderen een stem gaf.",
 "duur": 81,
 "imdb": 7.4,
 "rt": 91,
@@ -3289,7 +3354,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Kathleen Hanna, zangeres van Bikini Kill en Le Tigre, werd het boegbeeld van de feministische punkbeweging riot grrrl. Tot ze plotseling verdween.",
+"kort_en": "Kathleen Hanna, singer of Bikini Kill and Le Tigre, became the face of the feminist punk movement riot grrrl. Until she suddenly disappeared.",
+"beschrijving_en": "Sini Anderson follows Hanna from her beginnings in Olympia to her return years later. She explains why she stopped: she had Lyme disease, which went undiagnosed for a long time. Her husband Adam Horovitz of the Beastie Boys and musicians such as Kim Gordon also speak. An inspiring portrait of a woman who gave others a voice.",
+"onderwerp_en": "Kathleen Hanna and riot grrrl",
+"taal_en": "English"
 },
 {
 "id": "zzoQvtmKJc0",
@@ -3298,7 +3368,7 @@
 "lijst": "muziek",
 "genre": "Rock",
 "onderwerp": "Nick Cave",
-"beschrijving": "Gestileerd portret van 24 uur in het leven van Nick Cave, deels fictie, deels documentaire.",
+"beschrijving": "Iain Forsyth en Jane Pollard volgen Cave op zijn twintigduizendste dag op aarde. Hij praat met een psychoanalyticus, rijdt rond in Brighton met Ray Winstone en Kylie Minogue als passagiers en werkt met de Bad Seeds aan het album Push the Sky Away. Echte gesprekken en geënsceneerde scènes lopen door elkaar. Een mooie film over creativiteit.",
 "duur": 93,
 "imdb": 7.4,
 "rt": 97,
@@ -3307,7 +3377,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Een gestileerde dag uit het leven van Nick Cave, half echt en half verzonnen. Over herinnering, schrijven en optreden.",
+"kort_en": "A stylised day in the life of Nick Cave, half real and half invented. About memory, writing and performing.",
+"beschrijving_en": "Iain Forsyth and Jane Pollard follow Cave on his twenty-thousandth day on Earth. He talks to a psychoanalyst, drives around Brighton with Ray Winstone and Kylie Minogue as passengers, and works with the Bad Seeds on the album Push the Sky Away. Real conversations and staged scenes blend together. A beautiful film about creativity.",
+"onderwerp_en": "Nick Cave",
+"taal_en": "English"
 },
 {
 "id": "X-7qLQRqsRM",
@@ -3316,7 +3391,7 @@
 "lijst": "muziek",
 "genre": "Rock-'n-roll",
 "onderwerp": "Little Richard",
-"beschrijving": "Hoe Little Richard de rock-'n-roll vormgaf en hoe zijn invloed vaak werd onderbelicht.",
+"beschrijving": "Lisa Cortés laat zien hoe Richard Penniman uit Macon, Georgia, met zijn wilde stijl en make-up de muziek van de jaren vijftig opschudde. Witte artiesten scoorden grotere hits met zijn liedjes, en de Beatles en Bowie leerden van hem. Hij wisselde zijn hele leven tussen rock en religie, en tussen trots en schaamte over zijn seksualiteit. Energiek en kritisch.",
 "duur": 101,
 "imdb": 7.4,
 "rt": 94,
@@ -3325,7 +3400,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Little Richard vormde de rock-'n-roll, maar kreeg daar zelden de erkenning voor. Een portret van een zwarte, queer pionier vol tegenstrijdigheden.",
+"kort_en": "Little Richard shaped rock 'n' roll but rarely got credit for it. A portrait of a Black, queer pioneer full of contradictions.",
+"beschrijving_en": "Lisa Cortés shows how Richard Penniman from Macon, Georgia, shook up 1950s music with his wild style and make-up. White artists scored bigger hits with his songs, and the Beatles and Bowie learned from him. All his life he switched between rock and religion, and between pride and shame about his sexuality. Energetic and critical.",
+"onderwerp_en": "Little Richard",
+"taal_en": "English"
 },
 {
 "id": "vTdreryd74g",
@@ -3334,7 +3414,7 @@
 "lijst": "muziek",
 "genre": "Rock",
 "onderwerp": "Michael Hutchence",
-"beschrijving": "Het leven van INXS-zanger Michael Hutchence, verteld door vrienden en bandleden.",
+"beschrijving": "Richard Lowenstein, een vriend van Hutchence, gebruikt veel privébeelden en thuisvideo's. Je hoort onder anderen Kylie Minogue en Helena Christensen over hun relatie met hem. De film laat zien hoe een hersenletsel na een aanvaring in Kopenhagen zijn leven veranderde, iets wat hij voor de buitenwereld verborg. Hij stierf in 1997.",
 "duur": 102,
 "imdb": 7.3,
 "rt": 100,
@@ -3343,7 +3423,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Het leven van INXS-zanger Michael Hutchence, verteld door vrienden, geliefden en bandleden. Een gevoelig portret van een kwetsbare rockster.",
+"kort_en": "The life of INXS singer Michael Hutchence, told by friends, lovers and bandmates. A sensitive portrait of a vulnerable rock star.",
+"beschrijving_en": "Richard Lowenstein, a friend of Hutchence, uses lots of private footage and home videos. You hear Kylie Minogue and Helena Christensen, among others, talk about their relationships with him. The film shows how a brain injury after an assault in Copenhagen changed his life, something he hid from the outside world. He died in 1997.",
+"onderwerp_en": "Michael Hutchence",
+"taal_en": "English"
 },
 {
 "id": "wiRdW4jL-tQ",
@@ -3352,7 +3437,7 @@
 "lijst": "muziek",
 "genre": "Rock",
 "onderwerp": "Joan Jett",
-"beschrijving": "Carrière en invloed van Joan Jett, van The Runaways tot soloster.",
+"beschrijving": "Kevin Kerslake laat zien hoe Jett zich in een mannenwereld staande hield. Platenmaatschappijen wezen haar af, waarop ze met producer Kenny Laguna haar eigen label oprichtte. Muzikanten als Iggy Pop, Billie Joe Armstrong en Kathleen Hanna vertellen over haar invloed. Veel concertbeelden en weinig opsmuk, net als Jett zelf.",
 "duur": 93,
 "imdb": 7.3,
 "rt": 78,
@@ -3361,7 +3446,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Joan Jett was tiener bij The Runaways, werd daarna een soloster met I Love Rock 'n' Roll en is nog altijd een icoon. Een energiek portret.",
+"kort_en": "Joan Jett was a teenager in The Runaways, then a solo star with I Love Rock 'n' Roll, and remains an icon. An energetic portrait.",
+"beschrijving_en": "Kevin Kerslake shows how Jett held her own in a man's world. Record companies turned her down, so she started her own label with producer Kenny Laguna. Musicians such as Iggy Pop, Billie Joe Armstrong and Kathleen Hanna talk about her influence. Plenty of concert footage and little fuss, just like Jett herself.",
+"onderwerp_en": "Joan Jett",
+"taal_en": "English"
 },
 {
 "id": "LeCYXexOZEg",
@@ -3370,7 +3460,7 @@
 "lijst": "muziek",
 "genre": "Punk/alternatieve rock",
 "onderwerp": "Sonic Youth, Nirvana e.a.",
-"beschrijving": "Dave Markey volgt Sonic Youth en Nirvana op hun Europese tournee in 1991, vlak voor de doorbraak van Nevermind.",
+"beschrijving": "Dave Markey filmde met een Super 8-camera de festivals en clubs waar ze speelden, samen met bands als Dinosaur Jr. en Babes in Toyland. Thurston Moore doet gekke dingen voor de camera en Kurt Cobain is nog een onbekende jongeman. Enkele weken later verscheen Nevermind. Een tijdsdocument van de alternatieve rock vlak voor de grote doorbraak.",
 "duur": 95,
 "imdb": 7.3,
 "rt": null,
@@ -3379,7 +3469,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Sonic Youth en Nirvana op tournee door Europa in 1991, net voor Nirvana wereldberoemd werd. Een rommelige, grappige tourfilm.",
+"kort_en": "Sonic Youth and Nirvana touring Europe in 1991, just before Nirvana became world-famous. A scrappy, funny tour film.",
+"beschrijving_en": "Dave Markey used a Super 8 camera to film the festivals and clubs where they played, alongside bands such as Dinosaur Jr. and Babes in Toyland. Thurston Moore clowns around for the camera and Kurt Cobain is still a little-known young man. A few weeks later Nevermind came out. A snapshot of alternative rock just before its big breakthrough.",
+"onderwerp_en": "Sonic Youth and Nirvana on tour",
+"taal_en": "English"
 },
 {
 "id": "x062avDJVqI",
@@ -3388,7 +3483,7 @@
 "lijst": "muziek",
 "genre": "Powerpop",
 "onderwerp": "Big Star",
-"beschrijving": "Het verhaal van Big Star, de band uit Memphis die commercieel faalde maar later enorm invloedrijk werd.",
+"beschrijving": "Drew DeNicola en Olivia Mori vertellen het verhaal van Alex Chilton, Chris Bell en de rest van de band in de jaren zeventig. Slechte distributie zorgde ervoor dat hun albums nergens te koop waren. Bell worstelde met depressie en stierf jong, Chilton ging zijn eigen weg. Later noemden bands als R.E.M. en The Replacements ze als grote voorbeeld.",
 "duur": 111,
 "imdb": 7.1,
 "rt": 92,
@@ -3397,7 +3492,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Big Star uit Memphis maakte prachtige platen die niemand kocht. Pas later werden ze een van de invloedrijkste bands van Amerika.",
+"kort_en": "Memphis band Big Star made beautiful records that nobody bought. Only later did they become one of America's most influential bands.",
+"beschrijving_en": "Drew DeNicola and Olivia Mori tell the story of Alex Chilton, Chris Bell and the rest of the band in the 1970s. Poor distribution meant their albums were nowhere to be found. Bell struggled with depression and died young, while Chilton went his own way. Later, bands such as R.E.M. and The Replacements named them as a major influence.",
+"onderwerp_en": "Big Star",
+"taal_en": "English"
 },
 {
 "id": "gYK1NGpUZXY",
@@ -3406,7 +3506,7 @@
 "lijst": "muziek",
 "genre": "Punk",
 "onderwerp": "LA-punk",
-"beschrijving": "Penelope Spheeris over de punkscene in Los Angeles rond 1979-1980.",
+"beschrijving": "Spheeris combineert ruige concertbeelden met interviews met bandleden en fans in hun krappe huizen. Je ziet de wilde zanger Darby Crash van de Germs, die kort na de opnames overleed. De politie van Los Angeles was zo ontevreden over de film dat ze vertoningen probeerde te verbieden. Een van de belangrijkste films over punk.",
 "duur": 100,
 "imdb": 7.5,
 "rt": 100,
@@ -3415,7 +3515,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Penelope Spheeris filmt de punkscene van Los Angeles rond 1980, met Black Flag, X en de Germs. Rauw, chaotisch en invloedrijk.",
+"kort_en": "Penelope Spheeris films the Los Angeles punk scene around 1980, with Black Flag, X and the Germs. Raw, chaotic and influential.",
+"beschrijving_en": "Spheeris combines rough concert footage with interviews with band members and fans in their cramped homes. You see the wild Germs singer Darby Crash, who died shortly after filming. The Los Angeles police were so unhappy with the film that they tried to ban screenings. One of the key films about punk.",
+"onderwerp_en": "The Los Angeles punk scene",
+"taal_en": "English"
 },
 {
 "id": "uH5x6ol3Pzc",
@@ -3424,7 +3529,7 @@
 "lijst": "muziek",
 "genre": "Metal",
 "onderwerp": "LA-hairmetal",
-"beschrijving": "Spheeris over de hairmetalscene op de Sunset Strip in de jaren tachtig.",
+"beschrijving": "Gevestigde sterren vertellen over hun excessen, terwijl jonge bands dromen van een platencontract. Beroemd is de scène waarin W.A.S.P.-gitarist Chris Holmes dronken in een zwembad ligt, met zijn moeder ernaast. Ook de rol van vrouwen in de scene komt kritisch aan bod. Spheeris maakte later Wayne's World.",
 "duur": 93,
 "imdb": 7.2,
 "rt": 73,
@@ -3433,7 +3538,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "metal"
+"muziekgenre": "metal",
+"kort": "Spheeris duikt in de hairmetalscene van de Sunset Strip in de jaren tachtig, met Kiss, Aerosmith en Ozzy Osbourne. Hilarisch en soms triest.",
+"kort_en": "Spheeris dives into the 1980s hair metal scene on the Sunset Strip, with Kiss, Aerosmith and Ozzy Osbourne. Hilarious and at times sad.",
+"beschrijving_en": "Established stars talk about their excesses, while young bands dream of a record deal. The scene in which drunk W.A.S.P. guitarist Chris Holmes lies in a pool with his mother beside him is famous. The role of women in the scene is also looked at critically. Spheeris later made Wayne's World.",
+"onderwerp_en": "Hair metal on the Sunset Strip",
+"taal_en": "English"
 },
 {
 "id": "HhEJOKm-swA",
@@ -3442,7 +3552,7 @@
 "lijst": "muziek",
 "genre": "Punk",
 "onderwerp": "Zwerfjongeren LA",
-"beschrijving": "Spheeris over dakloze punkjongeren in Los Angeles in de jaren negentig.",
+"beschrijving": "De jongeren, die zichzelf gutter punks noemen, leven op straat, in kraakpanden en van bedelen. Veel van hen ontvluchtten misbruik of verwaarlozing thuis. Spheeris praat met ze over drank, geweld en hun dromen, en komt ook bij bands als Final Conflict. Sommigen die je ziet, zouden het niet overleven.",
 "duur": 85,
 "imdb": 7.2,
 "rt": 100,
@@ -3451,7 +3561,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "In het derde deel volgt Spheeris dakloze punkjongeren in Los Angeles in de jaren negentig. Het donkerste en meest ontroerende deel van de reeks.",
+"kort_en": "In the third instalment Spheeris follows homeless punk teenagers in Los Angeles in the 1990s. The darkest and most moving part of the series.",
+"beschrijving_en": "The young people, who call themselves gutter punks, live on the street, in squats and off begging. Many fled abuse or neglect at home. Spheeris talks to them about drink, violence and their dreams, and also visits bands such as Final Conflict. Some of those you see would not survive.",
+"onderwerp_en": "Homeless punk teenagers in LA",
+"taal_en": "English"
 },
 {
 "id": "SWrK7rC2dBo",
@@ -3460,7 +3575,7 @@
 "lijst": "muziek",
 "genre": "Hardcore punk",
 "onderwerp": "Amerikaanse hardcore",
-"beschrijving": "Geschiedenis van de Amerikaanse hardcore punk tussen 1980 en 1986.",
+"beschrijving": "Paul Rachman en Steven Blush spreken met muzikanten als Henry Rollins, Ian MacKaye en Keith Morris. Ze vertellen hoe jongeren in het Amerika van Reagan hun eigen scene bouwden, met zelfgemaakte platen, fanzines en tournees in busjes. Met veel ruwe concertbeelden. Gebaseerd op het boek van Blush.",
 "duur": 100,
 "imdb": 7.3,
 "rt": 72,
@@ -3469,7 +3584,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "De geschiedenis van de Amerikaanse hardcore punk van 1980 tot 1986, met Black Flag, Bad Brains en Minor Threat. Snel en luid, net als de muziek.",
+"kort_en": "The history of American hardcore punk from 1980 to 1986, with Black Flag, Bad Brains and Minor Threat. Fast and loud, just like the music.",
+"beschrijving_en": "Paul Rachman and Steven Blush talk to musicians such as Henry Rollins, Ian MacKaye and Keith Morris. They describe how young people in Reagan's America built their own scene, with homemade records, fanzines and tours in vans. With lots of raw concert footage. Based on Blush's book.",
+"onderwerp_en": "American hardcore punk",
+"taal_en": "English"
 },
 {
 "id": "M7l1mArrpkM",
@@ -3478,7 +3598,7 @@
 "lijst": "muziek",
 "genre": "Folk/rock",
 "onderwerp": "Bob Dylan",
-"beschrijving": "D.A. Pennebaker volgt Bob Dylan tijdens zijn tournee door Engeland in 1965.",
+"beschrijving": "Je ziet Dylan in hotelkamers, achter de schermen en in gesprek met journalisten die hij vaak belachelijk maakt. Joan Baez en Donovan komen langs, net als manager Albert Grossman. Pennebaker filmde met een lichte camera zonder interviews of commentaar. Een klassieker van de direct cinema en een sleutelfilm over de jaren zestig.",
 "duur": 94,
 "imdb": 7.9,
 "rt": 92,
@@ -3487,7 +3607,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "folk"
+"muziekgenre": "folk",
+"kort": "D.A. Pennebaker volgt de jonge Bob Dylan tijdens zijn tournee door Engeland in 1965. Met de beroemde openingsscène van Subterranean Homesick Blues.",
+"kort_en": "D.A. Pennebaker follows the young Bob Dylan on his 1965 tour of England. With the famous Subterranean Homesick Blues opening scene.",
+"beschrijving_en": "You see Dylan in hotel rooms, backstage and talking to journalists, whom he often mocks. Joan Baez and Donovan drop by, as does manager Albert Grossman. Pennebaker filmed with a lightweight camera, without interviews or narration. A direct cinema classic and a key film about the sixties.",
+"onderwerp_en": "Bob Dylan in 1965",
+"taal_en": "English"
 },
 {
 "id": "QmDGMh6n0jU",
@@ -3496,7 +3621,7 @@
 "lijst": "muziek",
 "genre": "Folk/rock",
 "onderwerp": "Bob Dylan",
-"beschrijving": "Martin Scorsese over Bob Dylans ontwikkeling van 1961 tot 1966, van folk naar rock.",
+"beschrijving": "Scorsese gebruikt een lang interview met Dylan zelf en zeldzaam archiefmateriaal. Je ziet hoe hij in Greenwich Village de folkscene veroverde, de stem van de burgerrechtenbeweging werd en daarna fans verloor toen hij elektrisch ging spelen. Joan Baez, Allen Ginsberg en Pete Seeger komen aan het woord. Een van de beste muziekdocumentaires ooit.",
 "duur": 207,
 "imdb": 8.4,
 "rt": 88,
@@ -3505,7 +3630,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "folk"
+"muziekgenre": "folk",
+"kort": "Martin Scorsese volgt Bob Dylan van zijn jeugd in Minnesota tot 1966, toen hij van folk naar rock overstapte. Een rijke film van ruim drie uur.",
+"kort_en": "Martin Scorsese follows Bob Dylan from his childhood in Minnesota to 1966, when he switched from folk to rock. A rich film of over three hours.",
+"beschrijving_en": "Scorsese uses a long interview with Dylan himself and rare archive material. You see how he conquered the folk scene in Greenwich Village, became the voice of the civil rights movement and then lost fans when he went electric. Joan Baez, Allen Ginsberg and Pete Seeger speak. One of the best music documentaries ever.",
+"onderwerp_en": "Bob Dylan 1961-1966",
+"taal_en": "English; German subtitles"
 },
 {
 "id": "u3gSIbwbmto",
@@ -3514,7 +3644,7 @@
 "lijst": "muziek",
 "genre": "Pop/rock",
 "onderwerp": "Sessiemuzikanten LA",
-"beschrijving": "Denny Tedesco over The Wrecking Crew, de sessiemuzikanten achter talloze hits uit de jaren zestig.",
+"beschrijving": "Denny Tedesco, zoon van gitarist Tommy Tedesco, maakte deze film over zijn vader en diens collega's in Los Angeles. Bassiste Carol Kaye, drummer Hal Blaine en anderen vertellen hoe ze in de studio's van Phil Spector en Brian Wilson werkten. Je hoort welke beroemde nummers zij eigenlijk speelden. Het duurde jaren voordat de film door de muziekrechten kon uitkomen.",
 "duur": 102,
 "imdb": 7.7,
 "rt": 94,
@@ -3523,7 +3653,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "pop"
+"muziekgenre": "pop",
+"kort": "De sessiemuzikanten van The Wrecking Crew speelden op talloze hits van de jaren zestig, van de Beach Boys tot Frank Sinatra. Niemand kende ze.",
+"kort_en": "The session musicians of The Wrecking Crew played on countless sixties hits, from the Beach Boys to Frank Sinatra. Nobody knew who they were.",
+"beschrijving_en": "Denny Tedesco, son of guitarist Tommy Tedesco, made this film about his father and his colleagues in Los Angeles. Bassist Carol Kaye, drummer Hal Blaine and others describe working in the studios of Phil Spector and Brian Wilson. You find out which famous songs they actually played on. It took years before music rights allowed the film to be released.",
+"onderwerp_en": "The Wrecking Crew",
+"taal_en": "English"
 },
 {
 "id": "vpmfsnfMHMc",
@@ -3532,7 +3667,7 @@
 "lijst": "muziek",
 "genre": "Proto-punk",
 "onderwerp": "Death",
-"beschrijving": "Drie broers uit Detroit vormden in de jaren zeventig de proto-punkband Death, die pas decennia later werd ontdekt.",
+"beschrijving": "David, Bobby en Dannis Hackney waren zwarte jongens die snelle rock speelden in plaats van soul of funk. Platenmaatschappijen wilden alleen verder als ze hun bandnaam veranderden, wat David weigerde. Decennia later vonden verzamelaars hun enige single en kwam de muziek opnieuw uit. Jeff Howlett en Mark Covino maakten er een ontroerende film over familie en trouw aan jezelf.",
 "duur": 92,
 "imdb": 7.5,
 "rt": 94,
@@ -3541,7 +3676,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Drie broers uit Detroit maakten in de jaren zeventig punk voordat punk bestond. Hun band Death werd pas dertig jaar later ontdekt.",
+"kort_en": "Three brothers from Detroit played punk in the 1970s before punk existed. Their band Death was only discovered thirty years later.",
+"beschrijving_en": "David, Bobby and Dannis Hackney were Black kids who played fast rock instead of soul or funk. Record companies would only carry on if they changed the band's name, which David refused. Decades later collectors found their only single and the music was reissued. Jeff Howlett and Mark Covino made it into a moving film about family and staying true to yourself.",
+"onderwerp_en": "Proto-punk band Death",
+"taal_en": "English"
 },
 {
 "id": "vIDnIBQ61OE",
@@ -3550,7 +3690,7 @@
 "lijst": "muziek",
 "genre": "Indie rock",
 "onderwerp": "The National",
-"beschrijving": "Tom Berninger volgt zijn broer Matt en The National op tournee, met humor en ongemak.",
+"beschrijving": "Tom is een metalfan die bij de crew mag werken, maar hij verslaapt zich, raakt dingen kwijt en filmt liever. Matt is een succesvolle rockster, Tom woont nog bij zijn ouders. Gaandeweg gaat de film over jaloezie, falen en broederliefde. Grappig en verrassend ontroerend, ook als je de band niet kent.",
 "duur": 71,
 "imdb": 7.3,
 "rt": 92,
@@ -3559,7 +3699,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "rock"
+"muziekgenre": "rock",
+"kort": "Tom Berninger gaat mee op tournee met de band The National van zijn grote broer Matt. Zijn film wordt vooral een verhaal over broers.",
+"kort_en": "Tom Berninger joins his big brother Matt's band The National on tour. His film turns into a story about brothers.",
+"beschrijving_en": "Tom is a metal fan allowed to work on the crew, but he oversleeps, loses things and would rather film. Matt is a successful rock star, while Tom still lives with his parents. Gradually the film becomes about jealousy, failure and brotherly love. Funny and surprisingly moving, even if you don't know the band.",
+"onderwerp_en": "The National and the Berninger brothers",
+"taal_en": "English"
 },
 {
 "id": "l2h7JE93rKE",
@@ -3568,7 +3713,7 @@
 "lijst": "muziek",
 "genre": "Pop/Beatles",
 "onderwerp": "Freda Kelly",
-"beschrijving": "Het verhaal van Freda Kelly, die jarenlang secretaresse was van The Beatles en hun fanclub.",
+"beschrijving": "Kelly begon als zeventienjarige in Liverpool en bleef tot de band uit elkaar ging. Ze beantwoordde duizenden brieven en kende de families van de bandleden goed. Ryan White laat haar vertellen met humor en bescheidenheid, zonder roddels. Een lieflijke film over loyaliteit en een gewone vrouw in een buitengewone tijd.",
 "duur": 87,
 "imdb": 7.4,
 "rt": 85,
@@ -3577,7 +3722,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "pop"
+"muziekgenre": "pop",
+"kort": "Freda Kelly was elf jaar lang de secretaresse van The Beatles en hun fanclub. Pas na vijftig jaar vertelt ze haar verhaal.",
+"kort_en": "Freda Kelly was the Beatles' secretary and fan club organiser for eleven years. Only after fifty years does she tell her story.",
+"beschrijving_en": "Kelly started at seventeen in Liverpool and stayed until the band split up. She answered thousands of letters and knew the band members' families well. Ryan White lets her tell her story with humour and modesty, without gossip. A charming film about loyalty and an ordinary woman in extraordinary times.",
+"onderwerp_en": "Beatles secretary Freda Kelly",
+"taal_en": "English"
 },
 {
 "id": "HmKGusadv08",
@@ -3586,7 +3736,7 @@
 "lijst": "muziek",
 "genre": "Punk",
 "onderwerp": "Minutemen",
-"beschrijving": "Geschiedenis van de punkband Minutemen uit San Pedro.",
+"beschrijving": "Tim Irwin spreekt met bassist Mike Watt, drummer George Hurley en muzikanten als Flea, Henry Rollins en Thurston Moore. De band speelde korte, politieke nummers en reisde goedkoop rond, een werkwijze die ze 'jamming econo' noemden. In 1985 kwam zanger D. Boon om bij een auto-ongeluk. Watt vertelt er met veel liefde over.",
 "duur": 91,
 "imdb": 7.7,
 "rt": 94,
@@ -3595,7 +3745,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Het verhaal van de Minutemen, de punkband uit de havenstad San Pedro die alles zelf deed. Over vriendschap en een tragisch einde.",
+"kort_en": "The story of the Minutemen, the punk band from the port town of San Pedro who did everything themselves. About friendship and a tragic end.",
+"beschrijving_en": "Tim Irwin talks to bassist Mike Watt, drummer George Hurley and musicians such as Flea, Henry Rollins and Thurston Moore. The band played short, political songs and toured on the cheap, an approach they called 'jamming econo'. In 1985 singer D. Boon was killed in a car accident. Watt talks about him with great affection.",
+"onderwerp_en": "The Minutemen",
+"taal_en": "English"
 },
 {
 "id": "q_TBvw2PWwg",
@@ -3604,7 +3759,7 @@
 "lijst": "muziek",
 "genre": "Metal",
 "onderwerp": "Thrashmetal",
-"beschrijving": "De opkomst en ontwikkeling van thrashmetal in de jaren tachtig.",
+"beschrijving": "Rick Ernst spreekt met tientallen muzikanten uit de scene in de Bay Area, New York en Europa. Ze vertellen hoe ze punk en heavy metal combineerden tot iets snellers en hardere. Ook bands als Exodus, Testament en Kreator komen aan bod. Veel oude concertbeelden en anekdotes.",
 "duur": 100,
 "imdb": 7.7,
 "rt": null,
@@ -3613,7 +3768,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "metal"
+"muziekgenre": "metal",
+"kort": "Hoe thrashmetal in de jaren tachtig ontstond, met Metallica, Slayer, Megadeth en Anthrax. Een overzicht voor fans en nieuwsgierigen.",
+"kort_en": "How thrash metal emerged in the 1980s, with Metallica, Slayer, Megadeth and Anthrax. An overview for fans and the curious.",
+"beschrijving_en": "Rick Ernst talks to dozens of musicians from the scenes in the Bay Area, New York and Europe. They describe how they combined punk and heavy metal into something faster and heavier. Bands such as Exodus, Testament and Kreator also feature. Lots of old concert footage and anecdotes.",
+"onderwerp_en": "Thrash metal",
+"taal_en": "English; Brazilian Portuguese subtitles"
 },
 {
 "id": "JFKJlz3t-qI",
@@ -3622,7 +3782,7 @@
 "lijst": "muziek",
 "genre": "Gospel",
 "onderwerp": "Gospel",
-"beschrijving": "Klassieker over gospelmuziek en haar pioniers, onder wie Willie Mae Ford Smith.",
+"beschrijving": "George T. Nierenberg filmde kerkdiensten, repetities en gesprekken met de oude generatie gospelzangers. Dorsey, de vader van de gospel, en Ford Smith vertellen over hun leven en de strijd om als vrouw te mogen preken. Hun optredens zijn overweldigend. Een van de mooiste muziekfilms over de zwarte kerk in Amerika.",
 "duur": 101,
 "imdb": 7.6,
 "rt": 92,
@@ -3631,7 +3791,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "soul"
+"muziekgenre": "soul",
+"kort": "Een feestelijke film over gospelmuziek en haar pioniers, onder wie Willie Mae Ford Smith en Thomas A. Dorsey. Vol zang en geloof.",
+"kort_en": "A joyful film about gospel music and its pioneers, including Willie Mae Ford Smith and Thomas A. Dorsey. Full of song and faith.",
+"beschrijving_en": "George T. Nierenberg filmed church services, rehearsals and conversations with the older generation of gospel singers. Dorsey, the father of gospel, and Ford Smith talk about their lives and the struggle for a woman's right to preach. Their performances are overwhelming. One of the finest music films about the Black church in America.",
+"onderwerp_en": "Gospel music",
+"taal_en": "English"
 },
 {
 "id": "ivBxbEYSCjc",
@@ -3640,7 +3805,7 @@
 "lijst": "muziek",
 "genre": "Synthpop",
 "onderwerp": "Britse synthpop",
-"beschrijving": "BBC-documentaire over de opkomst van synthesizers en synthpop in Groot-Brittannië.",
+"beschrijving": "De film begint eind jaren zeventig, toen jonge muzikanten in grauwe industriesteden met goedkope synthesizers gingen experimenteren. Bands als The Human League, Depeche Mode, OMD en Soft Cell komen aan het woord. Je ziet hoe experimentele elektronica uitgroeide tot hitparademuziek. Veel oude tv-optredens.",
 "duur": 88,
 "imdb": 8.0,
 "rt": null,
@@ -3649,7 +3814,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "punk"
+"muziekgenre": "punk",
+"kort": "Hoe synthesizers de Britse popmuziek veranderden, van Kraftwerk-fans in Sheffield tot de Pet Shop Boys. Een heldere BBC-documentaire.",
+"kort_en": "How synthesizers changed British pop, from Kraftwerk fans in Sheffield to the Pet Shop Boys. A clear BBC documentary.",
+"beschrijving_en": "The film begins in the late 1970s, when young musicians in grey industrial towns began experimenting with cheap synthesizers. Bands such as The Human League, Depeche Mode, OMD and Soft Cell speak. You see how experimental electronics grew into chart music. Lots of old TV performances.",
+"onderwerp_en": "British synth-pop",
+"taal_en": "English; Spanish subtitles"
 },
 {
 "id": "8QxLl2pkv7o",
@@ -3658,7 +3828,7 @@
 "lijst": "muziek",
 "genre": "Doom metal",
 "onderwerp": "Pentagram / Bobby Liebling",
-"beschrijving": "Bobby Liebling van Pentagram krijgt na decennia in de vergetelheid een tweede kans.",
+"beschrijving": "Pentagram maakte in de jaren zeventig zware, duistere muziek, maar brak nooit door. Liebling verloor zich in drugs. Fan en manager Sean Pelletier helpt hem bij optredens en een nieuwe start. Don Argott en Demian Fenton volgen hem jarenlang, met ups en heftige downs. Een rauw verhaal over verslaving en tweede kansen.",
 "duur": 92,
 "imdb": 7.5,
 "rt": 86,
@@ -3667,7 +3837,12 @@
 "onderwerpen": [
 "muziek"
 ],
-"muziekgenre": "metal"
+"muziekgenre": "metal",
+"kort": "Bobby Liebling van de doommetalband Pentagram woont verslaafd in de kelder van zijn ouders. Een fan probeert hem er weer bovenop te helpen.",
+"kort_en": "Bobby Liebling of doom metal band Pentagram lives in his parents' basement, addicted. A fan tries to get him back on his feet.",
+"beschrijving_en": "Pentagram made heavy, dark music in the 1970s but never broke through. Liebling lost himself in drugs. Fan and manager Sean Pelletier helps him with gigs and a fresh start. Don Argott and Demian Fenton followed him for years, through highs and severe lows. A raw story about addiction and second chances.",
+"onderwerp_en": "Bobby Liebling of Pentagram",
+"taal_en": "English"
 },
 {
 "id": "GqzRwv0XoDI",
