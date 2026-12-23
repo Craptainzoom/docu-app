@@ -1026,7 +1026,7 @@
    "lijst": "muziek",
    "genre": "Metal/concertfilm",
    "onderwerp": "Iron Maiden op wereldtournee",
-   "beschrijving": "Sam Dunn en Scot McFadyen volgen de band tijdens de Somewhere Back in Time-tour van 2008, met concerten in India, Japan, Australië en Latijns-Amerika. Je ziet enorme menigtes en fans die huilen van blijdschap. Achter de schermen gaat het over de logistiek van vliegtuig vol apparatuur. Ook leuk voor wie niet van metal houdt.",
+   "beschrijving": "Sam Dunn en Scot McFadyen volgen de band tijdens de Somewhere Back in Time-tour van 2008, met concerten in India, Japan, Australië en Latijns-Amerika. Je ziet enorme menigtes en fans die huilen van blijdschap. Achter de schermen gaat het over de logistiek van een vliegtuig vol apparatuur. Ook leuk voor wie niet van metal houdt.",
    "duur": 112,
    "taal": "Engels (Portugese ondertitels)",
    "kort": "Iron Maiden vliegt in een eigen Boeing de wereld rond, met zanger Bruce Dickinson als piloot. Een tourfilm vol fans en vliegtuigromantiek.",
@@ -1554,9 +1554,14 @@
    "jaar": 2012,
    "genre": "Nederlands/biografie",
    "onderwerp": "Een man met autisme en zijn eigen regels",
-   "beschrijving": "Marc Schmidt volgt zijn jeugdvriend Matthijs, die als autist orde probeert te scheppen in de chaos om hem heen.",
+   "beschrijving": "Matthijs leeft volgens strakke regels en routines, die hem houvast geven maar ook in botsing komen met de wereld. Schmidt kent hem al sinds hun jeugd en filmde hem jarenlang. Je ziet zijn werk, zijn verhuizing en zijn moeizame contact met instanties. Een Nederlandse film over anders zijn en vriendschap.",
    "duur": 73,
-   "taal": "Nederlands"
+   "taal": "Nederlands",
+   "kort": "Marc Schmidt volgt zijn jeugdvriend Matthijs, die als autist orde probeert te scheppen in de chaos om hem heen. Een liefdevol en eerlijk portret.",
+   "kort_en": "Marc Schmidt follows his childhood friend Matthijs, who has autism and tries to create order in the chaos around him. A loving and honest portrait.",
+   "beschrijving_en": "Matthijs lives by strict rules and routines that give him something to hold on to but also clash with the world. Schmidt has known him since childhood and filmed him for years. You see his work, his house move and his difficult dealings with official bodies. A Dutch film about being different and about friendship.",
+   "onderwerp_en": "A man with autism and his rules",
+   "taal_en": "Dutch"
   },
   {
    "lijst": "docu",
@@ -1565,9 +1570,14 @@
    "jaar": 2017,
    "genre": "Nederlands/maatschappij",
    "onderwerp": "Jongeren op het Overijsselse platteland",
-   "beschrijving": "Een jaar met twee vriendengroepen uit Espelo en Nieuwleusen, tussen brommers, feesten en de vraag of je blijft of vertrekt.",
+   "beschrijving": "Geertjan Lassche volgt tieners en twintigers in Overijssel die sleutelen aan hun brommers, naar feesten gaan en werken op de boerderij of in de bouw. Ze praten over liefde, toekomst en hun band met het dorp. Gemaakt voor de VPRO en 2Doc. Grappig, warm en heel herkenbaar voor wie op het platteland opgroeide.",
    "duur": 90,
-   "taal": "Nederlands (Twents/Sallands)"
+   "taal": "Nederlands (Twents/Sallands)",
+   "kort": "Een jaar met twee vriendengroepen uit Espelo en Nieuwleusen, tussen brommers, feesten en de vraag of je blijft of vertrekt. Over jong zijn op het platteland.",
+   "kort_en": "A year with two groups of friends from Espelo and Nieuwleusen, between mopeds, parties and the question of whether to stay or leave. About being young in the countryside.",
+   "beschrijving_en": "Geertjan Lassche follows teenagers and twentysomethings in Overijssel who tinker with their mopeds, go to parties and work on farms or building sites. They talk about love, the future and their bond with the village. Made for VPRO and 2Doc. Funny, warm and very recognisable for anyone who grew up in the countryside.",
+   "onderwerp_en": "Rural youth in Overijssel",
+   "taal_en": "Dutch (Twents/Sallands dialect)"
   },
   {
    "lijst": "docu",
@@ -1576,9 +1586,14 @@
    "jaar": 1985,
    "genre": "geschiedenis/oorlog",
    "onderwerp": "De Holocaust in getuigenissen",
-   "beschrijving": "Claude Lanzmann laat overlevenden, daders en omstanders vertellen over de vernietiging van de Europese Joden, zonder archiefbeelden.",
+   "beschrijving": "Lanzmann werkte elf jaar aan deze film. Hij bezoekt de plekken van de kampen in Polen, zoals Treblinka en Auschwitz, en interviewt mensen die erbij waren, onder wie een kapper die in de gaskamers moest werken en een SS'er die met verborgen camera werd gefilmd. Het gaat om de details van hoe de moord werd georganiseerd. Een van de belangrijkste documentaires ooit.",
    "duur": 567,
-   "taal": "Frans, Pools, Duits, Hebreeuws, Jiddisch; ondertiteling in meerdere talen"
+   "taal": "Frans, Pools, Duits, Hebreeuws, Jiddisch; ondertiteling in meerdere talen",
+   "kort": "Claude Lanzmann laat overlevenden, daders en omstanders vertellen over de vernietiging van de Europese Joden. Negen uur lang, zonder één archiefbeeld.",
+   "kort_en": "Claude Lanzmann has survivors, perpetrators and bystanders talk about the destruction of Europe's Jews. Nine hours long, without a single archive image.",
+   "beschrijving_en": "Lanzmann worked on this film for eleven years. He visits the camp sites in Poland, such as Treblinka and Auschwitz, and interviews people who were there, including a barber forced to work in the gas chambers and an SS man filmed with a hidden camera. The focus is on the details of how the murder was organised. One of the most important documentaries ever made.",
+   "onderwerp_en": "The Holocaust",
+   "taal_en": "French, Polish, German, Hebrew, Yiddish; subtitles in several languages"
   },
   {
    "lijst": "docu",
@@ -1587,9 +1602,14 @@
    "jaar": 2012,
    "genre": "geschiedenis/politiek",
    "onderwerp": "Dubbelspion George Blake",
-   "beschrijving": "Portret van George Blake, de Britse MI6-agent die voor de Sovjet-Unie spioneerde, ontsnapte uit de gevangenis en in Moskou ging wonen.",
+   "beschrijving": "Blake werd geboren in Rotterdam en vocht als jongen in het Nederlandse verzet. Later verraadde hij als Britse spion honderden agenten aan de KGB. In 1966 ontsnapte hij spectaculair uit de gevangenis in Londen. George Carey, een oud-BBC-maker, sprak met hem in Moskou. Uit de Storyville-reeks.",
    "duur": 85,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Een portret van George Blake, de Britse MI6-agent die voor de Sovjet-Unie spioneerde, ontsnapte uit de gevangenis en in Moskou ging wonen.",
+   "kort_en": "A portrait of George Blake, the British MI6 officer who spied for the Soviet Union, escaped from prison and settled in Moscow.",
+   "beschrijving_en": "Blake was born in Rotterdam and fought in the Dutch resistance as a young man. Later, as a British spy, he betrayed hundreds of agents to the KGB. In 1966 he made a spectacular escape from a London prison. George Carey, a former BBC man, spoke to him in Moscow. From the Storyville series.",
+   "onderwerp_en": "Double agent George Blake",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1598,9 +1618,14 @@
    "jaar": 2017,
    "genre": "maatschappij/cultuur",
    "onderwerp": "Japanse idols en hun fans",
-   "beschrijving": "Over jonge meisjes die in Japan als idol optreden en de volwassen mannen die hen volgen.",
+   "beschrijving": "Kyoko Miyake volgt een jonge zangeres die droomt van roem en treedt op voor zalen vol mannen van middelbare leeftijd. Die fans geven veel geld uit aan handdrukken en foto's. De film oordeelt niet, maar laat zien hoe de idolindustrie werkt en wat dat zegt over de Japanse samenleving. Uit de Storyville-reeks.",
    "duur": 59,
-   "taal": "Japans en Engels; Engelse ondertiteling"
+   "taal": "Japans en Engels; Engelse ondertiteling",
+   "kort": "Over jonge meisjes die in Japan als idol optreden en de volwassen mannen die hen volgen. Ongemakkelijk en goed geobserveerd.",
+   "kort_en": "About young girls who perform as idols in Japan and the adult men who follow them. Uncomfortable and well observed.",
+   "beschrijving_en": "Kyoko Miyake follows a young singer who dreams of fame and performs for rooms full of middle-aged men. These fans spend lots of money on handshakes and photos. The film doesn't judge, but shows how the idol industry works and what it says about Japanese society. From the Storyville series.",
+   "onderwerp_en": "Japanese idol culture",
+   "taal_en": "Japanese and English; English subtitles"
   },
   {
    "lijst": "docu",
@@ -1609,9 +1634,14 @@
    "jaar": 2019,
    "genre": "politiek/economie",
    "onderwerp": "Het 1MDB-schandaal in Maleisië",
-   "beschrijving": "Journalisten reconstrueren hoe miljarden uit het Maleisische staatsfonds 1MDB verdwenen, tot in Hollywood aan toe.",
+   "beschrijving": "Verslaggevers van The New York Times, The Wall Street Journal en The Hollywood Reporter volgen het spoor van het 1MDB-geld. Het leidt naar zakenman Jho Low, premier Najib Razak en de financiering van de film The Wolf of Wall Street. Een spannend verhaal over corruptie en witwassen. Uit de Storyville-reeks.",
    "duur": 81,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Uit een Maleisisch staatsfonds verdwijnen miljarden, tot in Hollywood aan toe. Journalisten reconstrueren een van de grootste fraudezaken ooit.",
+   "kort_en": "Billions disappear from a Malaysian state fund, all the way to Hollywood. Journalists reconstruct one of the biggest frauds ever.",
+   "beschrijving_en": "Reporters from The New York Times, The Wall Street Journal and The Hollywood Reporter follow the trail of the 1MDB money. It leads to businessman Jho Low, Prime Minister Najib Razak and the financing of the film The Wolf of Wall Street. A gripping story of corruption and money laundering. From the Storyville series.",
+   "onderwerp_en": "The 1MDB scandal",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1620,9 +1650,14 @@
    "jaar": 2002,
    "genre": "sport/biografie",
    "onderwerp": "Pelé en Garrincha",
-   "beschrijving": "Over de Braziliaanse voetballegendes Pelé en Garrincha en hun zo verschillende levens.",
+   "beschrijving": "Pelé werd een wereldwijd icoon en zakenman, Garrincha, de dribbelaar met kromme benen, stierf arm en verslaafd. De film zet hun levens naast elkaar, met archiefbeelden en interviews. Zo ontstaat een beeld van wat voetbal betekent in Brazilië. Uit de Storyville-reeks van de BBC.",
    "duur": 70,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Pelé en Garrincha wonnen samen twee WK's voor Brazilië, maar hun levens liepen totaal verschillend af. Over voetbal, roem en tragiek.",
+   "kort_en": "Pelé and Garrincha won two World Cups together for Brazil, but their lives turned out completely differently. About football, fame and tragedy.",
+   "beschrijving_en": "Pelé became a global icon and businessman, while Garrincha, the bow-legged dribbler, died poor and addicted. The film sets their lives side by side, with archive footage and interviews. A picture emerges of what football means in Brazil. From the BBC's Storyville series.",
+   "onderwerp_en": "Pelé and Garrincha",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1631,9 +1666,14 @@
    "jaar": 2005,
    "genre": "politiek/oorlog",
    "onderwerp": "Het Amerikaanse militair-industrieel complex",
-   "beschrijving": "Eugene Jarecki onderzoekt waarom de Verenigde Staten oorlog voeren, vertrekkend bij de waarschuwing van Eisenhower.",
+   "beschrijving": "Jarecki spreekt met politici, militairen, wapenfabrikanten en gewone Amerikanen, onder wie een oud-politieagent die zijn zoon verloor op 11 september en daarna een bom naar Irak wilde vernoemen. Hij laat zien hoe bedrijven en politiek met elkaar verweven zijn. Een heldere en kritische film. Deze upload duurt langer dan de oorspronkelijke film.",
    "duur": 139,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Eugene Jarecki onderzoekt waarom Amerika oorlog voert, vertrekkend bij Eisenhowers waarschuwing voor het militair-industrieel complex. Een Sundance-winnaar.",
+   "kort_en": "Eugene Jarecki asks why America goes to war, starting from Eisenhower's warning about the military-industrial complex. A Sundance winner.",
+   "beschrijving_en": "Jarecki talks to politicians, soldiers, arms manufacturers and ordinary Americans, including a retired police officer who lost his son on 9/11 and then wanted a bomb named after him to be dropped on Iraq. He shows how business and politics are intertwined. A clear and critical film. This upload runs longer than the original film.",
+   "onderwerp_en": "The military-industrial complex",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1642,9 +1682,14 @@
    "jaar": 2009,
    "genre": "maatschappij/politiek",
    "onderwerp": "Klagers in Peking",
-   "beschrijving": "Zhao Liang filmde jarenlang mensen die naar Peking reizen om hun recht te halen en daar in een armoedig dorpje blijven wachten.",
+   "beschrijving": "In China kun je een klacht over lokale ambtenaren indienen bij een speciaal bureau in Peking. Zhao filmde de klagers tussen 1996 en 2008, vaak heimelijk. Ze worden opgepakt, geslagen en teruggestuurd, maar geven niet op. Een moeder en dochter staan centraal. Een moedige film over machteloosheid. Uit de Storyville-reeks.",
    "duur": 86,
-   "taal": "Chinees; Engelse ondertiteling"
+   "taal": "Chinees; Engelse ondertiteling",
+   "kort": "Zhao Liang filmde jarenlang Chinezen die naar Peking reizen om hun recht te halen. Ze wachten in een armoedig dorpje, soms tientallen jaren.",
+   "kort_en": "Zhao Liang spent years filming Chinese people who travel to Beijing to seek justice. They wait in a squalid village, sometimes for decades.",
+   "beschrijving_en": "In China you can lodge a complaint about local officials at a special office in Beijing. Zhao filmed the petitioners between 1996 and 2008, often in secret. They are arrested, beaten and sent back, but don't give up. A mother and daughter are at the centre. A courageous film about powerlessness. From the Storyville series.",
+   "onderwerp_en": "Petitioners in Beijing",
+   "taal_en": "Chinese; English subtitles"
   },
   {
    "lijst": "docu",
@@ -1653,9 +1698,14 @@
    "jaar": 2019,
    "genre": "politiek",
    "onderwerp": "De Brexit-onderhandelingen vanuit Brussel",
-   "beschrijving": "Lode Desmet kreeg twee jaar toegang tot Guy Verhofstadt en zijn team tijdens de Brexit-onderhandelingen.",
+   "beschrijving": "Je ziet de Brexit van de andere kant, vanuit het Europees Parlement in Brussel. Verhofstadt en zijn medewerkers praten openhartig over de Britse onderhandelaars, Theresa May en de Ierse grens. Er wordt gelachen, gefrustreerd en gestrategeerd. Een zeldzame blik achter de schermen. Uit de Storyville-reeks.",
    "duur": 60,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Lode Desmet kreeg twee jaar toegang tot Guy Verhofstadt en zijn team tijdens de Brexit-onderhandelingen. Aflevering 1 van 2.",
+   "kort_en": "Lode Desmet had two years of access to Guy Verhofstadt and his team during the Brexit negotiations. Episode 1 of 2.",
+   "beschrijving_en": "You see Brexit from the other side, from the European Parliament in Brussels. Verhofstadt and his staff talk frankly about the British negotiators, Theresa May and the Irish border. There's laughter, frustration and strategising. A rare behind-the-scenes look. From the Storyville series.",
+   "onderwerp_en": "The Brexit negotiations",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1664,9 +1714,14 @@
    "jaar": 2019,
    "genre": "politiek",
    "onderwerp": "De Brexit-onderhandelingen vanuit Brussel",
-   "beschrijving": "Tweede deel van de film over Guy Verhofstadt en de Brexit-onderhandelingen.",
+   "beschrijving": "In het tweede deel volgt Desmet de laatste fase van de onderhandelingen, de afwijzing van de deal in het Britse parlement en de chaos in Londen gezien vanuit Brussel. Verhofstadt en zijn team proberen een harde Brexit te voorkomen. Uit de Storyville-reeks.",
    "duur": 58,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Brexit: Behind Closed Doors, aflevering 2: de onderhandelingen lopen vast en de deadline nadert.",
+   "kort_en": "Brexit: Behind Closed Doors, episode 2: negotiations stall and the deadline approaches.",
+   "beschrijving_en": "In the second part Desmet follows the final phase of the negotiations, the rejection of the deal in the British parliament and the chaos in London as seen from Brussels. Verhofstadt and his team try to prevent a hard Brexit. From the Storyville series.",
+   "onderwerp_en": "The Brexit negotiations",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1675,9 +1730,14 @@
    "jaar": 2009,
    "genre": "wetenschap/true crime",
    "onderwerp": "Nobelprijswinnaar Carleton Gajdusek",
-   "beschrijving": "Over Nobelprijswinnaar Carleton Gajdusek, die tientallen jongens uit Papoea-Nieuw-Guinea adopteerde en werd veroordeeld voor misbruik.",
+   "beschrijving": "Gajdusek won de Nobelprijs voor zijn onderzoek naar kuru, een hersenziekte bij het Fore-volk. Hij nam jongens mee naar Amerika om ze een opleiding te geven. In 1996 bekende hij misbruik. Bosse Lindquist spreekt met Gajdusek zelf en met enkele van de jongens, nu volwassen. Uit de Storyville-reeks.",
    "duur": 79,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Nobelprijswinnaar Carleton Gajdusek adopteerde tientallen jongens uit Papoea-Nieuw-Guinea en werd later veroordeeld voor misbruik. Een verontrustend portret.",
+   "kort_en": "Nobel laureate Carleton Gajdusek adopted dozens of boys from Papua New Guinea and was later convicted of abuse. A disturbing portrait.",
+   "beschrijving_en": "Gajdusek won the Nobel Prize for his research into kuru, a brain disease among the Fore people. He brought boys to America to give them an education. In 1996 he admitted abuse. Bosse Lindquist talks to Gajdusek himself and to some of the boys, now grown up. From the Storyville series.",
+   "onderwerp_en": "Carleton Gajdusek",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1686,9 +1746,14 @@
    "jaar": null,
    "genre": "geschiedenis/politiek",
    "onderwerp": "De kabeljauwoorlogen tussen IJsland en Groot-Brittannië",
-   "beschrijving": "Over de conflicten tussen IJsland en Groot-Brittannië om de visgronden in de Noord-Atlantische Oceaan.",
+   "beschrijving": "Tussen de jaren vijftig en zeventig breidde IJsland steeds zijn visserijzone uit, tot 200 zeemijl. Britse vissers weigerden te vertrekken en de Royal Navy stuurde fregatten. IJslandse kustwachtschepen sneden netten door en ramden schepen. Uiteindelijk won het kleine IJsland. Uit de Storyville-reeks van de BBC.",
    "duur": 69,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "IJsland en Groot-Brittannië vochten decennia lang om de visgronden rond IJsland. Over de kabeljauwoorlogen, met marineschepen en trawlers.",
+   "kort_en": "Iceland and Britain fought for decades over the fishing grounds around Iceland. About the Cod Wars, with naval ships and trawlers.",
+   "beschrijving_en": "Between the 1950s and 1970s Iceland kept extending its fishing zone, eventually to 200 nautical miles. British fishermen refused to leave and the Royal Navy sent frigates. Icelandic coastguard vessels cut nets and rammed ships. In the end tiny Iceland won. From the BBC's Storyville series.",
+   "onderwerp_en": "The Cod Wars",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1697,9 +1762,14 @@
    "jaar": 2014,
    "genre": "maatschappij",
    "onderwerp": "Japanse love hotels",
-   "beschrijving": "Een blik achter de deuren van een love hotel in Osaka, waar gasten tijdelijk ontsnappen aan het dagelijks leven.",
+   "beschrijving": "Phil Cox en Hikaru Toda filmden de gasten en het personeel van het Angelo Love Hotel. Je ziet een ouder echtpaar, een stel dat een affaire heeft, een homostel en een eenzame man. De gasten vertellen openhartig over hun verlangens en eenzaamheid. Een menselijk portret van Japan. Uit de Storyville-reeks.",
    "duur": 85,
-   "taal": "Japans; Engelse ondertiteling"
+   "taal": "Japans; Engelse ondertiteling",
+   "kort": "Een blik achter de deuren van een love hotel in Osaka, waar gasten tijdelijk ontsnappen aan het dagelijks leven. Intiem en verrassend teder.",
+   "kort_en": "A look behind the doors of a love hotel in Osaka, where guests briefly escape everyday life. Intimate and surprisingly tender.",
+   "beschrijving_en": "Phil Cox and Hikaru Toda filmed the guests and staff of the Angelo Love Hotel. You see an older married couple, a couple having an affair, a gay couple and a lonely man. The guests speak openly about their desires and loneliness. A human portrait of Japan. From the Storyville series.",
+   "onderwerp_en": "A Japanese love hotel",
+   "taal_en": "Japanese; English subtitles"
   },
   {
    "lijst": "docu",
@@ -1708,9 +1778,14 @@
    "jaar": 2013,
    "genre": "technologie/politiek",
    "onderwerp": "Anonymous en hacktivisme",
-   "beschrijving": "Over het hackerscollectief Anonymous en de opkomst van hacktivisme.",
+   "beschrijving": "De film volgt hoe Anonymous ontstond op forums als 4chan en uitgroeide tot een beweging die Scientology, creditcardbedrijven en regeringen aanviel. Ook LulzSec en de rol van informant Sabu komen aan bod. Hackers vertellen over hun motieven en de gevolgen. Uit de Storyville-reeks.",
    "duur": 58,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Over het hackerscollectief Anonymous en de opkomst van hacktivisme. Van grappen op internetforums tot aanvallen op overheden en bedrijven.",
+   "kort_en": "About the hacker collective Anonymous and the rise of hacktivism. From pranks on internet forums to attacks on governments and companies.",
+   "beschrijving_en": "The film traces how Anonymous emerged on forums such as 4chan and grew into a movement that attacked Scientology, credit card companies and governments. LulzSec and the role of informant Sabu are also covered. Hackers talk about their motives and the consequences. From the Storyville series.",
+   "onderwerp_en": "Anonymous and hacktivism",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1719,9 +1794,14 @@
    "jaar": null,
    "genre": "kunst/politiek",
    "onderwerp": "Kunstenaar Ai Weiwei",
-   "beschrijving": "Over de Chinese kunstenaar en activist Ai Weiwei en zijn botsingen met de Chinese staat.",
+   "beschrijving": "Ai Weiwei werd wereldberoemd met zijn kunst en zijn kritiek op de Chinese regering, onder meer over de aardbeving in Sichuan, waarbij duizenden schoolkinderen omkwamen door slecht gebouwde scholen. Hij werd in de gaten gehouden, geslagen en opgesloten. De film laat zien hoe hij camera's en internet inzet als wapen. Uit de Storyville-reeks.",
    "duur": 73,
-   "taal": "Engels en Chinees"
+   "taal": "Engels en Chinees",
+   "kort": "Een portret van de Chinese kunstenaar en activist Ai Weiwei en zijn botsingen met de Chinese staat. Over kunst als verzet.",
+   "kort_en": "A portrait of Chinese artist and activist Ai Weiwei and his clashes with the Chinese state. About art as resistance.",
+   "beschrijving_en": "Ai Weiwei became world-famous for his art and his criticism of the Chinese government, including over the Sichuan earthquake, in which thousands of schoolchildren died because of shoddily built schools. He was watched, beaten and detained. The film shows how he uses cameras and the internet as weapons. From the Storyville series.",
+   "onderwerp_en": "Artist Ai Weiwei",
+   "taal_en": "English and Chinese"
   },
   {
    "lijst": "docu",
@@ -1730,9 +1810,14 @@
    "jaar": 2015,
    "genre": "kunst",
    "onderwerp": "Het Bolshoi Ballet na een zuuraanslag",
-   "beschrijving": "Na de zuuraanslag op artistiek directeur Sergei Filin kijkt de film achter de schermen van het Bolshoi.",
+   "beschrijving": "In 2013 werd Sergei Filin aangevallen met zuur, en een danser werd veroordeeld als opdrachtgever. Nick Read en Mark Franchetti kregen daarna toegang tot het theater. Je ziet dansers, directeuren en intriges in een instituut dat nauw verbonden is met de Russische staat. Uit de Storyville-reeks.",
    "duur": 41,
-   "taal": "Russisch en Engels"
+   "taal": "Russisch en Engels",
+   "kort": "Na een zuuraanslag op de artistiek directeur kijkt de film achter de schermen van het Bolshoi Ballet in Moskou. Deel 1 van 2.",
+   "kort_en": "After an acid attack on its artistic director, the film goes behind the scenes at Moscow's Bolshoi Ballet. Part 1 of 2.",
+   "beschrijving_en": "In 2013 Sergei Filin was attacked with acid, and a dancer was convicted of ordering it. Nick Read and Mark Franchetti were then given access to the theatre. You see dancers, directors and intrigue in an institution closely tied to the Russian state. From the Storyville series.",
+   "onderwerp_en": "The Bolshoi Ballet",
+   "taal_en": "Russian and English"
   },
   {
    "lijst": "docu",
@@ -1741,9 +1826,14 @@
    "jaar": 2015,
    "genre": "kunst",
    "onderwerp": "Het Bolshoi Ballet na een zuuraanslag",
-   "beschrijving": "Tweede deel van de film over het Bolshoi Ballet.",
+   "beschrijving": "In het tweede deel volgt de film de nieuwe algemeen directeur Vladimir Urin en de terugkeer van Filin na tientallen operaties. Dansers vertellen over de druk, de concurrentie en de schoonheid van hun werk. Uit de Storyville-reeks.",
    "duur": 41,
-   "taal": "Russisch en Engels"
+   "taal": "Russisch en Engels",
+   "kort": "Bolshoi Babylon, deel 2: de nieuwe directeur probeert de rust terug te brengen, terwijl Filin terugkeert.",
+   "kort_en": "Bolshoi Babylon, part 2: the new director tries to restore calm as Filin returns.",
+   "beschrijving_en": "The second part follows the new general director Vladimir Urin and Filin's return after dozens of operations. Dancers talk about the pressure, the competition and the beauty of their work. From the Storyville series.",
+   "onderwerp_en": "The Bolshoi Ballet",
+   "taal_en": "Russian and English"
   },
   {
    "lijst": "docu",
@@ -1752,9 +1842,14 @@
    "jaar": 2019,
    "genre": "kunst/geschiedenis",
    "onderwerp": "De Bauhaus-school",
-   "beschrijving": "Het verhaal van Walter Gropius en de Bauhaus-school, die honderd jaar later nog steeds ons ontwerp bepaalt.",
+   "beschrijving": "In 1919 opende Gropius in Weimar een kunstschool die kunst, ambacht en techniek wilde verbinden. Leraren als Paul Klee en Wassily Kandinsky werkten er. De nazi's sloten de school in 1933, maar de ideeën verspreidden zich over de wereld. Een heldere BBC Four-documentaire.",
    "duur": 59,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Het verhaal van Walter Gropius en de Bauhaus-school, die honderd jaar later nog steeds bepaalt hoe onze huizen en spullen eruitzien.",
+   "kort_en": "The story of Walter Gropius and the Bauhaus school, which a century later still shapes how our homes and objects look.",
+   "beschrijving_en": "In 1919 Gropius opened an art school in Weimar that aimed to unite art, craft and technology. Teachers such as Paul Klee and Wassily Kandinsky worked there. The Nazis closed the school in 1933, but its ideas spread around the world. A clear BBC Four documentary.",
+   "onderwerp_en": "The Bauhaus",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1763,9 +1858,14 @@
    "jaar": 2010,
    "genre": "wetenschap/maatschappij",
    "onderwerp": "Antropologen en de Yanomami",
-   "beschrijving": "José Padilha over de bittere ruzies tussen antropologen die de Yanomami in het Amazonegebied bestudeerden.",
+   "beschrijving": "In 2000 beschuldigde journalist Patrick Tierney bekende onderzoekers van ernstig wangedrag bij de Yanomami. Padilha laat beide kampen aan het woord, en ook de Yanomami zelf. Zo wordt een academische ruzie een film over macht, ethiek en wie het recht heeft om over een volk te vertellen. Uit de Storyville-reeks.",
    "duur": 88,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "José Padilha toont de bittere ruzies tussen antropologen die de Yanomami in het Amazonegebied bestudeerden. Wie beschermt wie?",
+   "kort_en": "José Padilha shows the bitter feuds between anthropologists who studied the Yanomami in the Amazon. Who is protecting whom?",
+   "beschrijving_en": "In 2000 journalist Patrick Tierney accused well-known researchers of serious misconduct among the Yanomami. Padilha gives both camps a voice, as well as the Yanomami themselves. An academic feud becomes a film about power, ethics and who has the right to speak for a people. From the Storyville series.",
+   "onderwerp_en": "Anthropologists and the Yanomami",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1774,9 +1874,14 @@
    "jaar": 2007,
    "genre": "geschiedenis/oorlog",
    "onderwerp": "Cuba in de Afrikaanse bevrijdingsoorlogen",
-   "beschrijving": "Over de Cubaanse militaire steun aan bevrijdingsbewegingen in Afrika, van Congo tot Angola.",
+   "beschrijving": "Jihan El-Tahri vertelt hoe Che Guevara in 1965 naar Congo ging en hoe tienduizenden Cubaanse soldaten later in Angola vochten tegen Zuid-Afrika. Ze spreekt met Cubaanse veteranen, Afrikaanse leiders en Amerikaanse diplomaten. Volgens velen hielp de Cubaanse inzet het einde van de apartheid dichterbij te brengen.",
    "duur": 118,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Over de Cubaanse militaire steun aan bevrijdingsbewegingen in Afrika, van Congo tot Angola. Een vergeten hoofdstuk van de Koude Oorlog.",
+   "kort_en": "About Cuba's military support for liberation movements in Africa, from the Congo to Angola. A forgotten chapter of the Cold War.",
+   "beschrijving_en": "Jihan El-Tahri tells how Che Guevara went to the Congo in 1965 and how tens of thousands of Cuban soldiers later fought South Africa in Angola. She talks to Cuban veterans, African leaders and American diplomats. Many believe the Cuban intervention helped hasten the end of apartheid.",
+   "onderwerp_en": "Cuba in Africa",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1785,9 +1890,14 @@
    "jaar": 2009,
    "genre": "muziek/geschiedenis",
    "onderwerp": "De Beatles in de Sovjet-Unie",
-   "beschrijving": "Hoe de verboden muziek van de Beatles een generatie Sovjetjongeren veranderde.",
+   "beschrijving": "Leslie Woodhead, die de Beatles in 1962 als eerste filmde, laat Russen vertellen hoe ze naar illegale platen luisterden, soms gekrast op oude röntgenfoto's. Ze bouwden eigen gitaren en vormden bands. Volgens velen ondermijnde de muziek het geloof in het communisme. Met verhalen van muzikanten en fans. Uit de Storyville-reeks.",
    "duur": 59,
-   "taal": "Engels en Russisch"
+   "taal": "Engels en Russisch",
+   "kort": "Hoe de verboden muziek van de Beatles een generatie Sovjetjongeren veranderde. Grappig en verrassend.",
+   "kort_en": "How the banned music of the Beatles changed a generation of Soviet youth. Funny and surprising.",
+   "beschrijving_en": "Leslie Woodhead, who first filmed the Beatles in 1962, lets Russians describe listening to illegal records, sometimes cut onto old X-rays. They built their own guitars and formed bands. Many believe the music undermined faith in communism. With stories from musicians and fans. From the Storyville series.",
+   "onderwerp_en": "The Beatles in the Soviet Union",
+   "taal_en": "English and Russian"
   },
   {
    "lijst": "docu",
@@ -1796,9 +1906,14 @@
    "jaar": 2010,
    "genre": "maatschappij",
    "onderwerp": "Leven in het moderne Shanghai",
-   "beschrijving": "Verhalen van bewoners van Shanghai, een stad die in hoog tempo verandert.",
+   "beschrijving": "De film volgt gewone mensen in een stad die zich voorbereidt op de wereldtentoonstelling van 2010. Oude wijken worden gesloopt en bewoners moeten verhuizen. Anderen zien kansen in de nieuwe economie. Zo ontstaat een beeld van het moderne China van binnenuit. Uit de Storyville-reeks.",
    "duur": 59,
-   "taal": "Chinees; Engelse ondertiteling"
+   "taal": "Chinees; Engelse ondertiteling",
+   "kort": "Verhalen van bewoners van Shanghai, een stad die in hoog tempo verandert. Tussen oude steegjes en nieuwe wolkenkrabbers.",
+   "kort_en": "Stories of Shanghai residents, a city changing at breakneck speed. Between old alleys and new skyscrapers.",
+   "beschrijving_en": "The film follows ordinary people in a city preparing for the 2010 World Expo. Old neighbourhoods are demolished and residents have to move. Others see opportunities in the new economy. A picture of modern China from the inside emerges. From the Storyville series.",
+   "onderwerp_en": "Life in Shanghai",
+   "taal_en": "Chinese; English subtitles"
   },
   {
    "lijst": "docu",
@@ -1807,9 +1922,14 @@
    "jaar": 2012,
    "genre": "maatschappij",
    "onderwerp": "Migranten langs een Londense weg",
-   "beschrijving": "Marc Isaacs volgt migranten die langs de A5 in Londen wonen, van Edgware Road tot Kilburn.",
+   "beschrijving": "Isaacs ontmoet onder anderen een oude Ierse man die al tientallen jaren in een kamer woont, een jonge Kashmiri die net is aangekomen, en een Joodse vluchtelinge uit Oostenrijk. Hun levens kruisen elkaar langs dezelfde weg. Een poëtisch en menselijk portret van een stad vol nieuwkomers. Uit de Storyville-reeks.",
    "duur": 76,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Marc Isaacs volgt migranten die langs de A5 in Londen wonen, van Edgware Road tot Kilburn. Over thuis, eenzaamheid en hoop.",
+   "kort_en": "Marc Isaacs follows migrants who live along the A5 in London, from Edgware Road to Kilburn. About home, loneliness and hope.",
+   "beschrijving_en": "Isaacs meets, among others, an elderly Irishman who has lived in a single room for decades, a young Kashmiri newcomer and a Jewish refugee from Austria. Their lives cross along the same road. A poetic and humane portrait of a city full of newcomers. From the Storyville series.",
+   "onderwerp_en": "Migrants along a London road",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1818,9 +1938,14 @@
    "jaar": 2013,
    "genre": "maatschappij",
    "onderwerp": "Beroemd worden in China",
-   "beschrijving": "Over jonge Chinezen die hopen beroemd te worden.",
+   "beschrijving": "De film volgt jongeren die alles opzijzetten voor een kans op roem, van zangwedstrijden op tv tot optredens online. Hun ouders kijken met gemengde gevoelens toe. Zo laat de film zien hoe individualisme en succes nieuwe waarden worden in China. Uit de Storyville-reeks.",
    "duur": 81,
-   "taal": "Chinees; Engelse ondertiteling"
+   "taal": "Chinees; Engelse ondertiteling",
+   "kort": "Jonge Chinezen hopen beroemd te worden via talentenjachten en internet. Over dromen in een snel veranderend land.",
+   "kort_en": "Young Chinese people hope to become famous through talent shows and the internet. About dreams in a rapidly changing country.",
+   "beschrijving_en": "The film follows young people who give up everything for a shot at fame, from TV singing contests to online performances. Their parents watch with mixed feelings. The film shows how individualism and success are becoming new values in China. From the Storyville series.",
+   "onderwerp_en": "Chasing fame in China",
+   "taal_en": "Chinese; English subtitles"
   },
   {
    "lijst": "docu",
@@ -1829,9 +1954,14 @@
    "jaar": 2007,
    "genre": "gezondheid/biografie",
    "onderwerp": "Neurochirurg Henry Marsh in Oekraïne",
-   "beschrijving": "Neurochirurg Henry Marsh reist naar Oekraïne om patiënten te helpen die daar nauwelijks zorg krijgen.",
+   "beschrijving": "Marsh werkt samen met de Oekraïense arts Igor Kurilets, die met weinig middelen hersenoperaties doet. Hij neemt oude apparatuur mee uit Londen en opereert een patiënt die wakker blijft tijdens de ingreep. Ook praat hij openhartig over een meisje dat hij niet kon redden. Geoffrey Smith maakte een indrukwekkend portret. Uit de Storyville-reeks.",
    "duur": 86,
-   "taal": "Engels en Oekraïens"
+   "taal": "Engels en Oekraïens",
+   "kort": "Neurochirurg Henry Marsh reist naar Oekraïne om patiënten te helpen die daar nauwelijks zorg krijgen. Ontroerend en eerlijk over falen.",
+   "kort_en": "Neurosurgeon Henry Marsh travels to Ukraine to help patients who barely get care there. Moving and honest about failure.",
+   "beschrijving_en": "Marsh works with Ukrainian doctor Igor Kurilets, who performs brain surgery with very few resources. He brings old equipment from London and operates on a patient who stays awake during the procedure. He also talks frankly about a girl he could not save. Geoffrey Smith made an impressive portrait. From the Storyville series.",
+   "onderwerp_en": "Neurosurgeon Henry Marsh in Ukraine",
+   "taal_en": "English and Ukrainian"
   },
   {
    "lijst": "docu",
@@ -1840,9 +1970,14 @@
    "jaar": 1999,
    "genre": "geschiedenis/oorlog",
    "onderwerp": "De val van Srebrenica",
-   "beschrijving": "Uur voor uur de genocide van Srebrenica in 1995, met getuigenissen van overlevenden en nabestaanden.",
+   "beschrijving": "Leslie Woodhead reconstrueert hoe het Bosnisch-Servische leger de enclave innam en duizenden moslimmannen en -jongens vermoordde. Je hoort overlevenden, moeders die hun zonen verloren en Nederlandse militairen van Dutchbat. Ook beelden van generaal Mladić komen voorbij. Een pijnlijke en belangrijke film, ook voor Nederland.",
    "duur": 104,
-   "taal": "Engels en Bosnisch"
+   "taal": "Engels en Bosnisch",
+   "kort": "Uur voor uur de genocide van Srebrenica in 1995, met getuigenissen van overlevenden en nabestaanden. Ook over de rol van de Nederlandse VN-soldaten.",
+   "kort_en": "The Srebrenica genocide of 1995, hour by hour, with testimony from survivors and relatives. Also about the role of the Dutch UN soldiers.",
+   "beschrijving_en": "Leslie Woodhead reconstructs how the Bosnian Serb army took the enclave and murdered thousands of Muslim men and boys. You hear survivors, mothers who lost their sons and Dutch soldiers from Dutchbat. Footage of General Mladić also appears. A painful and important film, not least for the Netherlands.",
+   "onderwerp_en": "The Srebrenica genocide",
+   "taal_en": "English and Bosnian"
   },
   {
    "lijst": "docu",
@@ -1851,9 +1986,14 @@
    "jaar": null,
    "genre": "true crime",
    "onderwerp": "Het pedofielennetwerk rond Sidney Cooke",
-   "beschrijving": "Tweedelige BBC-documentaire over het politieonderzoek Operation Orchid naar het netwerk rond Sidney Cooke.",
+   "beschrijving": "Het netwerk werd verantwoordelijk gehouden voor de dood van meerdere jongens in Londen in de jaren tachtig. De film volgt de rechercheurs die de zaak onderzochten en laat zien hoe moeilijk het was om bewijs te vinden. Ouders van slachtoffers vertellen hun verhaal. Beide delen staan in één video.",
    "duur": 87,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Een tweedelige BBC-documentaire uit de vroege jaren negentig over het politieonderzoek Operation Orchid naar het pedofielennetwerk rond Sidney Cooke. Zwaar onderwerp.",
+   "kort_en": "A two-part BBC documentary from the early 1990s about the police investigation Operation Orchid into the paedophile ring around Sidney Cooke. A grim subject.",
+   "beschrijving_en": "The ring was held responsible for the deaths of several boys in London in the 1980s. The film follows the detectives who investigated and shows how hard it was to find evidence. Parents of victims tell their stories. Both parts are in one video.",
+   "onderwerp_en": "Operation Orchid",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1862,9 +2002,14 @@
    "jaar": 1991,
    "genre": "filmgeschiedenis",
    "onderwerp": "Het maken van Apocalypse Now",
-   "beschrijving": "Eleanor Coppola filmde hoe de opnames van Apocalypse Now in de Filipijnen uitliepen op storm, een hartaanval van Martin Sheen en een bijna failliete Francis Ford Coppola.",
+   "beschrijving": "Eleanor Coppola filmde achter de schermen en nam ook stiekem gesprekken met haar man op. Een tyfoon verwoest de decors, Martin Sheen krijgt een hartaanval en Marlon Brando komt te dik en onvoorbereid op de set. Coppola zegt zelf dat hij gek aan het worden is. Fax Bahr en George Hickenlooper maakten er later deze film van. Een van de beste films over filmmaken.",
    "duur": 96,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Hoe de opnames van Apocalypse Now in de Filipijnen uitliepen op storm, een hartaanval en een bijna failliete Francis Ford Coppola. Gefilmd door zijn vrouw Eleanor.",
+   "kort_en": "How the shoot of Apocalypse Now in the Philippines descended into storms, a heart attack and a nearly bankrupt Francis Ford Coppola. Filmed by his wife Eleanor.",
+   "beschrijving_en": "Eleanor Coppola filmed behind the scenes and secretly recorded conversations with her husband. A typhoon destroys the sets, Martin Sheen has a heart attack and Marlon Brando arrives overweight and unprepared. Coppola himself says he is going mad. Fax Bahr and George Hickenlooper later turned it into this film. One of the best films about filmmaking.",
+   "onderwerp_en": "The making of Apocalypse Now",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1873,9 +2018,14 @@
    "jaar": 2000,
    "genre": "Nederlands/sport",
    "onderwerp": "Een seizoen bij Ajax",
-   "beschrijving": "Roel van Dalen volgde Ajax in het dramatische seizoen 1999-2000, van bestuurskamer en kleedkamer tot de jeugd en de voetbalschool in Ghana.",
+   "beschrijving": "In het jaar dat de club honderd werd, liep er veel mis: slechte resultaten, trainerswissels en ruzies achter de schermen. Van Dalen mocht overal filmen, ook bij vergaderingen van het bestuur. Ondertussen volgt hij jeugdspelers die hopen op een plek in het eerste. Een zeldzame blik in een topclub. Via het kanaal van de regisseur zelf.",
    "duur": 95,
-   "taal": "Nederlands"
+   "taal": "Nederlands",
+   "kort": "Roel van Dalen volgde Ajax in het dramatische seizoen 1999-2000, van bestuurskamer en kleedkamer tot de jeugd en de voetbalschool in Ghana.",
+   "kort_en": "Roel van Dalen followed Ajax through the dramatic 1999-2000 season, from boardroom and dressing room to the youth teams and the football school in Ghana.",
+   "beschrijving_en": "In the year the club turned a hundred, a lot went wrong: poor results, coaching changes and rows behind the scenes. Van Dalen was allowed to film everywhere, including board meetings. Meanwhile he follows youth players hoping for a spot in the first team. A rare look inside a top club. Via the director's own channel.",
+   "onderwerp_en": "A season at Ajax",
+   "taal_en": "Dutch"
   },
   {
    "lijst": "docu",
@@ -1884,9 +2034,14 @@
    "jaar": 1996,
    "genre": "true crime",
    "onderwerp": "De West Memphis Three",
-   "beschrijving": "Joe Berlinger en Bruce Sinofsky volgen het proces tegen drie tieners die in Arkansas worden beschuldigd van een rituele moord op drie jongens.",
+   "beschrijving": "In 1993 werden in West Memphis drie achtjarige jongens vermoord gevonden. De politie verdacht Damien Echols, Jason Baldwin en Jessie Misskelley, omdat ze van metal hielden en anders waren. De film laat zien hoe angst voor satanisme het proces beïnvloedde. Hij leidde tot een jarenlange campagne, en in 2011 kwamen de drie vrij.",
    "duur": 147,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Drie tieners uit Arkansas worden beschuldigd van een rituele moord op drie jongens. Joe Berlinger en Bruce Sinofsky volgen het proces, en twijfelen.",
+   "kort_en": "Three teenagers from Arkansas are accused of the ritual murder of three boys. Joe Berlinger and Bruce Sinofsky follow the trial, and have doubts.",
+   "beschrijving_en": "In 1993 three eight-year-old boys were found murdered in West Memphis. Police suspected Damien Echols, Jason Baldwin and Jessie Misskelley because they liked metal and were different. The film shows how fear of Satanism shaped the trial. It sparked a years-long campaign, and in 2011 the three were released.",
+   "onderwerp_en": "The West Memphis Three",
+   "taal_en": "English"
   },
   {
    "lijst": "muziek",
@@ -1895,9 +2050,14 @@
    "jaar": 1984,
    "genre": "rock/new wave",
    "onderwerp": "Talking Heads live",
-   "beschrijving": "Jonathan Demme filmde Talking Heads in 1983 in het Pantages Theatre; de show bouwt zich nummer voor nummer op, met David Byrne in zijn beroemde grote pak.",
+   "beschrijving": "Byrne begint alleen met een gitaar en een cassetterecorder bij Psycho Killer. Bij elk nummer komt er een bandlid bij, tot het podium vol staat met muzikanten en zangeressen. Demme houdt de camera op de band, zonder publiek in beeld of interviews. Vaak genoemd als de beste concertfilm ooit.",
    "duur": 85,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Jonathan Demme filmt Talking Heads in 1983. De show bouwt zich nummer voor nummer op, met David Byrne in zijn beroemde grote pak.",
+   "kort_en": "Jonathan Demme films Talking Heads in 1983. The show builds song by song, with David Byrne in his famous big suit.",
+   "beschrijving_en": "Byrne starts alone with a guitar and a cassette player for Psycho Killer. With each song another band member joins, until the stage is full of musicians and singers. Demme keeps the camera on the band, without showing the audience or using interviews. Often called the best concert film ever.",
+   "onderwerp_en": "Talking Heads live",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1906,9 +2066,14 @@
    "jaar": 1995,
    "genre": "filmgeschiedenis",
    "onderwerp": "Scorsese over Amerikaanse films",
-   "beschrijving": "Martin Scorsese neemt je mee langs zijn favoriete Amerikaanse films en regisseurs, van de stomme film tot de jaren zestig.",
+   "beschrijving": "Scorsese vertelt als filmliefhebber over regisseurs als D.W. Griffith, John Ford, Howard Hawks en Vincente Minnelli. Hij ordent de geschiedenis naar rollen: de regisseur als verteller, als illusionist, als smokkelaar en als iconoclast. Met veel filmfragmenten. Gemaakt voor de honderdste verjaardag van de film.",
    "duur": 65,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "Martin Scorsese neemt je mee langs zijn favoriete Amerikaanse films en regisseurs. Deel 1 van 3.",
+   "kort_en": "Martin Scorsese takes you through his favourite American films and directors. Part 1 of 3.",
+   "beschrijving_en": "Scorsese talks as a film lover about directors such as D.W. Griffith, John Ford, Howard Hawks and Vincente Minnelli. He organises the history by roles: the director as storyteller, as illusionist, as smuggler and as iconoclast. With lots of film clips. Made for the centenary of cinema.",
+   "onderwerp_en": "Scorsese on American film",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1917,9 +2082,14 @@
    "jaar": 1995,
    "genre": "filmgeschiedenis",
    "onderwerp": "Scorsese over Amerikaanse films",
-   "beschrijving": "Tweede deel van Scorseses persoonlijke reis door de Amerikaanse film.",
+   "beschrijving": "In het tweede deel praat Scorsese over regisseurs die binnen Hollywood met kleine budgetten verrassende films maakten, zoals Samuel Fuller, Jacques Tourneur en Douglas Sirk. Ze smokkelden persoonlijke thema's in genrefilms. Met veel fragmenten en Scorseses aanstekelijke enthousiasme.",
    "duur": 79,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "A Personal Journey with Martin Scorsese, deel 2: regisseurs die binnen het studiosysteem hun eigen weg vonden.",
+   "kort_en": "A Personal Journey with Martin Scorsese, part 2: directors who found their own way within the studio system.",
+   "beschrijving_en": "In the second part Scorsese talks about directors who made surprising films on small budgets within Hollywood, such as Samuel Fuller, Jacques Tourneur and Douglas Sirk. They smuggled personal themes into genre films. With lots of clips and Scorsese's infectious enthusiasm.",
+   "onderwerp_en": "Scorsese on American film",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1928,9 +2098,14 @@
    "jaar": 1995,
    "genre": "filmgeschiedenis",
    "onderwerp": "Scorsese over Amerikaanse films",
-   "beschrijving": "Derde en laatste deel van Scorseses persoonlijke reis door de Amerikaanse film.",
+   "beschrijving": "In het laatste deel gaat Scorsese over de rebellen, van Orson Welles en Elia Kazan tot Stanley Kubrick en de vernieuwers van de jaren zestig. Hij laat zien hoe zij het publiek en de studio's uitdaagden. Scorsese stopt bewust waar zijn eigen loopbaan begint.",
    "duur": 68,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "A Personal Journey with Martin Scorsese, deel 3: regisseurs die de regels braken.",
+   "kort_en": "A Personal Journey with Martin Scorsese, part 3: directors who broke the rules.",
+   "beschrijving_en": "In the final part Scorsese turns to the rebels, from Orson Welles and Elia Kazan to Stanley Kubrick and the innovators of the 1960s. He shows how they challenged audiences and studios. Scorsese deliberately stops where his own career begins.",
+   "onderwerp_en": "Scorsese on American film",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1939,9 +2114,14 @@
    "jaar": null,
    "genre": "geschiedenis/politiek",
    "onderwerp": "De aanslagen van 11 september 2001",
-   "beschrijving": "DW Documentary reconstrueert de aanslagen van 11 september 2001, van de plannen van Osama bin Laden tot de wereldwijde gevolgen.",
+   "beschrijving": "De film volgt de voorbereiding van de aanslagen sinds 1999, de dag zelf in New York en Washington, en wat er daarna gebeurde: de oorlogen in Afghanistan en Irak en de strijd tegen terrorisme. Met archiefbeelden en interviews. Dit is niet de bekende film 9/11 van de gebroeders Naudet, maar een andere documentaire van de Duitse omroep DW.",
    "duur": 86,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "DW Documentary reconstrueert de aanslagen van 11 september 2001, van de plannen van Osama bin Laden tot de wereldwijde gevolgen.",
+   "kort_en": "DW Documentary reconstructs the 11 September 2001 attacks, from Osama bin Laden's plans to their worldwide consequences.",
+   "beschrijving_en": "The film traces the preparation of the attacks from 1999, the day itself in New York and Washington, and what came next: the wars in Afghanistan and Iraq and the fight against terrorism. With archive footage and interviews. This is not the well-known film 9/11 by the Naudet brothers, but a different documentary by German broadcaster DW.",
+   "onderwerp_en": "The 9/11 attacks",
+   "taal_en": "English"
   },
   {
    "lijst": "docu",
@@ -1950,9 +2130,14 @@
    "jaar": 2019,
    "genre": "ruimtevaart/geschiedenis",
    "onderwerp": "De maanlanding van 1969",
-   "beschrijving": "American Experience (PBS) laat de maanlanding van Apollo 11 vrijwel in echte tijd zien, met originele beelden en geluid van de missie.",
+   "beschrijving": "Je volgt de laatste fase van de landing, de eerste stappen van Neil Armstrong en Buzz Aldrin en hun tijd op het maanoppervlak. De gesprekken tussen de astronauten en de vluchtleiding in Houston maken het heel direct. Het is niet de film Apollo 11 van Todd Douglas Miller uit 2019, maar een eigen uitzending van PBS.",
    "duur": 114,
-   "taal": "Engels"
+   "taal": "Engels",
+   "kort": "American Experience van PBS laat de maanlanding van Apollo 11 vrijwel in echte tijd zien, met de originele beelden en het geluid van de missie.",
+   "kort_en": "PBS's American Experience shows the Apollo 11 Moon landing almost in real time, with the mission's original footage and audio.",
+   "beschrijving_en": "You follow the final phase of the landing, Neil Armstrong and Buzz Aldrin's first steps and their time on the lunar surface. The conversations between the astronauts and mission control in Houston make it very immediate. This is not Todd Douglas Miller's 2019 film Apollo 11, but PBS's own programme.",
+   "onderwerp_en": "The Apollo 11 Moon landing",
+   "taal_en": "English"
   }
  ],
  "afgekeurd": [
