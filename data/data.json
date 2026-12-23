@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-23 12:35",
+"versie": "2026-12-23 12:36",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -7747,6 +7747,36 @@
 "taal": "Engels",
 "onderwerpen": [
 "kunst"
+]
+},
+{
+"id": "ppUSZlntc7M",
+"titel": "9/11: The Day That Changed the World",
+"jaar": null,
+"lijst": "docu",
+"genre": "geschiedenis/politiek",
+"onderwerp": "De aanslagen van 11 september 2001",
+"beschrijving": "DW Documentary reconstrueert de aanslagen van 11 september 2001, van de plannen van Osama bin Laden tot de wereldwijde gevolgen.",
+"duur": 86,
+"taal": "Engels",
+"onderwerpen": [
+"geschiedenis",
+"politiek"
+]
+},
+{
+"id": "zToQmwQct0s",
+"titel": "Apollo 11: Experience the Moon Landing in Real Time",
+"jaar": 2019,
+"lijst": "docu",
+"genre": "ruimtevaart/geschiedenis",
+"onderwerp": "De maanlanding van 1969",
+"beschrijving": "American Experience (PBS) laat de maanlanding van Apollo 11 vrijwel in echte tijd zien, met originele beelden en geluid van de missie.",
+"duur": 114,
+"taal": "Engels",
+"onderwerpen": [
+"wetenschap",
+"geschiedenis"
 ]
 }
 ]
