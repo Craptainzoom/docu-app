@@ -101,3 +101,20 @@ form label input{display:block;margin-top:6px;font-weight:400}
 .tegels[hidden]{display:none}
 h1{white-space:nowrap}
 @media (max-width:640px){.kop{gap:8px}#telling{font-size:12px;white-space:nowrap}.toevoegen{padding:6px 12px;font-size:14px}}
+/* Over deze site */
+.over{color:var(--zacht);font-size:14px;white-space:nowrap}
+.over:hover{color:var(--tekst)}
+.overpagina h3{margin:26px 0 6px}
+.overpagina article p,.overpagina li{line-height:1.5}
+.overpagina ul{margin:0;padding-left:20px}
+.overpagina li{margin:4px 0}
+.overpagina main a{color:var(--tekst);text-decoration-color:var(--accent);text-underline-offset:3px}
+html[lang="nl"] .taal-en,html[lang="en"] .taal-nl{display:none}
+/* Kop op de overzichtspagina: op telefoons staat 'Over' onder het aantal titels, anders past de balk niet */
+.onderkop{display:flex;align-items:baseline;gap:12px}
+@media (max-width:640px){
+  .onderkop{flex-direction:column;gap:0;align-self:center}
+  .onderkop .breed{display:none}
+  .over{font-size:12px;padding:3px 12px 3px 0}
+  .kop{gap:6px}.vlaggen{gap:4px}.vlag{width:27px;height:19px}.toevoegen{padding:6px 10px}
+}
