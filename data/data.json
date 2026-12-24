@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-24 08:31",
+"versie": "2026-12-24 21:46",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -446,14 +446,14 @@
 "taal_en": "English"
 },
 {
-"id": "PUSouBbcQTo",
+"id": "MVPl9Bft2AM",
 "titel": "No Other Land",
 "jaar": 2024,
 "lijst": "docu",
 "genre": "politiek/maatschappij",
 "onderwerp": "Westoever / Masafer Yatta",
 "beschrijving": "Basel Adra filmt al jaren hoe het Israëlische leger huizen in Masafer Yatta sloopt om er een oefenterrein te maken. De Israëlische journalist Yuval Abraham sluit zich bij hem aan, en tussen hen groeit een vriendschap met grote ongelijkheid. De film werd gemaakt door een Palestijns-Israëlisch collectief en won de Oscar voor beste documentaire. Ingetogen en tegelijk verpletterend.",
-"duur": 93,
+"duur": 92,
 "imdb": 8.2,
 "rt": 100,
 "taal": "Arabisch/Hebreeuws; automatische Engelse ondertiteling",
@@ -8847,15 +8847,15 @@
 "beschrijving": "Billie Eilish en haar broer Finneas maken thuis in Los Angeles het album When We All Fall Asleep, Where Do We Go?. De camera is erbij als ze schrijven, ruzie maken met hun ouders, op tournee gaan en Grammy's winnen. Je ziet ook de keerzijde: blessures, depressie en de druk van miljoenen fans. De film duurt bijna tweeënhalf uur en is erg persoonlijk.",
 "duur": 140,
 "taal": "Engels",
+"onderwerpen": [
+"muziek"
+],
+"muziekgenre": "pop",
 "kort": "R.J. Cutler volgt Billie Eilish in de jaren waarin ze uitgroeit van tiener in haar slaapkamer tot wereldster.",
 "kort_en": "R.J. Cutler follows Billie Eilish during the years she grows from a teenager in her bedroom into a global star.",
 "beschrijving_en": "Billie Eilish and her brother Finneas make the album When We All Fall Asleep, Where Do We Go? at home in Los Angeles. The camera is there as they write, argue with their parents, go on tour and win Grammys. You also see the downside: injuries, depression and the pressure of millions of fans. The film runs almost two and a half hours and is very personal.",
 "onderwerp_en": "Billie Eilish",
-"taal_en": "English",
-"onderwerpen": [
-"muziek"
-],
-"muziekgenre": "pop"
+"taal_en": "English"
 },
 {
 "id": "aod-WmUb1ek",
@@ -8867,15 +8867,15 @@
 "beschrijving": "Blank bezoekt het knoflookfestival in Gilroy, Californië, en restaurants waar met bakken knoflook wordt gekookt, zoals Chez Panisse van Alice Waters. Mensen vertellen over de geneeskracht, de geschiedenis en de geur van de bol. Er is veel muziek en eten, en weinig uitleg. Bij de eerste vertoningen liet Blank in de zaal knoflook roosteren, zodat het publiek het ook kon ruiken.",
 "duur": 54,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij",
+"kunst"
+],
 "kort": "Les Blank maakt een vrolijke ode aan knoflook, met koks, boeren, muzikanten en een knoflookfestival.",
 "kort_en": "Les Blank makes a cheerful ode to garlic, with cooks, farmers, musicians and a garlic festival.",
 "beschrijving_en": "Blank visits the garlic festival in Gilroy, California, and restaurants that cook with heaps of garlic, such as Alice Waters's Chez Panisse. People talk about the healing power, the history and the smell of the bulb. There is lots of music and food, and little explanation. At early screenings Blank roasted garlic in the theatre so the audience could smell it too.",
 "onderwerp_en": "Garlic",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij",
-"kunst"
-]
+"taal_en": "English"
 }
 ]
 }
