@@ -3,9 +3,9 @@
 Android-app met 250 documentaires en muziekdocu's die gratis op YouTube staan.
 Werkt op Android-telefoons, de Nvidia Shield en tv's met Android TV of Google TV.
 
-**Downloaden:** [watch-doc.apk](https://github.com/Craptainzoom/docu-app/releases/latest/download/watch-doc.apk)
+**Downloaden:** [watch-doc.apk](https://github.com/Watch-Doc/docu-app/releases/latest/download/watch-doc.apk)
 
-De oude link [docu-app.apk](https://github.com/Craptainzoom/docu-app/releases/latest/download/docu-app.apk) blijft werken en levert hetzelfde bestand.
+De oude link [docu-app.apk](https://github.com/Watch-Doc/docu-app/releases/latest/download/docu-app.apk) blijft werken en levert hetzelfde bestand.
 
 ## Installeren
 - **Telefoon:** open de link hierboven en sta "installeren uit onbekende bron" toe.
@@ -14,7 +14,7 @@ De oude link [docu-app.apk](https://github.com/Craptainzoom/docu-app/releases/la
 Afspelen gaat via SmartTube als dat is geïnstalleerd, en anders via de YouTube-app.
 
 ## Website
-Dezelfde lijst staat ook als website op **https://craptainzoom.github.io/docu-app/**, met de video's ingebouwd. Werkt op iPhone, iPad en computer. De site staat in de map `docs/` en leest dezelfde `data/data.json` als de app, dus hij groeit vanzelf mee.
+Dezelfde lijst staat ook als website op **https://watch-doc.github.io/docu-app/**, met de video's ingebouwd. Werkt op iPhone, iPad en computer. De site staat in de map `docs/` en leest dezelfde `data/data.json` als de app, dus hij groeit vanzelf mee.
 
 Eenmalig aanzetten: *Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, map `/docs` → Save*.
 

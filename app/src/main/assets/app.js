@@ -1,6 +1,6 @@
 (function(){
 'use strict';
-var BRON='https://raw.githubusercontent.com/Craptainzoom/docu-app/main/data/data.json';
+var BRON='https://raw.githubusercontent.com/Watch-Doc/docu-app/main/data/data.json';
 var st={tegel:'alle',muziek:'',docs:[],versie:''};
 /* Taal volgt de taalinstelling van Android: Nederlands als het systeem op Nederlands staat, anders Engels */
 var sys=(window.Android&&Android.language)?Android.language():(navigator.language||'');
