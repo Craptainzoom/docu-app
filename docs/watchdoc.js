@@ -39,7 +39,7 @@ var GENRE_EN={'maatschappij':'Society','geschiedenis':'History','politiek':'Poli
   'documentaire':'Documentary','dans':'Dance','alternatieve rock':'Alternative rock'};
 
 var T={
-  nl:{zoek:'Zoek titel, artiest of onderwerp',toevoegen:'Toevoegen',terug:'Terug',alles:'Alles',alleMuziek:'Alle muziek',
+  nl:{zoek:'Zoek titel, artiest of onderwerp',toevoegen:'Toevoegen',over:'Over deze site',overKort:'Over',overRest:' deze site',terug:'Terug',alles:'Alles',alleMuziek:'Alle muziek',
     alleGenres:'Alle genres',alleScores:'Alle IMDb-scores',sortImdb:'Beste IMDb eerst',sortNieuw:'Nieuwste eerst',sortOud:'Oudste eerst',
     sortTitel:'Titel A-Z',sortKort:'Kortste eerst',titels:'titels',laden:'De lijst wordt geladen…',
     nietGeladen:'De lijst kon niet worden geladen. Controleer je internetverbinding en probeer het opnieuw.',
@@ -54,7 +54,7 @@ var T={
     eLink:'Dit lijkt geen YouTube-link. Plak de link van de video, bijvoorbeeld https://www.youtube.com/watch?v=…',eGenre:'Kies minstens één genre.',
     eAl:'Deze video staat al op Watch Doc: ',eNiet:'Het formulier is nog niet gekoppeld. Probeer het later nog eens.',
     eMislukt:'Versturen lukte niet. Controleer je internetverbinding en probeer het opnieuw.'},
-  en:{zoek:'Search title, artist or subject',toevoegen:'Suggest',terug:'Back',alles:'All',alleMuziek:'All music',
+  en:{zoek:'Search title, artist or subject',toevoegen:'Suggest',over:'About this site',overKort:'About',overRest:' this site',terug:'Back',alles:'All',alleMuziek:'All music',
     alleGenres:'All genres',alleScores:'All IMDb scores',sortImdb:'Best IMDb first',sortNieuw:'Newest first',sortOud:'Oldest first',
     sortTitel:'Title A-Z',sortKort:'Shortest first',titels:'titles',laden:'Loading the list…',
     nietGeladen:'The list could not be loaded. Check your internet connection and try again.',
