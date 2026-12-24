@@ -1,7 +1,7 @@
 (function(){
 'use strict';
 /* Zelfde online lijst als de Android-app: groeit automatisch mee met elke push naar main */
-var BRON='https://raw.githubusercontent.com/Craptainzoom/docu-app/main/data/data.json';
+var BRON='https://raw.githubusercontent.com/Watch-Doc/docu-app/main/data/data.json';
 var st={tegel:'alle',muziek:'',docs:[],versie:'',bron:''};
 var $=function(id){return document.getElementById(id)};
 function t(k){return WD.T[WD.taal][k]}

@@ -1,6 +1,6 @@
 (function(){
 'use strict';
-var BRON='https://raw.githubusercontent.com/Craptainzoom/docu-app/main/data/data.json';
+var BRON='https://raw.githubusercontent.com/Watch-Doc/docu-app/main/data/data.json';
 var $=function(id){return document.getElementById(id)};
 var docs=[];
 function t(k){return WD.T[WD.taal][k]}
