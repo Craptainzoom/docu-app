@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-24 21:46",
+"versie": "2026-12-24 21:49",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -446,29 +446,6 @@
 "taal_en": "English"
 },
 {
-"id": "MVPl9Bft2AM",
-"titel": "No Other Land",
-"jaar": 2024,
-"lijst": "docu",
-"genre": "politiek/maatschappij",
-"onderwerp": "Westoever / Masafer Yatta",
-"beschrijving": "Basel Adra filmt al jaren hoe het Israëlische leger huizen in Masafer Yatta sloopt om er een oefenterrein te maken. De Israëlische journalist Yuval Abraham sluit zich bij hem aan, en tussen hen groeit een vriendschap met grote ongelijkheid. De film werd gemaakt door een Palestijns-Israëlisch collectief en won de Oscar voor beste documentaire. Ingetogen en tegelijk verpletterend.",
-"duur": 92,
-"imdb": 8.2,
-"rt": 100,
-"taal": "Arabisch/Hebreeuws; automatische Engelse ondertiteling",
-"streaming": "Sooner; Huur/koop: Apple TV (huur/koop), Pathé Thuis (huur/koop), Amazon Video (huur/koop), Picl (huur)",
-"onderwerpen": [
-"politiek",
-"maatschappij"
-],
-"kort": "Een Palestijnse activist en een Israëlische journalist documenteren samen de sloop van dorpen op de Westoever. Oscarwinnaar en een gedeelde aanklacht.",
-"kort_en": "A Palestinian activist and an Israeli journalist together document the demolition of villages in the West Bank. An Oscar winner and a joint indictment.",
-"beschrijving_en": "For years Basel Adra has filmed the Israeli army demolishing homes in Masafer Yatta to create a training zone. Israeli journalist Yuval Abraham joins him, and a friendship marked by deep inequality grows between them. Made by a Palestinian-Israeli collective, the film won the Oscar for best documentary. Understated and devastating at the same time.",
-"onderwerp_en": "West Bank / Masafer Yatta",
-"taal_en": "Arabic and Hebrew; automatic English subtitles"
-},
-{
 "id": "OrptHs4BFl8",
 "titel": "Koyaanisqatsi",
 "jaar": 1982,
@@ -827,29 +804,6 @@
 "beschrijving_en": "As UN climate ambassador, DiCaprio talks to scientists, politicians such as Barack Obama and Pope Francis, and people already feeling the effects. He sees melting ice, vanishing rainforests and flooded cities. The film then looks at solutions, from solar power to a carbon tax. Directed by Fisher Stevens and easy to follow without prior knowledge.",
 "onderwerp_en": "Climate change",
 "taal_en": "English; automatic English subtitles"
-},
-{
-"id": "S-XP79o8gqQ",
-"titel": "Cowspiracy: The Sustainability Secret",
-"jaar": 2014,
-"lijst": "docu",
-"genre": "natuur/maatschappij",
-"onderwerp": "Veeteelt en milieu",
-"beschrijving": "Kip Andersen gaat op zoek naar de echte oorzaken van klimaatverandering, ontbossing en watertekort. Hij komt steeds bij de veehouderij uit en vraagt grote milieuorganisaties waarom zij dat niet benadrukken. De film werd gesteund door Leonardo DiCaprio en zette veel mensen aan het denken over vlees. Sommige cijfers in de film worden door wetenschappers betwist.",
-"duur": 90,
-"imdb": 8.1,
-"rt": null,
-"taal": "Engels",
-"streaming": "Netflix",
-"onderwerpen": [
-"natuur",
-"maatschappij"
-],
-"kort": "Een filmmaker ontdekt dat de veehouderij een van de grootste milieuvervuilers is, en dat milieuorganisaties daar liever over zwijgen. Prikkelend en eenzijdig.",
-"kort_en": "A filmmaker discovers that livestock farming is one of the biggest polluters, and that environmental groups would rather not talk about it. Provocative and one-sided.",
-"beschrijving_en": "Kip Andersen sets out to find the real causes of climate change, deforestation and water scarcity. He keeps arriving at livestock farming and asks major environmental groups why they don't highlight it. Backed by Leonardo DiCaprio, the film made many people think about meat. Some of its figures are disputed by scientists.",
-"onderwerp_en": "Livestock farming and the environment",
-"taal_en": "English"
 },
 {
 "id": "5VJvMXPm4pQ",
