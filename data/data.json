@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-24 21:49",
+"versie": "2026-12-24 22:10",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -804,6 +804,29 @@
 "beschrijving_en": "As UN climate ambassador, DiCaprio talks to scientists, politicians such as Barack Obama and Pope Francis, and people already feeling the effects. He sees melting ice, vanishing rainforests and flooded cities. The film then looks at solutions, from solar power to a carbon tax. Directed by Fisher Stevens and easy to follow without prior knowledge.",
 "onderwerp_en": "Climate change",
 "taal_en": "English; automatic English subtitles"
+},
+{
+"id": "7AYfckPkJgQ",
+"titel": "Cowspiracy: The Sustainability Secret",
+"jaar": 2014,
+"lijst": "docu",
+"genre": "natuur/maatschappij",
+"onderwerp": "Veeteelt en milieu",
+"beschrijving": "Kip Andersen gaat op zoek naar de echte oorzaken van klimaatverandering, ontbossing en watertekort. Hij komt steeds bij de veehouderij uit en vraagt grote milieuorganisaties waarom zij dat niet benadrukken. De film werd gesteund door Leonardo DiCaprio en zette veel mensen aan het denken over vlees. Sommige cijfers in de film worden door wetenschappers betwist.",
+"duur": 90,
+"imdb": 8.1,
+"rt": null,
+"taal": "Engels",
+"streaming": "Netflix",
+"onderwerpen": [
+"natuur",
+"maatschappij"
+],
+"kort": "Een filmmaker ontdekt dat de veehouderij een van de grootste milieuvervuilers is, en dat milieuorganisaties daar liever over zwijgen. Prikkelend en eenzijdig.",
+"kort_en": "A filmmaker discovers that livestock farming is one of the biggest polluters, and that environmental groups would rather not talk about it. Provocative and one-sided.",
+"beschrijving_en": "Kip Andersen sets out to find the real causes of climate change, deforestation and water scarcity. He keeps arriving at livestock farming and asks major environmental groups why they don't highlight it. Backed by Leonardo DiCaprio, the film made many people think about meat. Some of its figures are disputed by scientists.",
+"onderwerp_en": "Livestock farming and the environment",
+"taal_en": "English"
 },
 {
 "id": "5VJvMXPm4pQ",
