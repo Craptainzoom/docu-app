@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-24 08:31",
+"versie": "2026-12-25 08:29",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -8847,15 +8847,15 @@
 "beschrijving": "Billie Eilish en haar broer Finneas maken thuis in Los Angeles het album When We All Fall Asleep, Where Do We Go?. De camera is erbij als ze schrijven, ruzie maken met hun ouders, op tournee gaan en Grammy's winnen. Je ziet ook de keerzijde: blessures, depressie en de druk van miljoenen fans. De film duurt bijna tweeënhalf uur en is erg persoonlijk.",
 "duur": 140,
 "taal": "Engels",
+"onderwerpen": [
+"muziek"
+],
+"muziekgenre": "pop",
 "kort": "R.J. Cutler volgt Billie Eilish in de jaren waarin ze uitgroeit van tiener in haar slaapkamer tot wereldster.",
 "kort_en": "R.J. Cutler follows Billie Eilish during the years she grows from a teenager in her bedroom into a global star.",
 "beschrijving_en": "Billie Eilish and her brother Finneas make the album When We All Fall Asleep, Where Do We Go? at home in Los Angeles. The camera is there as they write, argue with their parents, go on tour and win Grammys. You also see the downside: injuries, depression and the pressure of millions of fans. The film runs almost two and a half hours and is very personal.",
 "onderwerp_en": "Billie Eilish",
-"taal_en": "English",
-"onderwerpen": [
-"muziek"
-],
-"muziekgenre": "pop"
+"taal_en": "English"
 },
 {
 "id": "aod-WmUb1ek",
@@ -8867,13 +8867,51 @@
 "beschrijving": "Blank bezoekt het knoflookfestival in Gilroy, Californië, en restaurants waar met bakken knoflook wordt gekookt, zoals Chez Panisse van Alice Waters. Mensen vertellen over de geneeskracht, de geschiedenis en de geur van de bol. Er is veel muziek en eten, en weinig uitleg. Bij de eerste vertoningen liet Blank in de zaal knoflook roosteren, zodat het publiek het ook kon ruiken.",
 "duur": 54,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij",
+"kunst"
+],
 "kort": "Les Blank maakt een vrolijke ode aan knoflook, met koks, boeren, muzikanten en een knoflookfestival.",
 "kort_en": "Les Blank makes a cheerful ode to garlic, with cooks, farmers, musicians and a garlic festival.",
 "beschrijving_en": "Blank visits the garlic festival in Gilroy, California, and restaurants that cook with heaps of garlic, such as Alice Waters's Chez Panisse. People talk about the healing power, the history and the smell of the bulb. There is lots of music and food, and little explanation. At early screenings Blank roasted garlic in the theatre so the audience could smell it too.",
 "onderwerp_en": "Garlic",
+"taal_en": "English"
+},
+{
+"id": "VRyqwxxEvrM",
+"titel": "Cameraperson",
+"jaar": 2016,
+"lijst": "docu",
+"genre": "kunst/mensen",
+"onderwerp": "Een leven achter de camera",
+"beschrijving": "Johnson filmde in Bosnië, Darfur, Nigeria, Afghanistan en de Verenigde Staten, en bewaarde de restjes die niet in de films kwamen. Ze knipt ze aan elkaar met beelden van haar eigen familie, zoals haar moeder die aan alzheimer lijdt en haar jonge tweeling. Zo zie je wat het betekent om met een camera naar andermans leed te kijken. Er is geen verteller: de beelden spreken voor zich.",
+"duur": 103,
+"taal": "Engels",
+"kort": "Cameravrouw Kirsten Johnson maakt een memoir uit beelden die ze in 25 jaar voor de documentaires van anderen draaide.",
+"kort_en": "Cinematographer Kirsten Johnson makes a memoir out of footage she shot over 25 years for other people's documentaries.",
+"beschrijving_en": "Johnson filmed in Bosnia, Darfur, Nigeria, Afghanistan and the United States, and kept the leftovers that never made it into the films. She edits them together with footage of her own family, such as her mother with Alzheimer's and her young twins. It shows what it means to point a camera at other people's suffering. There is no narrator: the images speak for themselves.",
+"onderwerp_en": "A life behind the camera",
 "taal_en": "English",
 "onderwerpen": [
-"maatschappij",
+"kunst"
+]
+},
+{
+"id": "HbUumqcs14U",
+"titel": "De werkelijkheid van Karel Appel",
+"jaar": 1962,
+"lijst": "docu",
+"genre": "Nederlands/kunst",
+"onderwerp": "Schilder Karel Appel",
+"beschrijving": "Appel smijt, smeert en slaat de verf op het doek, en Vrijman zit er met zijn camera bovenop. Appel vertelt ook zelf over zijn manier van werken, met de beroemde uitspraak dat hij maar wat aanrommelt. De korte film won in 1962 een Gouden Beer in Berlijn en hoort bij de klassiekers van de Nederlandse documentaire. Hij duurt maar een kwartier.",
+"duur": 14,
+"taal": "Nederlands",
+"kort": "Jan Vrijman filmt Karel Appel terwijl hij als een bezetene een schilderij maakt, op jazzmuziek.",
+"kort_en": "Jan Vrijman films Karel Appel painting like a man possessed, set to jazz.",
+"beschrijving_en": "Appel hurls, smears and slaps paint onto the canvas, and Vrijman stays right on top of him with his camera. Appel also talks about his way of working, including his famous line that he just messes around. The short film won a Golden Bear in Berlin in 1962 and is one of the classics of Dutch documentary. It lasts only a quarter of an hour.",
+"onderwerp_en": "Painter Karel Appel",
+"taal_en": "Dutch",
+"onderwerpen": [
 "kunst"
 ]
 }
