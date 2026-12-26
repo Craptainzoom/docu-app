@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-25 08:29",
+"versie": "2026-12-26 08:29",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -8887,14 +8887,14 @@
 "beschrijving": "Johnson filmde in Bosnië, Darfur, Nigeria, Afghanistan en de Verenigde Staten, en bewaarde de restjes die niet in de films kwamen. Ze knipt ze aan elkaar met beelden van haar eigen familie, zoals haar moeder die aan alzheimer lijdt en haar jonge tweeling. Zo zie je wat het betekent om met een camera naar andermans leed te kijken. Er is geen verteller: de beelden spreken voor zich.",
 "duur": 103,
 "taal": "Engels",
+"onderwerpen": [
+"kunst"
+],
 "kort": "Cameravrouw Kirsten Johnson maakt een memoir uit beelden die ze in 25 jaar voor de documentaires van anderen draaide.",
 "kort_en": "Cinematographer Kirsten Johnson makes a memoir out of footage she shot over 25 years for other people's documentaries.",
 "beschrijving_en": "Johnson filmed in Bosnia, Darfur, Nigeria, Afghanistan and the United States, and kept the leftovers that never made it into the films. She edits them together with footage of her own family, such as her mother with Alzheimer's and her young twins. It shows what it means to point a camera at other people's suffering. There is no narrator: the images speak for themselves.",
 "onderwerp_en": "A life behind the camera",
-"taal_en": "English",
-"onderwerpen": [
-"kunst"
-]
+"taal_en": "English"
 },
 {
 "id": "HbUumqcs14U",
@@ -8906,13 +8906,111 @@
 "beschrijving": "Appel smijt, smeert en slaat de verf op het doek, en Vrijman zit er met zijn camera bovenop. Appel vertelt ook zelf over zijn manier van werken, met de beroemde uitspraak dat hij maar wat aanrommelt. De korte film won in 1962 een Gouden Beer in Berlijn en hoort bij de klassiekers van de Nederlandse documentaire. Hij duurt maar een kwartier.",
 "duur": 14,
 "taal": "Nederlands",
+"onderwerpen": [
+"kunst"
+],
 "kort": "Jan Vrijman filmt Karel Appel terwijl hij als een bezetene een schilderij maakt, op jazzmuziek.",
 "kort_en": "Jan Vrijman films Karel Appel painting like a man possessed, set to jazz.",
 "beschrijving_en": "Appel hurls, smears and slaps paint onto the canvas, and Vrijman stays right on top of him with his camera. Appel also talks about his way of working, including his famous line that he just messes around. The short film won a Golden Bear in Berlin in 1962 and is one of the classics of Dutch documentary. It lasts only a quarter of an hour.",
 "onderwerp_en": "Painter Karel Appel",
+"taal_en": "Dutch"
+},
+{
+"id": "mzWdTPflMKc",
+"titel": "Shabu",
+"jaar": 2021,
+"lijst": "docu",
+"genre": "Nederlands/mensen",
+"onderwerp": "Een Rotterdamse tiener in de zomervakantie",
+"beschrijving": "Shamira Raphaëla volgt Shabu in de Paperclip, een woonblok in Rotterdam-Zuid. Hij droomt van een carrière als muzikant, maar moet eerst zijn schuld bij oma afbetalen en laten zien dat hij te vertrouwen is. Zijn familie houdt hem streng maar liefdevol in de gaten. De film is warm en grappig, en won de prijs voor beste Nederlandse documentaire op IDFA.",
+"duur": 79,
+"taal": "Nederlands",
+"kort": "De 14-jarige Shabu uit Rotterdam-Zuid heeft de auto van zijn oma in de prak gereden en moet in één zomer het geld bij elkaar krijgen.",
+"kort_en": "Fourteen-year-old Shabu from south Rotterdam has wrecked his grandmother's car and has one summer to earn the money to fix it.",
+"beschrijving_en": "Shamira Raphaëla follows Shabu in the Paperclip, a housing block in south Rotterdam. He dreams of a career as a musician, but first has to pay off his debt to his grandmother and prove he can be trusted. His family keeps a strict but loving eye on him. The film is warm and funny, and won the award for best Dutch documentary at IDFA.",
+"onderwerp_en": "A Rotterdam teenager during the summer holidays",
 "taal_en": "Dutch",
 "onderwerpen": [
-"kunst"
+"maatschappij"
+]
+},
+{
+"id": "B-hhcoH1n9Y",
+"titel": "Tabloid",
+"jaar": 2010,
+"lijst": "docu",
+"genre": "mensen/maatschappij",
+"onderwerp": "Joyce McKinney en de Britse roddelpers",
+"beschrijving": "McKinney zegt dat ze haar grote liefde Kirk Anderson uit de klauwen van de mormoonse kerk wilde redden. De Britse roddelbladen maakten er de 'Manacled Mormon'-affaire van en groeven haar verleden op. Morris laat McKinney zelf aan het woord, naast journalisten die het verhaal destijds brachten. Wat waar is, moet je als kijker zelf bepalen. Later duikt ze nog op met gekloonde pitbulls.",
+"duur": 88,
+"taal": "Engels",
+"kort": "Errol Morris vertelt het bizarre verhaal van Joyce McKinney, een oud-Miss Wyoming die in 1977 een mormoonse zendeling zou hebben ontvoerd.",
+"kort_en": "Errol Morris tells the bizarre story of Joyce McKinney, a former Miss Wyoming accused of abducting a Mormon missionary in 1977.",
+"beschrijving_en": "McKinney says she wanted to rescue her great love Kirk Anderson from the clutches of the Mormon church. The British tabloids turned it into the 'Manacled Mormon' affair and dug up her past. Morris lets McKinney speak for herself, alongside journalists who covered the story at the time. What is true is up to you as a viewer to decide. Later on she turns up again with cloned pit bulls.",
+"onderwerp_en": "Joyce McKinney and the British tabloids",
+"taal_en": "English",
+"onderwerpen": [
+"maatschappij"
+]
+},
+{
+"id": "2a6SLuVtiVU",
+"titel": "The Square",
+"jaar": 2013,
+"lijst": "docu",
+"genre": "politiek/geschiedenis",
+"onderwerp": "De Egyptische revolutie",
+"beschrijving": "In 2011 dwingen demonstranten president Moebarak tot aftreden, maar daarna begint de strijd pas. De film volgt onder anderen acteur Khalid Abdalla, de jonge Ahmed en Moslimbroeder Magdy over ruim twee jaar. Na het leger komen de Moslimbroeders aan de macht, en daarna weer het leger. De film was genomineerd voor een Oscar en laat goed zien hoe een revolutie kan vastlopen.",
+"duur": 105,
+"taal": "Arabisch en Engels",
+"kort": "Jehane Noujaim volgt een groep jonge activisten op het Tahrirplein in Caïro, van de val van Moebarak tot de machtsgreep van het leger.",
+"kort_en": "Jehane Noujaim follows a group of young activists on Cairo's Tahrir Square, from the fall of Mubarak to the army's seizure of power.",
+"beschrijving_en": "In 2011 protesters force President Mubarak to step down, but that is only the start of the struggle. The film follows actor Khalid Abdalla, young Ahmed and Muslim Brother Magdy, among others, over more than two years. After the army, the Muslim Brotherhood takes power, and then the army again. The film was nominated for an Oscar and shows clearly how a revolution can stall.",
+"onderwerp_en": "The Egyptian revolution",
+"taal_en": "Arabic and English",
+"onderwerpen": [
+"politiek",
+"geschiedenis"
+]
+},
+{
+"id": "EhhimmHOurc",
+"titel": "Twenty Years Later",
+"jaar": 1984,
+"lijst": "docu",
+"genre": "politiek/geschiedenis",
+"onderwerp": "Een onderbroken film in Brazilië",
+"beschrijving": "Coutinho wilde in 1964 het leven verfilmen van de vermoorde boerenleider João Pedro Teixeira, met boeren in de hoofdrollen. Toen het leger de macht greep, werd de ploeg opgepakt en raakte het materiaal verspreid. Twintig jaar later zoekt hij de spelers en Teixeira's weduwe Elizabeth op, die al die tijd onder een andere naam leefde. De film geldt als een van de belangrijkste Braziliaanse documentaires. Deze upload heeft Engelse ondertitels.",
+"duur": 120,
+"taal": "Portugees (Engelse ondertitels)",
+"kort": "Eduardo Coutinho keert na twintig jaar terug naar Noordoost-Brazilië om een film af te maken die in 1964 door de militaire staatsgreep werd stilgelegd.",
+"kort_en": "Eduardo Coutinho returns to north-east Brazil after twenty years to finish a film that was shut down by the 1964 military coup.",
+"beschrijving_en": "In 1964 Coutinho set out to film the life of murdered peasant leader João Pedro Teixeira, with farmers in the lead roles. When the army seized power, the crew was arrested and the footage scattered. Twenty years later he tracks down the cast and Teixeira's widow Elizabeth, who had lived under another name all that time. The film is regarded as one of the most important Brazilian documentaries. This upload has English subtitles.",
+"onderwerp_en": "An interrupted film in Brazil",
+"taal_en": "Portuguese (English subtitles)",
+"onderwerpen": [
+"politiek",
+"geschiedenis"
+]
+},
+{
+"id": "e0Mw6jI8wQ4",
+"titel": "Sea Monsters: A Prehistoric Adventure",
+"jaar": 2007,
+"lijst": "docu",
+"genre": "natuur/wetenschap",
+"onderwerp": "Zeereptielen uit de tijd van de dinosaurussen",
+"beschrijving": "Je volgt een Dolichorhynchops, een soort plesiosaurus, door de gevaren van de oude zee die toen midden over Noord-Amerika lag. Onderweg kom je haaien, reuzenschildpadden en de gevreesde mosasaurus tegen. Tussendoor laten paleontologen zien hoe ze uit fossielen afleiden hoe deze dieren leefden. De film duurt 40 minuten en is gemaakt voor grote koepelschermen.",
+"duur": 40,
+"taal": "Engels",
+"kort": "Deze IMAX-film van National Geographic neemt je mee naar de oceanen van 80 miljoen jaar geleden, vol enorme zeereptielen.",
+"kort_en": "This National Geographic IMAX film takes you to the oceans of 80 million years ago, full of huge marine reptiles.",
+"beschrijving_en": "You follow a Dolichorhynchops, a kind of plesiosaur, through the dangers of the ancient sea that once covered the middle of North America. Along the way you meet sharks, giant turtles and the fearsome mosasaur. In between, palaeontologists show how they work out from fossils how these animals lived. The film lasts 40 minutes and was made for giant dome screens.",
+"onderwerp_en": "Marine reptiles from the age of the dinosaurs",
+"taal_en": "English",
+"onderwerpen": [
+"natuur",
+"wetenschap"
 ]
 }
 ]
